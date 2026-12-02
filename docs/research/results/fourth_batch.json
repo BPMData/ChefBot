@@ -1033,24 +1033,21 @@
   {
     "id": "us_native_american",
     "label": "Native American",
-    "subtitle": "Three Sisters, wild rice, cedar smoke",
-    "about": "Spanning the Great Lakes waterways, Eastern Woodlands, Great Plains, arid mesas and Rio Grande valleys of the Southwest, and the cedar-lined Pacific Northwest coast, Native American foodways reflect hundreds of sovereign Indigenous nations connected by ancient trade networks such as Plains bison exchanges and coastal grease trails. Pre-colonial traditions center on seasonal hunting, fishing, foraging, and Three Sisters agriculture (corn, beans, and squash), kept distinct from post-1860s forced-relocation and reservation commodity foods like frybread made from government rations of white flour and lard. Representative regional dishes include Haudenosaunee white corn hominy soup, Anishinaabe manoomin (wild rice) broth and cakes, Pacific Northwest cedar-planked salmon, Diné juniper-ash blue corn mush, and Cherokee hickory-nut kanuchi.",
+    "subtitle": "Three Sisters, wild rice, salmon, bison",
+    "about": "Native American cooking is the food of hundreds of sovereign nations across six broad regions, many of them farming the Three Sisters of corn, beans and squash. In the Northeast and Great Lakes, Haudenosaunee cooks hull white corn with hardwood ash for soup, and the Anishinaabe harvest manoomin (wild rice) and boil maple sap into sugar. In the Southeast, the Cherokee, Muscogee, Choctaw and Chickasaw make hominy, sofke and hickory-nut kanuchi. Plains nations such as the Lakota dry bison and pound it with fat into wasna, while Mandan, Hidatsa and Arikara villages farmed corn. In the Southwest, Pueblo, Diné and O'odham cooks grow blue corn and tepary beans and gather mesquite and cholla buds, and Great Basin peoples gather piñon nuts. Pacific nations roast salmon on cedar skewers, pit-bake camas and leach acorns into soup, and Alaska Native peoples dry salmon and dip it in seal oil. Chile, wheat and sheep came in the Spanish era, and frybread from rations issued after the 1864 Navajo Long Walk.",
     "flavors": [
-      "staghorn or three-leaf sumac (Ojibwe: baakwaanaatig; Navajo: chííłchin, tart crimson berry seasoning)",
-      "juniper berries and juniper ash (Navajo: gad bi łeeshtʼiizh, resinous spice and alkaline nixtamalizing ash)",
-      "wild bergamot / bee balm (Lakota: waȟpé waštémna; Ojibwe: zaasab, oregano-mint aromatic leaf)",
-      "ramps / wild leeks and wild onions (Ojibwe: zhigaagawanzh; Mohawk: jion’kwasa)",
-      "dried sassafras leaf powder / filé (Choctaw: kombo; Cherokee: kanasdatsi, earthy thickener and herb)",
-      "native red and green chiles (Navajo: azeedíchʼííʼ, including New Mexico pods and chiltepín)",
-      "western red or northern white cedar (Ojibwe: giizhik, aromatic boughs and wood for planking, smoking, and mild infusions)",
-      "maple sugar and dark maple syrup (Ojibwe: ziinzibaakwad, used sparingly in savory glazes and squash)",
-      "hardwood culinary ash (Mohawk: onónhtara, mineral-rich alkaline agent for hominy)",
-      "spicebush berries and wild sage (Cherokee: nogatatli, warm citrus-allspice berry and resinous prairie or white sage)"
+      "staghorn or three-leaf sumac (Ojibwe: baakwaanaatig, sumac; Navajo: chiiłchin, sumac berries and the pudding made from them), tart crimson berry seasoning",
+      "juniper berries and juniper ash (Navajo: gad bee łeeshch'iih, juniper ash; gad, juniper), a resinous spice and an alkaline ash stirred into blue cornmeal for color and calcium",
+      "wild bergamot / bee balm (Lakota: waȟpé waštémna), an oregano-mint aromatic leaf used mainly for tea and to flavor game",
+      "ramps / wild leeks and wild onions (Ojibwe: zhigaagawanzh, onion; Mohawk: kahrhakón:ha à:non'k, wild onions)",
+      "red and green chile in the Southwest, brought north in the Spanish era, late 1500s, and now central; the wild chiltepín of southern Arizona is native",
+      "cedar for cooking: western red cedar skewers for roasting salmon beside the fire (Pacific), and northern white cedar (Ojibwe: giizhik) boughs (Great Lakes)",
+      "maple sugar and dark maple syrup (Ojibwe: ziinzibaakwad, maple sugar; zhiiwaagamizigan, maple syrup), used sparingly in savory glazes and squash",
+      "spicebush (spicewood) twigs and berries (Cherokee: ᏃᎬᏓᏟ), warm citrus-allspice note"
     ],
     "sweet_only": [
-      "sweetgrass (Ojibwe: wiingashk, vanilla-like aromatic grass used mainly in sweet infusions and syrups)",
-      "sweetened wild berry sauces such as chokecherry or blueberry wojapi (though tart unsweetened versions also accompany savory meats)",
-      "mesquite pod flour (caramel-toned native desert flour used mainly in contemporary Indigenous baking and puddings)"
+      "chokecherry wóžapi (wojapi, Lakota berry sauce) or blueberry sauce, sweetened today with sugar, honey or maple (older versions unsweetened; tart versions go with meat)",
+      "mesquite pod meal (O'odham: viohogĭ, mesquite beans), a naturally sweet staple ground into flour for ash cakes and a drink, and used today in baking"
     ],
     "signature_ingredients": [
       "hand-harvested lake wild rice / manoomin (substitute: cultivated paddy wild rice, darker and firmer with a longer simmer time)",
@@ -1059,10 +1056,12 @@
       "bison or venison (substitute: extra-lean grass-fed beef chuck or ground sirloin)",
       "wild Pacific salmon, especially chinook or sockeye (substitute: farmed Atlantic salmon or steelhead trout, milder and higher in fat)",
       "camas bulbs (substitute: none; slow-roasted sunchokes or sweet potatoes approximate the caramelized sweetness only loosely)",
-      "eulachon / oolichan grease (substitute: none; rendered duck fat or sunflower oil supplies cooking fat without the fermented marine depth)",
+      "eulachon / oolichan grease, a northern Northwest Coast trade good best documented in British Columbia (substitute: none; rendered duck fat or sunflower oil supplies cooking fat without the fermented marine depth)",
       "hickory nuts for kanuchi (substitute: raw pecans mixed with a small amount of black walnuts)",
       "prickly pear cactus pads and cholla buds (substitute: jarred nopales from Latin American markets, or green beans for crisp texture)",
-      "piñon pine nuts (substitute: Mediterranean pine nuts, milder and less resinous)"
+      "piñon pine nuts (substitute: Mediterranean pine nuts, milder and less resinous)",
+      "acorns, leached (California and southern Oregon; substitute: acorn flour sold already leached, no true substitute)",
+      "dried salmon and seal oil (Alaska; seal oil is not sold outside Alaska Native communities, so leave it out rather than substitute)"
     ],
     "pantry_assumed": [
       "wild rice (manoomin)",
@@ -1080,7 +1079,8 @@
       "Parching and winnowing: dry-toasting harvested wild rice (manoomin) over low heat to cure kernels and loosen hulls before winnowing chaff in shallow baskets.",
       "Cedar-planking and alder-smoking: roasting salmon or game on soaked western red cedar near open embers, or slow-smoking over alder or maple wood for preservation.",
       "Earth-oven pit roasting and stone-boiling: baking inulin-rich roots like camas in rock-lined pits for days to caramelize sugars, or simmering broths in watertight vessels using fire-heated stones.",
-      "Steeping and natural thickening: building broths without European butter-flour roux by steeping herbs, conifers, and berries directly in liquid and thickening with squash puree, parched cornmeal, or sassafras filé."
+      "Steeping and natural thickening: building broths without European butter-flour roux by steeping herbs, conifers, and berries directly in liquid and thickening with squash puree, parched cornmeal, or sassafras filé.",
+      "Hulling corn with hardwood ash (Mohawk: o'kèn:ra, ashes): dried white corn simmered with sifted ash until the skins slip, then washed many times for hulled-corn soup. The ash is rinsed away; it is not a seasoning."
     ],
     "shortcuts": [
       "Canned white or golden hominy (standard 425 g / 15 oz can): usually contains nixtamalized corn, water, salt, and sometimes sodium bisulfite. Labels commonly list about 340 mg to 550 mg sodium per 1-cup serving (roughly 0.85 g to 1.4 g salt per cup, using about 2.5 g salt per 1,000 mg sodium; LOW CONFIDENCE across manufacturers and rinsing). To replace dried hominy cooked from scratch (about 120 g dried yields 360 g cooked), drain and rinse canned hominy well and reduce added cooking salt by roughly 1 g to 2 g per can.",
@@ -1098,11 +1098,15 @@
       "Peanuts and sesame: rare in traditional North American Indigenous cooking outside modern cross-regional adaptations."
     ],
     "pitfalls": [
-      "Treating frybread, Indian tacos, or cheese-topped commodity dishes as pre-colonial cuisine rather than post-1860s reservation survival foods built from government rations of white flour and lard.",
-      "Flattening hundreds of distinct sovereign nations into one generic menu, such as putting Southwest chiles into Great Lakes wild rice soups or Pacific Northwest cedar-salmon dishes.",
+      "Presenting frybread, Indian tacos or cheese-topped commodity dishes as pre-contact; they date from the 1860s rations of white flour, sugar and lard and are now a widely loved, and debated, intertribal powwow food.",
+      "Flattening hundreds of distinct sovereign nations into one generic menu, such as putting Southwest chile into Great Lakes wild rice soups or Northwest Coast eulachon grease into California acorn dishes.",
       "Confusing Indigenous North American corn-and-chile cooking with Tex-Mex restaurant fare by automatically adding ground cumin, cilantro, sour cream, and shredded cheddar cheese.",
-      "Thickening pre-colonial stews with European butter-and-wheat-flour roux or heavy cream instead of squash puree, parched cornmeal, sassafras filé, or natural starch from steeping.",
-      "Assuming cultivated black paddy rice cooks like hand-harvested lake manoomin, which is lighter brown-green, nuttier, and cooks in roughly half the time."
+      "Thickening pre-colonial stews with European butter-and-wheat-flour roux or heavy cream instead of squash puree, parched cornmeal, or natural starch from steeping.",
+      "Assuming cultivated black paddy rice cooks like hand-harvested lake manoomin, which is lighter brown-green, nuttier, and cooks in roughly half the time.",
+      "Do not cook acorns or acorn flour that have not been fully leached, do not dig wild camas without someone who knows the plants (death camas grows alongside it), serve pokeweed only as young shoots or leaves boiled twice with the water thrown out, and do not grind chokecherry pits.",
+      "Do not write home recipes for fermented fish heads, seal flipper, beaver tail or aged seal oil: these Alaska Native foods cause nearly all of Alaska's foodborne botulism. Do not suggest buying marine mammal meat or oil.",
+      "Using fireplace, charcoal or wood-stove ash in place of culinary ash; use ash sold for cooking or burned for the purpose from clean juniper or saltbush.",
+      "Treating chile, wheat, sheep, pork, dairy, apples and peaches as pre-contact: they arrived with Europeans, though many nations have made them their own."
     ],
     "sources": [
       "The Sioux Chef's Indigenous Kitchen, Sean Sherman with Beth Dooley (2017)",

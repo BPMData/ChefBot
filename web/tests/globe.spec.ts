@@ -177,7 +177,7 @@ test('the US map switches to the Native American layer and back', async ({ page 
   }
   await page.getByRole('button', { name: /^Any region/ }).click();
   await checkInfobox(page, tree, 'us_native_american', 'Native American');
-  await page.getByRole('button', { name: 'United States map', exact: true }).click();
+  await page.getByRole('button', { name: 'U.S. regional cuisines', exact: true }).click();
   await settled(page, 'united_states');
   await expect(page.getByRole('heading', { name: 'United States', level: 1 })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Native American', exact: true }).first()).toBeVisible();

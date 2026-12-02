@@ -1,0 +1,261 @@
+{
+  "id": "us_native_southwest",
+  "verdict": "Broadly accurate and respectful: the core foods, the ash chemistry, the Spanish-era status of chile, wheat, hornos and sheep, and the frybread history all hold up. The main problems are a baking-soda 'never' that Hopi practice contradicts, chicos described as smoked, an over-uniform pit-roasting time, missing Indigenous dish names and missing Yuman and Piipaash nations, and a Great Basin grouping (Nevada, Shoshone) that belongs to a separate culture area.",
+  "corrections": [
+    {
+      "field": "about",
+      "current": "Diné and Hopi cooks mix blue corn with culinary ash, which deepens its color.",
+      "proposed": "Diné, Hopi and Pueblo cooks stir culinary ash (juniper for Diné cooks, most often four-wing saltbush, called chamisa, for Hopi cooks) into blue corn, which turns it a brighter blue and adds calcium.",
+      "why": "'Deepens' is roughly right but vague: the alkaline ash shifts the anthocyanin pigment from lavender or greyish toward a clear blue (Penn Museum: without ash piki is lavender and 'uncolored'; BIE: ash makes the blue brighter). The plant differs by nation, and the calcium contribution is the documented nutritional point. Zuni and other Pueblos use ash too (BIE).",
+      "sources": [
+        "https://www.penn.museum/sites/expedition/piki-of-the-hopi-indians/",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+        "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf",
+        "https://www.npr.org/sections/thesalt/2017/08/21/544191316/to-get-calcium-navajos-burn-juniper-branches-to-eat-the-ash"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Covering Arizona, New Mexico, southern Colorado, Utah and Nevada, ... and the Ute, Paiute and Shoshone of the Great Basin.",
+      "proposed": "Centered on Arizona and New Mexico and reaching into southern Colorado and Utah, ... and Ute and Southern Paiute neighbors of the Four Corners.",
+      "why": "The Great Basin (Western Shoshone, Goshute, Ute, Northern/Southern/Owens Valley Paiute, Washoe) is a separate culture area with a foraging and hunting base (pine nuts, roots, rabbits, waterfowl) rather than the Southwest's corn farming. Nevada and the Shoshone sit squarely in the Great Basin. The overlap is real only at the edges: the Southern Ute and Ute Mountain Ute in southwest Colorado, and Southern Paiute bands in northern Arizona and southern Utah. Either give the Great Basin its own region, or keep only those border neighbors here and drop Nevada and the Shoshone.",
+      "sources": [
+        "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Apache cooks pit-roast agave hearts (mescal)",
+      "proposed": "Apache families pit-roast mescal (agave) hearts; the Mescalero take their name from it",
+      "why": "Correct in substance. Mescalero practice: Agave neomexicana heads roasted in a rock-lined oak-fired pit, covered with damp grass and earth, for about 72 hours; harvesting was traditionally women's work; roasted mescal was eaten warm or sun-dried and stored. The Mescalero name comes from Spanish 'mescaleros' (mescal makers); the tribe still holds an annual roast. Western Apache practice not separately verified here.",
+      "sources": [
+        "https://www.newmexicomagazine.org/blog/post/100th-anniversary-mescal-roast-by-susan-arritt/",
+        "https://mescaleroapachetribe.com/14809/annual-mescal-roast-2/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Chile, wheat bread from beehive hornos and Diné mutton arrived with the Spanish and are now deeply rooted.",
+      "proposed": "Chile, wheat, beehive hornos and sheep came in the Spanish era and are now deeply rooted, from Pueblo oven bread and O'odham wheat to Diné mutton.",
+      "why": "Accurate framing. NMSU: chile seed was brought by Spanish explorers in the late 1500s, though pre-Columbian trade may have brought it earlier. Wheat reached the O'odham through Kino's missions in the late 1600s and became a winter crop between summer crops, so it is part of O'odham food too, not only horno bread. Churro sheep came with the Spanish in the 1500s and became central to Diné life. Note the wild chiltepín of southern Arizona is native and not Spanish-era.",
+      "sources": [
+        "https://pubs.nmsu.edu/_circulars/CR679/",
+        "https://www.nativeseeds.org/blogs/blog-news/heritage-sonoran-wheat-history-growing-and-harvesting",
+        "https://www.npr.org/2010/06/13/127797442/sacred-sheep-revive-navajo-tradition-for-now"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Diné blue corn mush and kneel-down bread (green corn baked in husks)",
+      "proposed": "Diné tóshchíín (blue corn mush) and nitsidigo'i' (kneel-down bread: fresh corn ground to a batter, wrapped in husks and baked in a pit)",
+      "why": "Add the Diné names. BIE gives the mush as 'tooshchiin' (standard spelling with tone marks tóshchíín, LOW confidence on the diacritics). Diné poet Luci Tapahonso (El Palacio) gives nitsidigo'i and describes corn cut from the cob and ground, poured into husks and baked under coals and earth. 'Green corn' is right in the sense of fresh, not dried, corn. The name's origin is told two ways by Diné writers: kneeling at the metate to grind (Tapahonso) or kneeling to tend the pit (chef Walter Whitewater).",
+      "sources": [
+        "https://www.elpalacio.org/?p=3391",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+        "https://www.newmexicomagazine.org/blog/post/walter-whitewaters-stuffed-game-hens-with-mole-and-navajo-kneel-down-bread-recipe/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "culinary ash from juniper or saltbush (with blue corn, turning it bright blue)",
+      "proposed": "culinary ash: juniper (Diné), four-wing saltbush/chamisa or bean-vine ash (Hopi), with blue corn, turning it bright blue",
+      "why": "Kuhnlein (Journal of Ethnobiology 1981) lists chamisa (Atriplex canescens) as the most common Hopi ash, then dried bean pods and vines, with juniper, corn cobs and others also used. Penn Museum names greasewood or bean plants. Say which nation uses which.",
+      "sources": [
+        "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf",
+        "https://www.penn.museum/sites/expedition/piki-of-the-hopi-indians/",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "dried red chile and roasted green chile (introduced from Mexico and now central)",
+      "proposed": "dried red chile and roasted green chile (brought north by Spanish colonists in the late 1500s, possibly earlier by trade, and now central)",
+      "why": "'Introduced from Mexico' is true but hides the Spanish-era timing the entry elsewhere stresses; NMSU notes possible pre-Columbian trade. Pueblos such as Jemez and San Felipe keep their own landrace chiles.",
+      "sources": [
+        "https://pubs.nmsu.edu/_circulars/CR679/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "current": "chicos, smoked and dried sweet corn (substitute: dried sweet corn, or frozen corn roasted until browned)",
+      "proposed": "chicos, sweet corn steamed overnight in the husk in an horno, then sun-dried, giving a smoky flavor (substitute: dried sweet corn, or frozen corn roasted until browned)",
+      "why": "Chicos are not smoked as a separate step: whole ears in the husk are steam-roasted overnight in a sealed horno over a wood fire, then dried for a week or more; the roasting gives the smoky taste. They are not treated with lime or ash, unlike posole. Made by Pueblo and Hispano New Mexicans alike.",
+      "sources": [
+        "https://www.newmexicomagazine.org/blog/post/little-big-corn/",
+        "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chicos-2/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Pit roasting: kneel-down bread and agave hearts baked overnight in earth pits.",
+      "proposed": "Pit roasting: kneel-down bread baked under coals and earth (from about an hour to overnight), and mescal hearts steamed in a rock-lined pit under grass and earth for about three days.",
+      "why": "Tapahonso describes nitsidigo'i baked about an hour in a four-foot pit; overnight is also common. The Mescalero mescal roast steams for about 72 hours.",
+      "sources": [
+        "https://www.elpalacio.org/?p=3391",
+        "https://www.newmexicomagazine.org/blog/post/100th-anniversary-mescal-roast-by-susan-arritt/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Horno baking: Spanish-introduced beehive ovens used for bread and for roasting corn into chicos.",
+      "proposed": "Horno baking: Spanish-introduced beehive ovens used for bread and for steaming whole ears overnight to make chicos (earlier, corn was pit-steamed, as in Diné leeh shibéézh).",
+      "why": "Keeps the post-contact oven distinct from the older pit-steaming of corn, which Tapahonso names for the Diné (leeh shibéézh, pit-steamed whole corn).",
+      "sources": [
+        "https://www.newmexicomagazine.org/blog/post/little-big-corn/",
+        "https://www.elpalacio.org/?p=3391"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Piki: a thin blue corn batter spread by hand on a hot oiled stone and rolled into paper-thin sheets.",
+      "proposed": "Piki: a thin blue corn and ash batter spread by hand on a hot piki stone greased with marrow or seed oil, peeled off as a paper-thin sheet and folded or rolled; made by Hopi women.",
+      "why": "Adds the ash (it is part of the batter) and how the stone is greased (bone marrow, brains or spinal cord, and watermelon-seed oil per Penn Museum).",
+      "sources": [
+        "https://www.penn.museum/sites/expedition/piki-of-the-hopi-indians/",
+        "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "shortcuts",
+      "current": "Culinary ash is sold for Diné and Hopi cooking; if you have none, blue corn mush is still correct without it, only greyer. Never substitute baking soda or wood-stove ash.",
+      "proposed": "Culinary ash is sold for Diné and Hopi cooking, and Diné cooks also burn their own from juniper. If you have none, blue corn mush is still correct without it, only more lavender-grey. Some Hopi cooks use a small pinch of baking soda for the same color shift, though it adds no calcium and tastes soapy if overdone. Do not use fireplace, charcoal or wood-stove ash.",
+      "why": "Kuhnlein records that some Hopi cooks substitute baking soda because it gives the same color change, so 'never' contradicts a living practice and breaks the app's never/always rule. The wood-stove ash warning stands. 'Greyer' becomes lavender-grey per Penn Museum.",
+      "sources": [
+        "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf",
+        "https://www.penn.museum/sites/expedition/piki-of-the-hopi-indians/",
+        "https://www.npr.org/sections/thesalt/2017/08/21/544191316/to-get-calcium-navajos-burn-juniper-branches-to-eat-the-ash"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Using fireplace, charcoal or wood-stove ash instead of prepared culinary ash; only clean, purpose-made culinary ash is safe.",
+      "proposed": "Using fireplace, charcoal or wood-stove ash instead of culinary ash; use ash bought for cooking or burned for that purpose from clean juniper or saltbush.",
+      "why": "Diné cooks make their own ash at home from juniper (NPR, BIE), so 'purpose-made' should not read as 'commercial only'.",
+      "sources": [
+        "https://www.npr.org/sections/thesalt/2017/08/21/544191316/to-get-calcium-navajos-burn-juniper-branches-to-eat-the-ash",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Confusing Native Southwest cooking with Tex-Mex or New Mexican restaurant food by adding cumin, cheese, sour cream or cilantro.",
+      "proposed": "Confusing Native Southwest cooking with Tex-Mex or New Mexican restaurant food by piling on cumin, cheese, sour cream or cilantro.",
+      "why": "The point stands, but the Indian Pueblo Kitchen's Pueblo posole (chef Davida Becenti) uses a little cumin and Mexican oregano, so an outright ban on cumin overstates it.",
+      "sources": [
+        "https://www.thetakeout.com/what-is-pueblo-indian-posole-albuquerque-new-mexico-1849814168/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Representative dishes include ... Pueblo posole and chicos",
+      "proposed": "Pueblo posole (hominy stewed with red chile, and pork since the Spanish era) and chicos",
+      "why": "Pueblo posole today is hominy, pork and red chile, a feast-day dish with oven bread; the pork and chile are Spanish-era, the hominy is older. Optional precision for the AI, not required in the about text.",
+      "sources": [
+        "https://www.thetakeout.com/what-is-pueblo-indian-posole-albuquerque-new-mexico-1849814168/",
+        "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chicos-2/"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "additions": [
+    {
+      "field": "about",
+      "proposed": "Add the Piipaash (Maricopa) alongside the Akimel O'odham, and Yuman-speaking nations such as the Havasupai, Hualapai, Yavapai, Quechan, Cocopah and Mohave; the Pascua Yaqui could also be named.",
+      "why": "The Salt River Pima-Maricopa Indian Community's own food guide is bilingual O'odham and Piipaash, showing a shared Sonoran food tradition. The Yuman peoples of the Colorado River and Arizona uplands are a major group missing from the region. Names beyond the Piipaash are from general knowledge, not a page read here.",
+      "sources": [
+        "https://www.srpmic-nsn.gov/wp-content/uploads/2025/04/CRD-PP-TraditonalNativeFoods.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "proposed": "Indigenous names worth giving the AI (O'odham as spelled by the Salt River community): bavĭ (tepary beans), ha:l (squash), hu:ñ (corn), hanam (cholla), haṣañ (saguaro), kui (mesquite tree), viohogĭ (mesquite pod), pilkan (wheat); Diné: tóshchíín (blue corn mush), nitsidigo'i' (kneel-down bread), leeh shibéézh (pit-steamed corn), 'alkaan (sweet corn cake); Hopi: piki, and bivilviki (boiled blue corn dumplings with ash).",
+      "why": "Attested names from tribal or scholarly sources. Tohono O'odham dialect spellings can differ from the Salt River (Akimel) spellings, so treat O'odham spellings as LOW confidence for Tohono-specific text. 'Alkaan is usually tied to the Kinaaldá ceremony and should not be presented as everyday food.",
+      "sources": [
+        "https://www.srpmic-nsn.gov/wp-content/uploads/2025/04/CRD-PP-TraditonalNativeFoods.pdf",
+        "https://www.elpalacio.org/?p=3391",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+        "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "proposed": "The saguaro fruit harvest (late June) supplies syrup, jam and seed meal, and the Tohono O'odham rain ceremony (Navai't), made with saguaro wine, also marks the O'odham new year. Fruit is knocked down with a long pole (kuipaD).",
+      "why": "A central food event of the region, missing from the entry. Present the ceremony respectfully and not as a recipe.",
+      "sources": [
+        "https://home.nps.gov/sagu/learn/historyculture/upload/Saguaro-Fruit-A-Traditional-Harvest-Brief.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "proposed": "Tepary beans are honored in O'odham tradition (described as 'the child of the Desert People') and are being revived after their production collapsed from about 1.4 million pounds a year to under 100 pounds by 2001; Tohono O'odham Community Action leads that work.",
+      "why": "Gives the AI context for why tepary beans matter beyond being a drought crop.",
+      "sources": [
+        "https://www.culturalsurvival.org/index%2ephp/node/3052"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "Navajo-Churro mutton is the traditional meat for Diné mutton stew; lamb shoulder works as a milder substitute.",
+      "why": "Churro sheep, from Spanish stock of the 1500s, are tied to Diné life and were nearly wiped out by the 1930s federal livestock reduction; worth naming the breed.",
+      "sources": [
+        "https://www.npr.org/2010/06/13/127797442/sacred-sheep-revive-navajo-tradition-for-now"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "allergen_notes",
+      "proposed": "Wheat appears in Spanish-era foods: horno bread, flour tortillas, frybread, and O'odham wheat dishes such as poshol and pinole.",
+      "why": "The current note lists only horno bread and tortillas; frybread and O'odham wheat dishes are common.",
+      "sources": [
+        "https://www.nativeseeds.org/blogs/blog-news/heritage-sonoran-wheat-history-growing-and-harvesting"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "proposed_about": "Centered on Arizona and New Mexico and reaching into southern Colorado and Utah, this is the cooking of the Pueblo nations (Hopi, Zuni, Acoma, Laguna and the Rio Grande pueblos), the Diné (Navajo), the Apache nations, the Tohono O'odham, Akimel O'odham and Piipaash of the Sonoran Desert, Yuman peoples such as the Havasupai, Hualapai and Yavapai, and Ute and Southern Paiute neighbors. Farmers bred blue corn, tepary beans and squash for little rain. Cooks stir culinary ash (juniper for Diné cooks, often four-wing saltbush for Hopi cooks) into blue corn, turning it a brighter blue and adding calcium. The O'odham harvest saguaro fruit, cholla buds and mesquite pods, and Apache families pit-roast mescal (agave) hearts. Chile, wheat, hornos and sheep came in the Spanish era and are now deeply rooted. Dishes include Hopi piki, Diné tóshchíín (blue corn mush) and nitsidigo'i' (kneel-down bread), Pueblo posole and chicos, O'odham tepary beans and cholla buds, and Diné mutton stew.",
+  "sources_read": [
+    "https://www.npr.org/sections/thesalt/2017/08/21/544191316/to-get-calcium-navajos-burn-juniper-branches-to-eat-the-ash",
+    "https://www.penn.museum/sites/expedition/piki-of-the-hopi-indians/",
+    "https://www.elpalacio.org/?p=3391",
+    "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+    "https://ethnobiology.org/sites/default/files/pdfs/JoE/1-1/Kuhnlein1981.pdf",
+    "https://www.newmexicomagazine.org/blog/post/walter-whitewaters-stuffed-game-hens-with-mole-and-navajo-kneel-down-bread-recipe/",
+    "https://www.newmexicomagazine.org/blog/post/little-big-corn/",
+    "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chicos-2/",
+    "https://www.newmexicomagazine.org/blog/post/100th-anniversary-mescal-roast-by-susan-arritt/",
+    "https://mescaleroapachetribe.com/14809/annual-mescal-roast-2/",
+    "https://statemuseum.arizona.edu/sites/default/files/tohono_o-odham_foodways.pdf",
+    "https://www.srpmic-nsn.gov/wp-content/uploads/2025/04/CRD-PP-TraditonalNativeFoods.pdf",
+    "https://www.culturalsurvival.org/index%2ephp/node/3052",
+    "https://home.nps.gov/sagu/learn/historyculture/upload/Saguaro-Fruit-A-Traditional-Harvest-Brief.pdf",
+    "https://pubs.nmsu.edu/_circulars/CR679/",
+    "https://www.smithsonianmag.com/arts-culture/frybread-79191/",
+    "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm",
+    "https://www.nativeseeds.org/blogs/blog-news/heritage-sonoran-wheat-history-growing-and-harvesting",
+    "https://www.npr.org/2010/06/13/127797442/sacred-sheep-revive-navajo-tradition-for-now",
+    "https://www.thetakeout.com/what-is-pueblo-indian-posole-albuquerque-new-mexico-1849814168/"
+  ],
+  "notes": {
+    "frybread_pitfall": "Confirmed in substance: frybread came from government flour, sugar and lard rations after the Long Walk (Smithsonian). Keep the pitfall.",
+    "great_basin_grouping": "Only partly reasonable. Keep Southern Ute, Ute Mountain Ute and Southern Paiute as Four Corners neighbors; move Nevada, Western Shoshone, Goshute, Northern Paiute and Washoe to a Great Basin region, or to wherever the app keeps them.",
+    "unverified": "Zuni self-name A:shiwi, Tohono O'odham terms bahidaj (saguaro fruit) and ciolim (cholla buds), and Western Apache agave roasting were not confirmed on a page read this session; left out of the corrections."
+  }
+}

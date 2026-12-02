@@ -1,0 +1,345 @@
+{
+  "id": "us_native_american",
+  "verdict": "The overview's direction is sound, but it leaves out Alaska and most of the Southeast and California, leans on two non-US or non-traditional images (British Columbia grease trails, cedar-planked salmon), and calls Southwest chile 'native'. About half of its Indigenous-language names are misspelled, misapplied or unconfirmed: the Navajo juniper-ash term, the Mohawk ramp and ash words, the Cherokee spicebush word and the Ojibwe bergamot word need fixing or removing, and giizhik and ziinzibaakwad are stretched to cover plants and products they don't name.",
+  "corrections": [
+    {
+      "field": "subtitle",
+      "current": "Three Sisters, wild rice, cedar smoke",
+      "proposed": "Three Sisters, wild rice, salmon, bison",
+      "why": "'Cedar smoke' is not a defining flavor across the six regions: Pacific salmon is traditionally roasted on cedar skewers or stakes, and cedar is also one of the four sacred medicines in Anishinaabe teaching. Salmon and bison represent the Pacific, Alaska and Plains, which the current subtitle leaves out. Six words, within the limit.",
+      "sources": [
+        "https://americanindian.si.edu/nk360/pnw-history-culture-regions/pacific-coast",
+        "https://pressbooks.pub/app/uploads/sites/2662/2022/09/The-Four-Main-Mishkiki-Medicines-by-Mike-Bisson-Handout-PDF.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Spanning the Great Lakes waterways, Eastern Woodlands, Great Plains, arid mesas and Rio Grande valleys of the Southwest, and the cedar-lined Pacific Northwest coast",
+      "proposed": "Covering six broad regions: the Northeast and Great Lakes, the Southeast, the Plains, the Southwest and Great Basin, the Pacific Coast and Plateau, and Alaska",
+      "why": "The overview names only four areas. Alaska is missing entirely, the Southeast is folded into 'Eastern Woodlands', and California's acorn cultures and the Plateau are missing from 'Pacific Northwest coast'. The parent us_native.json and the six region files use six regions.",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "ancient trade networks such as Plains bison exchanges and coastal grease trails",
+      "proposed": "trade networks such as Plains-Pueblo exchanges of bison meat and hides for corn",
+      "why": "Grease trails were overland routes in British Columbia (for example the Nuxalk-Carrier route from Bella Coola to the Fraser River) used to carry eulachon grease, a principal Nuxalk trade good. They are Canadian First Nations routes, not a US Native American network, so they misrepresent the US Pacific coast (the Pacific review found Columbia River eulachon were mostly smoked, fried or dried, not rendered). The Plains-Pueblo bison-for-corn exchange is my general knowledge and not confirmed on a page I read, so that replacement is LOW; dropping the grease-trail clause is HIGH.",
+      "sources": [
+        "https://thecanadianencyclopedia.ca/en/article/mackenzie-grease-trail"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "kept distinct from post-1860s forced-relocation and reservation commodity foods like frybread made from government rations of white flour and lard",
+      "proposed": "kept distinct from foods that came with colonization (wheat, sheep, pork, dairy, and chile in the Southwest) and from ration and commodity foods such as frybread, which Diné families trace to the white flour, sugar and lard issued after the 1864 Long Walk to Bosque Redondo",
+      "why": "The 1860s dating is right: the Smithsonian traces Navajo frybread to rations of white flour, processed sugar and lard after the Long Walk, and the NLM timeline dates the forced march to Bosque Redondo (Fort Sumner) to 1864. 'Post-1860s' alone is vague, omits the sugar, and the sentence wrongly implies only reservation foods are post-contact; chile, wheat and sheep (Spanish era) also need flagging. Frybread is also today a widely loved, debated intertribal powwow food, which the Plains and Northeast reviews asked to acknowledge.",
+      "sources": [
+        "https://www.smithsonianmag.com/arts-culture/frybread-79191/",
+        "https://nlm.nih.gov/nativevoices/timeline/332.html",
+        "https://pubs.nmsu.edu/_circulars/CR679/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Pacific Northwest cedar-planked salmon",
+      "proposed": "Pacific salmon roasted on cedar skewers beside the fire",
+      "why": "The NMAI says Pacific Northwest nations 'use cedar skewers to pierce, roast, and smoke salmon filets over open pit fires', and the Smithsonian Folklife recipe from a Yurok elder roasts salmon on stakes (redwood) around a pit fire. Neither mentions planks. Oven or grill plank cooking is a popular restaurant form; I found no tribal source presenting it as the representative traditional method. Consistent with the Pacific review (salmon roasted on stakes beside the fire).",
+      "sources": [
+        "https://americanindian.si.edu/nk360/pnw-history-culture-regions/pacific-coast",
+        "https://festival.si.edu/blog/2016/native-foodways-roast-salmon-on-sticks"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Haudenosaunee white corn hominy soup",
+      "proposed": "Haudenosaunee hulled-corn soup of white corn washed with hardwood ash",
+      "why": "Consistent with the Northeast review: Haudenosaunee white corn is a flour corn hulled with hardwood ash; the Mohawk vocabulary from Akwesasne describes washing white corn (onenhakèn:ra) with ashes (o'kèn:ra) to make corn soup.",
+      "sources": [
+        "https://indiantime.net/story/2008/09/04/culture/ienenhsthares-owennashna-words-used-when-washing-corn/050120121700601571878.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Anishinaabe manoomin (wild rice) broth and cakes",
+      "proposed": "Anishinaabe manoomin (wild rice) cooked with maple sugar, berries or fish",
+      "why": "'Wild rice cakes' is not a dish I found attested in tribal sources; the Northeast review's proposed about uses 'wild rice with maple and berries'. manoomin is confirmed in the Ojibwe People's Dictionary and GLIFWC.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/english/w?page=2",
+        "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Plants%20supplements.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Diné juniper-ash blue corn mush",
+      "proposed": "Diné tóshchíín (blue corn mush stirred with juniper ash)",
+      "why": "Matches the Southwest review. The BIE Diné food lesson gives 'tooshchiin (blue corn mush)'; the tone-marked spelling tóshchíín is from the Southwest review and LOW confidence on diacritics.",
+      "sources": [
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "staghorn or three-leaf sumac (Ojibwe: baakwaanaatig, Navajo: chííłchin, tart crimson berry seasoning)",
+      "proposed": "staghorn or three-leaf sumac (Ojibwe: baakwaanaatig, sumac; Navajo: chiiłchin, sumac berries and the pudding made from them), tart crimson berry seasoning",
+      "why": "baakwaanaatig is confirmed in the Ojibwe People's Dictionary (sumac; smooth and staghorn sumac). The Navajo word appears as 'chiiłchin' (no high-tone marks) for crushed-sumac-berry pudding in reporting from the 2024 Navajo food summit; I could not find a Diné dictionary page confirming the tone marks in 'chííłchin', so use the unaccented spelling the source gives.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/english/s?page=7",
+        "https://insideclimatenews.org/news/07122024/navajo-food-gathering-summit/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "juniper berries and juniper ash (Navajo: gad bi łeeshtʼiizh, resinous spice and alkaline nixtamalizing ash)",
+      "proposed": "juniper berries and juniper ash (Navajo: gad bee łeeshch'iih, juniper ash; gad, juniper), a resinous spice and an alkaline ash stirred into blue cornmeal for color and calcium",
+      "why": "The Navajo Agricultural Products Industry (a Navajo Nation enterprise) sells juniper ash as 'Gad bee łeeshch'iih'; the current 'gad bi łeeshtʼiizh' is misspelled. 'gad' for juniper is confirmed by the BIE lesson. 'Nixtamalizing' is misleading: Diné cooks stir a little sifted ash into blue cornmeal mush (BIE), which brightens the color and adds calcium; it is not used to hull whole kernels the way Northeastern hardwood ash or lime is.",
+      "sources": [
+        "https://napi.navajopride.com/product/juniper-ash/",
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+        "https://in.nau.edu/ine/curriculum-unit/gad-juniper-tree-in-the-black-mesa-region",
+        "https://navajorange.nmsu.edu/detail.php?id=55"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "wild bergamot / bee balm (Lakota: waȟpé waštémna, Ojibwe: zaasab, oregano-mint aromatic leaf)",
+      "proposed": "wild bergamot / bee balm (Lakota: waȟpé waštémna), an oregano-mint aromatic leaf used mainly for tea and to flavor game",
+      "why": "Thunder Valley CDC (Pine Ridge) gives the Lakota name as 'Waḣp̄e waṡt̄emna', the same word as waȟpé waštémna in the newer orthography; SDSU also records heȟáka tȟapȟéžuta. I found no source for the Ojibwe 'zaasab' (OPD-linked and GLIFWC pages give no Ojibwe bergamot name, and the BWSR and USask pages give none either), so remove it. BWSR notes leaf use in tea and in cooking wild game.",
+      "sources": [
+        "https://thundervalley.org/bergamot",
+        "https://openprairie.sdstate.edu/nativeplant/20/",
+        "https://bwsr.state.mn.us/sites/default/files/2024-02/featured_plant_march_2024_wild_bergamot.pdf",
+        "https://teachingtest.usask.ca/traditional-garden/in-the-garden/bergamot-wild.php"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "ramps / wild leeks and wild onions (Ojibwe: zhigaagawanzh, Mohawk: jion’kwasa)",
+      "proposed": "ramps / wild leeks and wild onions (Ojibwe: zhigaagawanzh, onion; Mohawk: kahrhakón:ha à:non'k, wild onions)",
+      "why": "The Ojibwe People's Dictionary glosses zhigaagawanzh as 'an onion' (GLIFWC adds the bagwaji- 'wild' prefix for wild leek, written Bagwajizhigaagawaanzhiig in the plural). The Mohawk 'jion’kwasa' is not confirmed anywhere I looked; The Eastern Door (Kahnawake's newspaper) gives kahrhakón:ha à:non'k for wild onions, wild leeks and ramps, and the Mohawk Language Resource gives á:nenk for onion.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/ojibwe/zh?page=4",
+        "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Plants%20supplements.pdf",
+        "https://easterndoor.com/article/harvesting-wild-onions-responsibly",
+        "https://ecampusontario.pressbooks.pub/mohawklanguageresource/chapter/food/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "native red and green chiles (Navajo: azeedíchʼííʼ, including New Mexico pods and chiltepín)",
+      "proposed": "red and green chile in the Southwest (Navajo: azee' dích'íí'), brought north in the Spanish era, late 1500s, and now central; the wild chiltepín of southern Arizona is native",
+      "why": "Chile was not a native crop of the Southwest: NMSU says Spanish explorers introduced chile seed to New Mexico in the late 1580s, with pre-Columbian trade possible. The wild chiltepín does grow wild in southern Arizona (USFS Sky Islands, the northernmost populations). The Navajo word is attested only on a Navajo word-of-the-day site, written 'azee’ dích’íí’'; the Navajo Nation vocabulary page has no chile entry. Keep it at LOW confidence or drop the Navajo name if a stronger source is required. Matches the Southwest review.",
+      "sources": [
+        "https://pubs.nmsu.edu/_circulars/CR679/",
+        "https://fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml",
+        "https://navajowotd.com/word/azee",
+        "https://opvp.navajo-nsn.gov/dine-bizaad/vocabulary/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "western red or northern white cedar (Ojibwe: giizhik, aromatic boughs and wood for planking, smoking, and mild infusions)",
+      "proposed": "cedar for cooking: western red cedar skewers and planks for salmon (Pacific), and northern white cedar (Ojibwe: giizhik) boughs (Great Lakes)",
+      "why": "The Ojibwe People's Dictionary gives giizhik for white cedar (Thuja occidentalis) only; red cedar there is miskwaawaak (Juniperus virginiana), and western red cedar (Thuja plicata) is a Pacific tree outside Ojibwe lands, so the name cannot cover both. Cedar is also one of the four sacred medicines in Anishinaabe teaching, used for smudging and ceremony, so 'mild infusions' should not be presented as an everyday seasoning; I found no food-use source for cedar tea on the pages I read.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/english/c?page=2",
+        "https://pressbooks.pub/app/uploads/sites/2662/2022/09/The-Four-Main-Mishkiki-Medicines-by-Mike-Bisson-Handout-PDF.pdf",
+        "https://americanindian.si.edu/nk360/pnw-history-culture-regions/pacific-coast"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "maple sugar and dark maple syrup (Ojibwe: ziinzibaakwad, used sparingly in savory glazes and squash)",
+      "proposed": "maple sugar and dark maple syrup (Ojibwe: ziinzibaakwad, maple sugar; zhiiwaagamizigan, maple syrup), used sparingly in savory glazes and squash",
+      "why": "ziinzibaakwad means sugar or maple sugar; syrup is zhiiwaagamizigan (Ojibwe People's Dictionary). The current text attaches the sugar word to syrup too.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/english/s?page=7"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "hardwood culinary ash (Mohawk: onónhtara, mineral-rich alkaline agent for hominy)",
+      "proposed": "",
+      "why": "Move out of flavors into techniques (see additions). Hardwood ash hulls corn and is rinsed away; it is not a flavor. 'onónhtara' is not confirmed; the Mohawk word for ashes in an Akwesasne corn-washing vocabulary is o'kèn:ra. Matches the Northeast review ('rinsed away, not a seasoning').",
+      "sources": [
+        "https://indiantime.net/story/2008/09/04/culture/ienenhsthares-owennashna-words-used-when-washing-corn/050120121700601571878.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "spicebush berries and wild sage (Cherokee: nogatatli, warm citrus-allspice berry and resinous prairie or white sage)",
+      "proposed": "spicebush (spicewood) twigs and berries (Cherokee: ᏃᎬᏓᏟ, nogvdatli), warm citrus-allspice note",
+      "why": "The Cherokee Nation Language Program plant list gives spicewood as ᏃᎬᏓᏟ; transliterated by the standard syllabary values that is nogvdatli (no-gv-da-tli), not 'nogatatli' (the romanization is mine, MEDIUM; the syllabary is HIGH). Remove 'wild sage': the Cherokee name does not cover it, white sage is a California plant, and prairie sage is a ceremonial smudge (Mike Bisson's Anishinaabe four medicines handout; the Plains review removed sage as a flavor for the same reason). Southeast review uses 'spicewood (spicebush) twigs and berries'.",
+      "sources": [
+        "https://language.cherokee.gov/media/qvwbhdvq/plants.pdf",
+        "https://pressbooks.pub/app/uploads/sites/2662/2022/09/The-Four-Main-Mishkiki-Medicines-by-Mike-Bisson-Handout-PDF.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "sweet_only",
+      "current": "sweetgrass (Ojibwe: wiingashk, vanilla-like aromatic grass used mainly in sweet infusions and syrups)",
+      "proposed": "",
+      "why": "wiingashk is confirmed as sweetgrass (OPD, GLIFWC), but sweetgrass is one of the four sacred medicines, braided and burned (Bisson handout), and none of the pages I read gives a food use. Listing it as a syrup flavoring invites the AI to treat a sacred plant as a kitchen herb. Remove.",
+      "sources": [
+        "https://ojibwe.lib.umn.edu/browse/english/s?page=7",
+        "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Plants%20supplements.pdf",
+        "https://pressbooks.pub/app/uploads/sites/2662/2022/09/The-Four-Main-Mishkiki-Medicines-by-Mike-Bisson-Handout-PDF.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "sweet_only",
+      "current": "sweetened wild berry sauces such as chokecherry or blueberry wojapi (though tart unsweetened versions also accompany savory meats)",
+      "proposed": "chokecherry wóžapi (wojapi, Lakota berry sauce) or blueberry sauce, sweetened today with sugar, honey or maple (older versions unsweetened; tart versions go with meat)",
+      "why": "Consistent with the Plains review, which spells the Lakota word wóžapi and notes that older versions were unsweetened.",
+      "sources": [],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "sweet_only",
+      "current": "mesquite pod flour (caramel-toned native desert flour used mainly in contemporary Indigenous baking and puddings)",
+      "proposed": "mesquite pod meal (O'odham: viohogĭ, mesquite beans), a naturally sweet staple ground into flour for ash cakes and a drink, and used today in baking",
+      "why": "'Used mainly in contemporary Indigenous baking' is wrong: the Salt River Pima-Maricopa Indian Community's cultural resources department says mesquite 'was a staple food for the people' for centuries, ground into ash cakes or sun bread, and ground whole into chui (pinole) eaten with water. The O'odham name is from the SRPMIC traditional foods list.",
+      "sources": [
+        "https://oan.srpmic-nsn.gov/mesquite-usage-by-the-oodham-and-piipaash/",
+        "https://www.srpmic-nsn.gov/wp-content/uploads/2025/04/CRD-PP-TraditonalNativeFoods.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "current": "eulachon / oolichan grease (substitute: none; rendered duck fat or sunflower oil supplies cooking fat without the fermented marine depth)",
+      "proposed": "eulachon / oolichan grease, a northern Northwest Coast trade good best documented in British Columbia (substitute: none; rendered duck fat or sunflower oil supplies cooking fat without the fermented marine depth)",
+      "why": "The Canadian Encyclopedia calls eulachon grease a principal trade item of the Nuxalk (Bella Coola) people in BC; the Pacific review found Columbia River eulachon were eaten smoked, fried or dried. Flag where it belongs so the AI does not put grease into Washington or Oregon dishes.",
+      "sources": [
+        "https://thecanadianencyclopedia.ca/en/article/mackenzie-grease-trail"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Treating frybread, Indian tacos, or cheese-topped commodity dishes as pre-colonial cuisine rather than post-1860s reservation survival foods built from government rations of white flour and lard.",
+      "proposed": "Presenting frybread, Indian tacos or cheese-topped commodity dishes as pre-contact; they date from the 1860s rations of white flour, sugar and lard and are now a widely loved, and debated, intertribal powwow food.",
+      "why": "Origin is right, but 'survival foods' alone dismisses how many communities see frybread today (Smithsonian: 'a symbol of Native pride and unity', 'the story of our survival', and blamed for diabetes). Matches the Plains and Northeast reviews; adds sugar, which the Smithsonian lists among the rations.",
+      "sources": [
+        "https://www.smithsonianmag.com/arts-culture/frybread-79191/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Flattening hundreds of distinct sovereign nations into one generic menu, such as putting Southwest chiles into Great Lakes wild rice soups or Pacific Northwest cedar-salmon dishes.",
+      "proposed": "Flattening hundreds of distinct sovereign nations into one generic menu, such as putting Southwest chile into Great Lakes wild rice soups or Northwest Coast eulachon grease into California acorn dishes.",
+      "why": "Same point, but the original example implies cedar-salmon is a Pacific Northwest signature dish, which the about correction drops.",
+      "sources": [],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "additions": [
+    {
+      "field": "techniques",
+      "proposed": "Hulling corn with hardwood ash (Mohawk: o'kèn:ra, ashes): dried white corn simmered with sifted ash until the skins slip, then washed many times for hulled-corn soup. The ash is rinsed away; it is not a seasoning.",
+      "why": "Replaces the removed hardwood-ash flavor item; wording follows the Northeast review. Mohawk word from Indian Time (Akwesasne).",
+      "sources": [
+        "https://indiantime.net/story/2008/09/04/culture/ienenhsthares-owennashna-words-used-when-washing-corn/050120121700601571878.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Do not cook acorns or acorn flour that have not been fully leached, do not dig wild camas without someone who knows the plants (death camas grows alongside it), serve pokeweed only as young shoots or leaves boiled twice with the water thrown out, and do not grind chokecherry pits.",
+      "why": "The overview feeds the AI when no region is chosen, so it needs the main safety rules the region files carry (Pacific, Southeast and Plains reviews; sources are in those files, not re-read here).",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Do not write home recipes for fermented fish heads, seal flipper, beaver tail or aged seal oil: these Alaska Native foods cause nearly all of Alaska's foodborne botulism. Do not suggest buying marine mammal meat or oil.",
+      "why": "Alaska is the sixth region and had no presence in this entry; matches the Alaska review (sources there).",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Using fireplace, charcoal or wood-stove ash in place of culinary ash; use ash sold for cooking or burned for the purpose from clean juniper or saltbush.",
+      "why": "Safety point from the Southwest review; Diné cooks burn their own juniper ash (BIE).",
+      "sources": [
+        "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Treating chile, wheat, sheep, pork, dairy, apples and peaches as pre-contact: they arrived with Europeans, though many nations have made them their own.",
+      "why": "The about text should not imply only reservation foods are post-contact; chile, wheat and sheep per the Southwest review and NMSU; apples and peaches per the Northeast review.",
+      "sources": [
+        "https://pubs.nmsu.edu/_circulars/CR679/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "acorns, leached (California and southern Oregon; substitute: acorn flour sold already leached, no true substitute)",
+      "why": "California's acorn cultures are one of the largest foodways in the Pacific region and are absent from this entry; matches the Pacific review.",
+      "sources": [],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "dried salmon and seal oil (Alaska; seal oil is not sold outside Alaska Native communities, so leave it out rather than substitute)",
+      "why": "Gives the AI something for the Alaska region; consistent with the Alaska review.",
+      "sources": [],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "proposed_about": "Native American cooking is the food of hundreds of sovereign nations across six broad regions. In the Northeast and Great Lakes, Haudenosaunee cooks hull white corn with hardwood ash for soup, and the Anishinaabe harvest manoomin (wild rice) and boil maple sap into sugar. In the Southeast, the Cherokee, Muscogee, Choctaw and Chickasaw make hominy, sofke and hickory-nut kanuchi. Plains nations such as the Lakota dry bison and pound it with fat into wasna, while Mandan, Hidatsa and Arikara villages farmed corn. In the Southwest, Pueblo, Diné and O'odham cooks grow blue corn and tepary beans and gather mesquite and cholla buds, and Great Basin peoples gather piñon nuts. Pacific nations roast salmon on cedar skewers, pit-bake camas and leach acorns into soup, and Alaska Native peoples dry salmon and dip it in seal oil. Chile, wheat and sheep came in the Spanish era, and frybread from rations issued after the 1864 Navajo Long Walk.",
+  "sources_read": [
+    "https://ojibwe.lib.umn.edu/browse/english/s?page=7",
+    "https://ojibwe.lib.umn.edu/browse/english/c?page=2",
+    "https://ojibwe.lib.umn.edu/browse/ojibwe/zh?page=4",
+    "https://ojibwe.lib.umn.edu/browse/english/w?page=2",
+    "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Plants%20supplements.pdf",
+    "https://napi.navajopride.com/product/juniper-ash/",
+    "https://bie.edu/sites/default/files/documents/harvest_of_the_month_april_juniper_ash.pdf",
+    "https://in.nau.edu/ine/curriculum-unit/gad-juniper-tree-in-the-black-mesa-region",
+    "https://navajorange.nmsu.edu/detail.php?id=55",
+    "https://insideclimatenews.org/news/07122024/navajo-food-gathering-summit/",
+    "https://thundervalley.org/bergamot",
+    "https://openprairie.sdstate.edu/nativeplant/20/",
+    "https://teachingtest.usask.ca/traditional-garden/in-the-garden/bergamot-wild.php",
+    "https://bwsr.state.mn.us/sites/default/files/2024-02/featured_plant_march_2024_wild_bergamot.pdf",
+    "https://navajowotd.com/word/azee",
+    "https://opvp.navajo-nsn.gov/dine-bizaad/vocabulary/",
+    "https://easterndoor.com/article/harvesting-wild-onions-responsibly",
+    "https://indiantime.net/story/2008/09/04/culture/ienenhsthares-owennashna-words-used-when-washing-corn/050120121700601571878.html",
+    "https://ecampusontario.pressbooks.pub/mohawklanguageresource/chapter/food/",
+    "https://language.cherokee.gov/media/qvwbhdvq/plants.pdf",
+    "https://pubs.nmsu.edu/_circulars/CR679/",
+    "https://fs.usda.gov/wildflowers/beauty/Sky_Islands/plants/Capsicum_annuum/index.shtml",
+    "https://thecanadianencyclopedia.ca/en/article/mackenzie-grease-trail",
+    "https://www.smithsonianmag.com/arts-culture/frybread-79191/",
+    "https://nlm.nih.gov/nativevoices/timeline/332.html",
+    "https://festival.si.edu/blog/2016/native-foodways-roast-salmon-on-sticks",
+    "https://americanindian.si.edu/nk360/pnw-history-culture-regions/pacific-coast",
+    "https://pressbooks.pub/app/uploads/sites/2662/2022/09/The-Four-Main-Mishkiki-Medicines-by-Mike-Bisson-Handout-PDF.pdf",
+    "https://oan.srpmic-nsn.gov/mesquite-usage-by-the-oodham-and-piipaash/",
+    "https://www.srpmic-nsn.gov/wp-content/uploads/2025/04/CRD-PP-TraditonalNativeFoods.pdf",
+    "https://ojibwe.lib.umn.edu/browse/english/c"
+  ]
+}

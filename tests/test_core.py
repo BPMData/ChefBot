@@ -424,5 +424,9 @@ def test_native_american_regions_nest_under_their_own_branch():
     assert len(prompt_names) == len(regions)
     assert "botulism" in " ".join(cuisines.get("us_native_alaska")["pitfalls"])
     assert "filé" in cuisines.get("us_native_southeast")["avoid"]
+    # Fact-checked against the nations' own sites (docs/research/results/raw/native_review/)
+    assert "Mashantucket and Eastern Pequot, Mohegan" in cuisines.get("us_native_northeast")["about"]
+    assert "Eskimo ice cream" not in cuisines.get("us_native_alaska")["about"]
+    assert "acorn soup" in cuisines.get("us_native_pacific")["about"]
 
 

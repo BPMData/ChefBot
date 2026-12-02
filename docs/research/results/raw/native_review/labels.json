@@ -1,0 +1,103 @@
+{
+  "findings": [
+    {
+      "point": "Native organizations call the country simply 'the United States' and its government 'the federal government' or 'US government'. NCAI describes tribes as part of 'the family of American governments' with a 'government-to-government' / 'nation-to-nation' relationship. Neither NCAI nor NMAI uses a qualifier such as 'post-colonial', 'settler' or 'federal' to name the country itself. 'Federal' in these sources always means the government, not the country, its regions or its food, so 'federal United States map' would read as a map of government jurisdiction. That is also misleading, because tribal nations and Native people are inside that federal system too.",
+      "sources": [
+        "https://www.ncai.org/about-ncai/ncai-history",
+        "https://www.nnigovernance.arizona.edu/sites/default/files/2025-06/NCAI-Tribal-Nations-US.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "point": "For non-Native people, NCAI's introduction uses plain, historical terms in context: 'non-Indians' (in legal/jurisdiction contexts), 'settlers' and 'European settlers' (for historical land-taking), and 'British colonists'. These describe people in history. None of the sources apply them as a name for today's American food or regions.",
+      "sources": [
+        "https://www.nnigovernance.arizona.edu/sites/default/files/2025-06/NCAI-Tribal-Nations-US.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "point": "In food, the accepted Native usage is 'colonial ingredients', not 'colonial cuisine'. Sean Sherman (Oglala Lakota), who founded NATIFS and Owamni, describes his menus as having 'no colonial ingredients' (no dairy, wheat flour, cane sugar, beef, pork or chicken) and as 'decolonized' cooking. This is a deliberate critical framing by Native chefs about their own Indigenous menus. It is not a neutral category label for other American cooking. NATIFS's own vision page uses 'Indigenous' and 'Native' and contrasts Indigenous food with 'North American cuisine'. It says the gap comes from 'forced assimilation' and gives no name to non-Native food. No source found uses 'settler cuisine', 'post-contact cuisine' or 'colonial cuisine' as a standard name for US regional food.",
+      "sources": [
+        "https://ictnews.org/news/owamni-decolonizing-culinary-arts/",
+        "https://www.npr.org/2022/10/24/1130505141/sioux-chef-sean-sherman-owamni-native-american-indigenous-food",
+        "https://natifs.org/?p=2358"
+      ],
+      "confidence": "MEDIUM (absence of a term is based on the pages read, not an exhaustive search)"
+    },
+    {
+      "point": "'Settler' is contested even among Indigenous and Black scholars. Bob Joseph (Gwawa'enuxw) calls it potentially 'pejorative language that can trigger tense conversation'. Chelsea Vowel (Métis) and others say descendants of enslaved Africans 'absolutely cannot be considered settlers'. The regular map includes soul food and Hawaiian food, as well as Tex-Mex, which has Mexican and Indigenous roots. A 'settler' or 'post-colonization' label would therefore mislabel Black American and Native Hawaiian food traditions. The source is Canada-focused.",
+      "sources": [
+        "https://www.vice.com/en/article/who-is-a-settler-according-to-indigenous-and-black-scholars"
+      ],
+      "confidence": "MEDIUM for the reception of 'settler'; LOW CONFIDENCE on how US Native audiences specifically would react to it as an app label (no US source read on that)"
+    },
+    {
+      "point": "The Smithsonian NMAI says 'American Indian, Indian, Native American, or Native are acceptable and often used interchangeably in the United States'. It also says that 'Native American has been widely used but is falling out of favor with some groups, and the terms American Indian or Indigenous American are preferred by many Native people'. The consensus it reports is that specific tribal names are preferred whenever possible, and that otherwise you should use what the community uses for itself. The NMAI handout also uses 'Native' as the umbrella for 'Native Americans, Native Hawaiians, Alaska Natives'.",
+      "sources": [
+        "https://americanindian.si.edu/nk360/faq/did-you-know",
+        "https://statemuseum.arizona.edu/sites/default/files/Impact-of-Words-Tips-for-Using-Appropriate-Terminology.pdf"
+      ],
+      "confidence": "HIGH (the Arizona State Museum PDF carries the header AmericanIndian.si.edu/NK360; the NMAI page itself only introduces it)"
+    },
+    {
+      "point": "Alaska coverage. NCAI's formal term is 'American Indian and Alaska Native' (AI/AN), and it says 'Alaska Native' or 'Native' covers all Indigenous peoples in Alaska. The 2023 coverage of the Native American Journalists Association's renaming says 'Native American' refers specifically to the original peoples of the Lower 48. That was one reason the group became the Indigenous Journalists Association: to include journalists in Alaska and Hawaii. NCAI's own glossary defines 'Native American' broadly, to include Native Hawaiians and Pacific peoples. So 'Native American' is ambiguous at the edges: it may leave out Alaska Natives in one reading and pull in Hawaii in another.",
+      "sources": [
+        "https://www.nnigovernance.arizona.edu/sites/default/files/2025-06/NCAI-Tribal-Nations-US.pdf",
+        "https://ictnews.org/news/native-american-or-indigenous-journalism-group-rethinks-name/",
+        "https://indigenousjournalists.org/ap-style-insert/"
+      ],
+      "confidence": "HIGH that usage is mixed; MEDIUM on which reading users will assume"
+    },
+    {
+      "point": "'Indigenous' is not universally welcomed. Rick Williams (Oglala Sioux) prefers 'American Indian' as the legal term and asks not to be called Indigenous. Jerilyn DeCoteau (Turtle Mountain Chippewa) stresses that 'American Indian' names members of political bodies (tribes) rather than a racial group. Historian Elizabeth Ellis is quoted in the IJA rename coverage as saying 'Indigenous is inoffensive, but it also doesn't do any of the kind of distinct sovereignty work'. A bare 'Indigenous' label would also invite the question of why Native Hawaiian food is not on that map.",
+      "sources": [
+        "https://berkleycenter.georgetown.edu/podcasts/don-t-call-me-indigenous-jerilyn-decoteau-and-rick-williams",
+        "https://ictnews.org/news/native-american-or-indigenous-journalism-group-rethinks-name/"
+      ],
+      "confidence": "MEDIUM (individual views, not organizational policy)"
+    },
+    {
+      "point": "The current back label 'United States map' is not impolite, because it matches how NCAI and NMAI name the country. Its one weakness is that, placed against the Native map, it can imply the Native regions are not part of the United States. The six Native regions are themselves within the US, and Native people are US citizens. A label that names the regular map's content (regional cuisines) rather than the country avoids that implication.",
+      "sources": [
+        "https://www.ncai.org/about-ncai/ncai-history",
+        "https://www.nnigovernance.arizona.edu/sites/default/files/2025-06/NCAI-Tribal-Nations-US.pdf"
+      ],
+      "confidence": "MEDIUM (a design judgment based on the sources, not a quoted guideline)"
+    }
+  ],
+  "back_label_options": [
+    {
+      "label": "U.S. regional cuisines",
+      "why": "22 characters. It names what the other map shows instead of naming a country or a political category. It does not suggest that the Native regions sit outside the US, and it avoids 'settler' or 'colonial', which would mislabel soul food, Tex-Mex and Hawaiian food."
+    },
+    {
+      "label": "Back to U.S. regions",
+      "why": "20 characters. It reads as plain navigation and pairs with the back arrow. It has the same neutrality as the first option, though it is slightly less descriptive."
+    },
+    {
+      "label": "United States map",
+      "why": "17 characters, the current label. It is accurate and polite, since this is how NCAI and NMAI name the country, so keeping it is defensible. It is a little weaker than the others because it can imply the Native map is not a US map."
+    }
+  ],
+  "recommended_back_label": "U.S. regional cuisines",
+  "switch_label_recommendation": "Keeping 'Native American' is acceptable. NMAI lists it among acceptable terms, it is the most widely understood, and it reads naturally on a map of the US. Its weak spot is Alaska, because some Native groups use 'Native American' for the Lower 48 only. Two low-cost fixes are available. (a) Keep the button and give the Native map a title or subtitle in NCAI's formal wording, 'American Indian and Alaska Native foods'. (b) Switch the button to 'Indigenous American' (19 characters), which NMAI says many Native people prefer. Avoid a bare 'Indigenous' or 'Native', because both cover Native Hawaiians in NMAI usage, and Hawaiian food sits on the other map. Wherever the app shows a single dish or region, naming the specific nation (for example Diné, Haudenosaunee, Yup'ik) is the preference every source agrees on. LOW CONFIDENCE on which of 'Native American' and 'Indigenous American' more users would prefer: the sources show mixed and shifting preferences.",
+  "sources_read": [
+    "https://americanindian.si.edu/nk360/resources/Impact-of-Words-and-Tips-for-Using-Appropriate-Terminology-Am-I-Using-the-Right-Word",
+    "https://americanindian.si.edu/nk360/faq/did-you-know",
+    "https://b.asp.si.edu/nk360/faq/did-you-know",
+    "https://statemuseum.arizona.edu/sites/default/files/Impact-of-Words-Tips-for-Using-Appropriate-Terminology.pdf",
+    "https://archive.ncai.org/resources/ncai_publications/tribal-nations-and-the-united-states-an-introduction",
+    "https://www.nnigovernance.arizona.edu/sites/default/files/2025-06/NCAI-Tribal-Nations-US.pdf",
+    "https://www.ncai.org/about-ncai/ncai-history",
+    "https://indigenousjournalists.org/2020/10/naja-releases-tribal-nations-media-guide-for-reporting-on-indigenous-communities/",
+    "https://indigenousjournalists.org/ap-style-insert/",
+    "https://indigenousjournalists.org/reporting-guides/",
+    "https://indigenousjournalists.org/wp-content/uploads/2023/06/2020-NAJA-Tribal-Nations-Media-Guide-1.pdf",
+    "https://ictnews.org/news/native-american-or-indigenous-journalism-group-rethinks-name/",
+    "https://natifs.org/?p=2358",
+    "https://ictnews.org/news/owamni-decolonizing-culinary-arts/",
+    "https://www.npr.org/2022/10/24/1130505141/sioux-chef-sean-sherman-owamni-native-american-indigenous-food",
+    "https://www.vice.com/en/article/who-is-a-settler-according-to-indigenous-and-black-scholars",
+    "https://berkleycenter.georgetown.edu/podcasts/don-t-call-me-indigenous-jerilyn-decoteau-and-rick-williams"
+  ]
+}

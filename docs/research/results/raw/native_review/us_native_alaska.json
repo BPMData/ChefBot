@@ -1,0 +1,327 @@
+{
+  "id": "us_native_alaska",
+  "verdict": "Broadly accurate and respectful, with the right food groups and a sensible botulism warning, but several names need fixing: Yup'ik peoples are placed in the 'north', Unangan is used as if it were the general name, the Iñupiaq spelling akutuq and the Iñupiaq maktak are missing, St. Lawrence Island Yupik and Eyak are left out, and akutaq is labeled with 'Eskimo ice cream' as if it were its name. The botulism pitfall uses 'Never' about practices Alaska Native cooks do carry on, and the seal oil technique says 'sealed', which cuts against health guidance on air circulation.",
+  "corrections": [
+    {
+      "field": "about",
+      "current": "this is the cooking of the Iñupiat and Yup'ik and Cup'ik of the north and west",
+      "proposed": "this is the cooking of the Iñupiat of the north and northwest; the Yup'ik, Cup'ik and St. Lawrence Island Yupik of the west and southwest",
+      "why": "Yup'ik and Cup'ik homelands are southwestern Alaska (Yukon-Kuskokwim Delta, Bristol Bay, Nunivak), not the north; Iñupiat are the northern people. St. Lawrence Island Yupik are a distinct people and language and are missing. Note Chevak people write Cup'ik, Nunivak people write Cup'ig.",
+      "sources": [
+        "https://uaf.edu/ankn/alaska-native-cultural-re/index.php",
+        "https://commerce.alaska.gov/web/dcra/AKNativeLanguagePreservationAdvisoryCouncil/Languages"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the Unangan (Aleut)",
+      "proposed": "the Unangax̂ (Aleut)",
+      "why": "Unangax̂ is the self-given term the National Park Service and the Alaska Native Language Center give. Unangan is only the eastern-dialect plural (Unangas in the western dialect), so it is not the neutral general name. 'Aleut' was introduced by Russian fur traders but is still used by some, including in organization names.",
+      "sources": [
+        "https://www.nps.gov/aleu/learn/historyculture/unangax-history-and-culture.htm",
+        "https://uaf.edu/anlc/languages-move/aleut.php"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the Alutiiq (Sugpiaq) of the islands and Gulf coast",
+      "proposed": "the Alutiiq (Sugpiaq) of the Kodiak archipelago, Alaska Peninsula, Kenai and Prince William Sound coasts",
+      "why": "Correct names. The Alutiiq Museum says Alutiiq is the most common self-designator on Kodiak and Sugpiaq ('real person') is preferred especially on the Kenai Peninsula and in Anchorage, so giving both is right. Wording change is optional (clarifies 'islands' vs the Aleutians).",
+      "sources": [
+        "https://alutiiqmuseum.org/alutiiq-people/language/lessons/alutiiq-what-is-in-a-name/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the Athabascan nations of the interior",
+      "proposed": "the Athabascan peoples of the interior, among them the Dena'ina, Koyukon, Gwich'in and Ahtna",
+      "why": "'Athabascan' is the usual English term in Alaska (used by ANKN and UAA; 'Dene' is mainly a Canadian usage and should not replace it). It covers eleven distinct languages and peoples, so naming a few avoids treating them as one nation. Tanana Chiefs Conference itself says 'Interior Alaska Native people'.",
+      "sources": [
+        "https://uaf.edu/ankn/alaska-native-cultural-re/index.php",
+        "https://commerce.alaska.gov/web/dcra/AKNativeLanguagePreservationAdvisoryCouncil/Languages",
+        "https://www.tananachiefs.org/about/",
+        "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/fish-ice-cream/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "and the Tlingit, Haida and Tsimshian of the southeast",
+      "proposed": "and the Eyak, Tlingit (Lingít), Haida and Tsimshian of the southeast",
+      "why": "Eyak (dAxhunhyuuga') is an Alaska Native people and language of the Copper River delta / Cordova area and is missing. Tsimshian presence in Alaska dates from 1887, when about 800 Tsimshian moved from British Columbia to Annette Island (Metlakatla); fine to include, but do not present Tsimshian food in Alaska as pre-contact Alaskan.",
+      "sources": [
+        "https://commerce.alaska.gov/web/dcra/AKNativeLanguagePreservationAdvisoryCouncil/Languages",
+        "https://alaskapublic.org/2017/08/11/ak-metlakatla-residents-celebrate-their-communitys-130th-birthday"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "akutaq (a whipped mix of fat, berries and sometimes flaked fish, called Eskimo ice cream)",
+      "proposed": "akutaq (Yup'ik; akutuq in Iñupiaq, vanhgiq in Deg Xinag Athabascan), whipped fat with berries and sometimes flaked fish",
+      "why": "Do not present 'Eskimo ice cream' as the dish's name. The Alaska Native Language Center says 'Eskimo' is now considered unacceptable by many or even most Alaska Natives as a colonial name; the Inuit Circumpolar Council resolved that 'Eskimo' is not an Inuit term and asked that 'Inuit' be used instead; federal law dropped the word in 2016. Some Alaska Natives and organizations (Nome Eskimo Community, Alaska Eskimo Whaling Commission) still use it for themselves, so it can be mentioned only as a common English nickname, not used as the label. The tribally linked UAA Alaska Traditional Kitchen recipe avoids it, calling the dish 'Fish Ice Cream' and listing Vanhgiq (Deg'itan Athabascan), Akutaq (Yup'ik), Akutuq (Iñupiaq) and Agutuk. A Northwest Arctic Iñupiaq fish book writes 'Akutuq, whipped fat dessert/spread'.",
+      "sources": [
+        "https://uaf.edu/anlc/resources/inuit-eskimo/",
+        "https://www.inuitcircumpolar.com/wp-content/uploads/2019/01/iccexcouncilresolutiononterminuit.pdf",
+        "https://alaskapublic.org/news/2016-05-31/despite-federal-changes-eskimo-still-in-use-in-western-alaska",
+        "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/fish-ice-cream/",
+        "https://edit.doi.gov/sites/doi.gov/files/uploads/02-023_iqualich_niginaqtuat_fish_that_we_eat_final.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "muktuk (whale skin and blubber)",
+      "proposed": "maktak (Iñupiaq; often written muktuk in English), whale skin with blubber",
+      "why": "The Anchorage Museum gives maktak as the North Slope Iñupiaq word and mangtak for St. Lawrence Island Yupik; 'muktuk' is the widespread English spelling (used by NPS). Showing the Iñupiaq form first is more respectful; keep muktuk as the English gloss.",
+      "sources": [
+        "https://www.anchoragemuseum.org/media/13496/bowhead-whale-teaching-resource.pdf",
+        "https://home.nps.gov/bela/learn/historyculture/subsistence.htm",
+        "https://home.nps.gov/cakr/learn/historyculture/subsistence-in-cape-krusenstern.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "and fish soup with rice, which became common after contact",
+      "proposed": "",
+      "why": "Rice is certainly post-contact, but I found no source establishing fish-and-rice soup as a representative regional dish; replace it in the 'about' with better-attested dishes (half-dried salmon in seal oil, herring eggs on hemlock boughs). Can stay elsewhere as a post-contact home dish if a source is found.",
+      "sources": [],
+      "confidence": "LOW"
+    },
+    {
+      "field": "flavors",
+      "current": "tundra berries: cloudberry (salmonberry), blueberry, crowberry, lingonberry (low-bush cranberry)",
+      "proposed": "tundra berries: cloudberry (called salmonberry or lowbush salmonberry in western and northern Alaska), blueberry, crowberry (blackberry), lingonberry (low-bush cranberry)",
+      "why": "UAF Cooperative Extension lists the Alaska names 'lowbush salmonberry, aqpik, baked apple berry and cloudberry'. In Southeast, 'salmonberry' means the different tall-cane Rubus spectabilis (listed by Tlingit & Haida), so the qualifier avoids a mix-up. Iñupiaq names per NPS: aqpik (salmonberry/cloudberry), asiavik (blueberry), asiak (crowberry), kimmiynaq (low-bush cranberry), as the NPS page spells them.",
+      "sources": [
+        "https://uaf.edu/ces/publications/database/food/cloudberries.php",
+        "https://tlingitandhaida.gov/service/foodsecurity/",
+        "https://home.nps.gov/bela/learn/historyculture/subsistence.htm"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "smoke from alder or cottonwood for salmon",
+      "proposed": "smoke from cottonwood or alder for salmon (whichever grows locally)",
+      "why": "Both are confirmed in the Yukon-Kuskokwim region (cottonwood fire at a Kuskokwim fish camp; KYUK shows strips smoked with alder). Current text is fine; minor wording only.",
+      "sources": [
+        "https://www.adn.com/rural-alaska/article/kuskokwim-river-fish-camp-smokehouses-fill-fish-and-tradition/2014/07/20/",
+        "https://www.kyuk.org/programs/2018-06-26/smoking-fish-with-alder-wood"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "Labrador tea leaves (Hudson Bay tea) in broths and tea",
+      "proposed": "Labrador tea leaves (Hudson Bay tea) brewed as tea",
+      "why": "Hudson Bay tea is a confirmed traditional plant (listed by Tlingit & Haida). I could not confirm its use as a broth seasoning.",
+      "sources": [
+        "https://tlingitandhaida.gov/service/foodsecurity/"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "field": "flavors",
+      "current": "seal oil (coastal dipping fat and seasoning)",
+      "proposed": "seal oil (coastal dipping fat, seasoning and preservative)",
+      "why": "Seal oil is also used to preserve other foods (greens, berries, meat) and is mixed into dishes such as Yup'ik meluk (fermented salmon eggs with seal oil) and Iñupiaq qiniktaq (dried meat in seal oil).",
+      "sources": [
+        "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1991_22.pdf",
+        "https://www.adn.com/rural-alaska/article/kuskokwim-river-fish-camp-smokehouses-fill-fish-and-tradition/2014/07/20/",
+        "https://home.nps.gov/bela/learn/historyculture/subsistence.htm"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Rendering seal oil and storing it cool and sealed.",
+      "proposed": "Rendering seal oil from blubber (traditionally in a seal-skin poke) and keeping it cold or frozen.",
+      "why": "'Sealed' contradicts the health guidance: CDC and the State of Alaska warn against aging foods in sealed plastic or glass because they cut off air; seal oil caused 14 of the botulism events in the CDC review. Seal pokes are the traditional container. CDC advises keeping these foods below 37 F (3 C).",
+      "sources": [
+        "https://www.cdc.gov/botulism/prevention/alaska-native-foods.html",
+        "https://health.alaska.gov:443/dph/Epi/id/SiteAssets/Pages/Botulism/BotulismFactSheet.pdf",
+        "https://wwwnc.cdc.gov/eid/article/10/9/03-0745",
+        "https://www.ktoo.org/?p=242565"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Air drying and smoking fish on racks in strips, half-dried for softer fish or fully dried for storage.",
+      "proposed": "Splitting salmon and air-drying or smoking it on racks or in smokehouses, as strips or butterflied slabs; half-dried (Yup'ik egamaarrluk, Iñupiaq iyamaagjuk) for softer fish, fully dried for storage.",
+      "why": "Accurate as written; this adds the attested Yup'ik and Iñupiaq names for half-dried fish and the butterflied cut used at fish camps.",
+      "sources": [
+        "https://www.adn.com/rural-alaska/article/kuskokwim-river-fish-camp-smokehouses-fill-fish-and-tradition/2014/07/20/",
+        "https://www.kyuk.org/programs/2018-06-26/smoking-fish-with-alder-wood",
+        "https://edit.doi.gov/sites/doi.gov/files/uploads/02-023_iqualich_niginaqtuat_fish_that_we_eat_final.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Freezing outdoors and eating frozen fish or meat thinly sliced (quaq), dipped in seal oil.",
+      "proposed": "Freezing outdoors and eating frozen raw fish or meat (Iñupiaq quaq) thinly sliced or in cubes, dipped in seal oil.",
+      "why": "Quaq is attested as Iñupiaq for frozen fish (NANA region fish book) and for frozen whale meat cut in cubes (NPS Bering Land Bridge). Tag it as Iñupiaq so the AI does not use it for Yup'ik or Athabascan dishes.",
+      "sources": [
+        "https://edit.doi.gov/sites/doi.gov/files/uploads/02-023_iqualich_niginaqtuat_fish_that_we_eat_final.pdf",
+        "https://home.nps.gov/bela/learn/historyculture/subsistence.htm",
+        "https://home.nps.gov/cakr/learn/historyculture/subsistence-in-cape-krusenstern.htm"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Never home-ferment fish, fish heads, seal flipper or beaver tail, or store seal oil warm or sealed in plastic: Alaska has the highest botulism rate in the US because of these foods.",
+      "proposed": "Do not write home recipes for fermented fish heads or eggs, seal or walrus flipper, beaver tail or whale, or for aged seal oil: these traditional foods cause nearly all of Alaska's foodborne botulism, which has the highest rate of any US state, mostly when aged in plastic or glass instead of the old grass-lined pits. Health guidance is to keep them below 37 F (3 C) and boil fermented foods 10 minutes before eating; freezing does not destroy the toxin.",
+      "why": "Avoids 'Never' about practices Alaska Native cooks do continue, and matches the actual guidance. CDC lists fermented fish heads, fish eggs, beaver tail, seal, walrus and whale, seal oil and dried unsalted fish; recommends the traditional grass-lined pit, no plastic or glass containers, below 37 F, and boiling 10 minutes. ANTHC: do not ferment in sealed plastic; boil at least 10 minutes to 212 F. CDC's Emerging Infectious Diseases review found the highest US incidence in Alaska, all cases from traditional Alaska Native foods, worsened by plastic/glass containers. State of Alaska: freezing does not destroy the toxin.",
+      "sources": [
+        "https://www.cdc.gov/botulism/prevention/alaska-native-foods.html",
+        "https://www.cdc.gov/botulism/botulism-alaska-foods.html",
+        "https://www.anthc.org/wp-content/uploads/2021/07/Preventing-Foodborne-Botulism.docx",
+        "https://wwwnc.cdc.gov/eid/article/10/9/03-0745",
+        "https://health.alaska.gov:443/dph/Epi/id/SiteAssets/Pages/Botulism/BotulismFactSheet.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Calling everyone in Alaska Eskimo or treating Iñupiaq coastal food as the food of interior Athabascan or southeastern Tlingit cooks.",
+      "proposed": "Calling people or dishes 'Eskimo' (many Alaska Natives find it a colonial label, though some use it for themselves), or treating Iñupiaq or Yup'ik coastal food as the food of interior Athabascan or southeastern Tlingit, Haida and Tsimshian cooks.",
+      "why": "Extends the rule to dish names such as 'Eskimo ice cream' and reflects the documented split in usage.",
+      "sources": [
+        "https://uaf.edu/anlc/resources/inuit-eskimo/",
+        "https://alaskapublic.org/news/2016-05-31/despite-federal-changes-eskimo-still-in-use-in-western-alaska",
+        "https://www.inuitcircumpolar.com/wp-content/uploads/2019/01/iccexcouncilresolutiononterminuit.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Suggesting marine mammal meat or oil as something to buy; it is legal to hunt only for Alaska Natives.",
+      "proposed": "Suggesting marine mammal meat or oil as something to buy: only Alaska Natives may hunt marine mammals, edible portions may be sold only in Alaska Native villages and towns, and bowhead whale meat and maktak may not be sold by anyone.",
+      "why": "NOAA Fisheries: illegal to hunt unless Alaska Native; non-ESA-listed edible portions sold only in Native towns or villages (Anchorage, Fairbanks and Juneau count); bowhead and Cook Inlet beluga cannot be bought or sold by anyone.",
+      "sources": [
+        "https://www.fisheries.noaa.gov/alaska/outreach-and-education/marine-mammal-parts-and-products-alaska"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Turning akutaq into a sweet whipped-cream dessert; it is built on fat (traditionally caribou or seal fat, today often shortening) and berries or fish.",
+      "proposed": "Turning akutaq into a whipped-cream dessert; it is built on whipped fat (traditionally caribou, moose or marine mammal fat or seal oil, today often shortening) with berries or fish, and today usually some sugar.",
+      "why": "UAA's recipe lists moose or caribou tallow and walrus, seal or seal oil as traditional fats, notes shortening came with commodity foods, and its modern recipe includes sugar, so 'sweet' alone is not the error.",
+      "sources": [
+        "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/fish-ice-cream/",
+        "https://home.nps.gov/bela/learn/historyculture/subsistence.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "allergen_notes",
+      "current": "Fish is central; marine mammal products are not sold commercially outside Alaska Native communities.",
+      "proposed": "Fish is central; marine mammal foods are sold only in Alaska Native villages and towns, and bowhead not at all.",
+      "why": "Precise version of the NOAA rule.",
+      "sources": [
+        "https://www.fisheries.noaa.gov/alaska/outreach-and-education/marine-mammal-parts-and-products-alaska"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "sources",
+      "current": "Alaska Native Tribal Health Consortium, Traditional Food Guide for Alaska Native Cancer Survivors, 2008",
+      "proposed": "Alaska Native Tribal Health Consortium, Preventing Foodborne Botulism (anthc.org)",
+      "why": "I did not open the 2008 guide in this session; the ANTHC botulism sheet was read and supports the safety text. Keep the 2008 guide only if someone verifies it.",
+      "sources": [
+        "https://www.anthc.org/wp-content/uploads/2021/07/Preventing-Foodborne-Botulism.docx"
+      ],
+      "confidence": "LOW"
+    }
+  ],
+  "additions": [
+    {
+      "field": "signature_ingredients",
+      "proposed": "herring eggs (roe) on hemlock boughs or kelp, Southeast (substitute: none; leave out or use a little salmon roe and say it is a stand-in)",
+      "why": "Herring eggs are a central Tlingit spring food; Sitka harvesters set hemlock trees or kelp in spawning waters. Listed by Tlingit & Haida as a traditional food.",
+      "sources": [
+        "https://uas.alaska.edu/about/press-releases/2019/191122-herring-roe.html",
+        "https://tlingitandhaida.gov/service/foodsecurity/",
+        "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1991_22.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "whitefish and sheefish (substitute: lake whitefish or another mild white fish)",
+      "why": "UAA's Athabascan vanhgiq recipe uses sheefish; whitefish are core Interior and Northwest foods.",
+      "sources": [
+        "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/fish-ice-cream/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "proposed": "dried black seaweed, beach asparagus and spruce tips (Southeast)",
+      "why": "Seaweed, beach asparagus and spruce tips are listed by Tlingit & Haida; seaweed is dried and cooked with fish eggs.",
+      "sources": [
+        "https://tlingitandhaida.gov/service/foodsecurity/",
+        "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1991_22.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "proposed": "Setting hemlock boughs or kelp in spring herring-spawning waters to collect eggs (Tlingit and other Southeast peoples).",
+      "why": "Core Southeast technique missing from a list that is otherwise Arctic-coast focused.",
+      "sources": [
+        "https://uas.alaska.edu/about/press-releases/2019/191122-herring-roe.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Treating Tsimshian food in Alaska as pre-contact Alaskan: the Tsimshian community at Metlakatla moved from British Columbia in 1887.",
+      "why": "Pre-contact vs post-contact framing.",
+      "sources": [
+        "https://alaskapublic.org/2017/08/11/ak-metlakatla-residents-celebrate-their-communitys-130th-birthday"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "proposed_about": "Covering Alaska's Arctic coast, tundra, river valleys, islands and southeastern rainforest, this is the cooking of the Iñupiat of the north and northwest; the Yup'ik, Cup'ik and St. Lawrence Island Yupik of the west and southwest; the Unangax̂ (Aleut) and Alutiiq (Sugpiaq) of the Aleutians and Gulf coast; the Athabascan peoples of the interior, among them the Dena'ina, Koyukon, Gwich'in and Ahtna; and the Eyak, Tlingit, Haida and Tsimshian of the southeast. Food follows the seasons: salmon split and dried or smoked at fish camp, whitefish and sheefish, caribou and moose, waterfowl, whale, walrus and seal for coastal hunters, herring eggs and seaweed in the southeast, and tundra berries picked by the bucket. Seal oil is the everyday dip and preservative on the coast. Representative dishes include half-dried salmon dipped in seal oil, akutaq (Yup'ik; akutuq in Iñupiaq), whipped fat with berries and sometimes fish, maktak (whale skin and blubber), Athabascan moose soup, and herring eggs on hemlock boughs.",
+  "sources_read": [
+    "https://www.cdc.gov/botulism/prevention/alaska-native-foods.html",
+    "https://www.cdc.gov/botulism/botulism-alaska-foods.html",
+    "https://wwwnc.cdc.gov/eid/article/10/9/03-0745",
+    "https://www.anthc.org/wp-content/uploads/2021/07/Preventing-Foodborne-Botulism.docx",
+    "https://health.alaska.gov:443/dph/Epi/id/SiteAssets/Pages/Botulism/BotulismFactSheet.pdf",
+    "https://uaf.edu/anlc/resources/inuit-eskimo/",
+    "https://www.inuitcircumpolar.com/wp-content/uploads/2019/01/iccexcouncilresolutiononterminuit.pdf",
+    "https://alaskapublic.org/news/2016-05-31/despite-federal-changes-eskimo-still-in-use-in-western-alaska",
+    "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/recipes/",
+    "https://www.uaa.alaska.edu/academics/college-of-health/cip/ak-traditional-kitchen/fish-ice-cream/",
+    "https://home.nps.gov/bela/learn/historyculture/subsistence.htm",
+    "https://home.nps.gov/cakr/learn/historyculture/subsistence-in-cape-krusenstern.htm",
+    "https://www.anchoragemuseum.org/media/13496/bowhead-whale-teaching-resource.pdf",
+    "https://edit.doi.gov/sites/doi.gov/files/uploads/02-023_iqualich_niginaqtuat_fish_that_we_eat_final.pdf",
+    "https://www.nps.gov/aleu/learn/historyculture/unangax-history-and-culture.htm",
+    "https://uaf.edu/anlc/languages-move/aleut.php",
+    "https://uaf.edu/ankn/alaska-native-cultural-re/index.php",
+    "https://commerce.alaska.gov/web/dcra/AKNativeLanguagePreservationAdvisoryCouncil/Languages",
+    "https://www.tananachiefs.org/about/",
+    "https://alutiiqmuseum.org/alutiiq-people/language/lessons/alutiiq-what-is-in-a-name/",
+    "https://tlingitandhaida.gov/service/foodsecurity/",
+    "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1991_22.pdf",
+    "https://uas.alaska.edu/about/press-releases/2019/191122-herring-roe.html",
+    "https://alaskapublic.org/2017/08/11/ak-metlakatla-residents-celebrate-their-communitys-130th-birthday",
+    "https://www.fisheries.noaa.gov/alaska/outreach-and-education/marine-mammal-parts-and-products-alaska",
+    "https://www.ktoo.org/?p=242565",
+    "https://uaf.edu/ces/publications/database/food/cloudberries.php",
+    "https://www.adn.com/rural-alaska/article/kuskokwim-river-fish-camp-smokehouses-fill-fish-and-tradition/2014/07/20/",
+    "https://www.kyuk.org/programs/2018-06-26/smoking-fish-with-alder-wood"
+  ]
+}

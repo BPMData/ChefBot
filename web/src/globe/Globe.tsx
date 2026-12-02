@@ -93,6 +93,8 @@ function arc([lon1, lat1]: LngLat, [lon2, lat2]: LngLat) {
 /** Set once the person touches a spinning globe, so it stays still for the rest of the visit. */
 let spinStopped = false;
 const spinDegreesPerSecond = 4;
+// The way back from a layer names what the parent map shows, not just the country.
+const leaveLabels: Record<string, string> = { united_states: 'U.S. regional cuisines' };
 
 /**
  * The cuisine globe. On its own screen it drills down through `path`; `compact` is the smaller globe at the
@@ -539,7 +541,7 @@ export default function Globe({
           onClick={() => (onLayer ? back?.() : layer && choose(layer))}
         >
           {onLayer ? <ArrowLeft size={16} aria-hidden="true" /> : <Layers size={16} aria-hidden="true" />}
-          {onLayer ? label(parent!) + ' map' : label(layer!)}
+          {onLayer ? (leaveLabels[parent!] ?? label(parent!) + ' map') : label(layer!)}
         </button>
       )}
       {hovered && <output className="globe-location">{label(hovered)}</output>}
