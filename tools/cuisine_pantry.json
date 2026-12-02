@@ -987,5 +987,55 @@
     "apple cider vinegar",
     "sorghum syrup",
     "apple butter"
+  ],
+  "us_native_northeast": [
+    "wild rice",
+    "hominy (canned or dried) and stone-ground cornmeal",
+    "dried heirloom beans",
+    "pure maple syrup or maple sugar",
+    "sunflower oil",
+    "dried cranberries or blueberries",
+    "onions or ramps"
+  ],
+  "us_native_southeast": [
+    "hominy and stone-ground white grits or cornmeal",
+    "dried beans and field peas",
+    "pecans or hickory nuts",
+    "sunflower oil",
+    "onions",
+    "dried persimmons or other dried fruit"
+  ],
+  "us_native_plains": [
+    "dried bison or beef jerky without added sugar",
+    "dried corn or hominy",
+    "dried beans",
+    "dried chokecherries, cranberries or other tart berries",
+    "sunflower seeds",
+    "onions"
+  ],
+  "us_native_southwest": [
+    "blue cornmeal",
+    "dried hominy (posole)",
+    "dried tepary or pinto beans",
+    "dried red chile or pure red chile powder",
+    "pine nuts",
+    "onions",
+    "sunflower oil or lard (Spanish-era)"
+  ],
+  "us_native_pacific": [
+    "smoked or dried salmon",
+    "dried seaweed (nori or laver)",
+    "wild rice or acorn flour",
+    "dried huckleberries or blueberries",
+    "hazelnuts",
+    "onions"
+  ],
+  "us_native_alaska": [
+    "dried or smoked salmon",
+    "frozen wild berries",
+    "pilot bread or plain crackers",
+    "rice",
+    "vegetable shortening or neutral oil",
+    "onions"
   ]
 }

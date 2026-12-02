@@ -550,6 +550,7 @@ function App() {
                 tree={tree}
                 path={mapPath}
                 cameras={globeCameras}
+                back={back}
                 choose={(id) =>
                   tree.nodes[id]?.children?.length
                     ? openCuisine({ mapPath: [...mapPath, id] })

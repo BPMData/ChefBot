@@ -9,6 +9,7 @@
     "africa": { "center": [18, 0], "zoom": 2.1, "bearing": 0, "pitch": 0 },
     "oceania": { "center": [147, -31], "zoom": 2.15, "bearing": 0, "pitch": 0 },
     "united_states": { "center": [-96.5, 38.5], "zoom": 2.55, "bearing": 0, "pitch": 0 },
+    "us_native": { "center": [-112, 51.5], "zoom": 1.7, "bearing": 0, "pitch": 0 },
     "mexico": { "center": [-100.5, 23], "zoom": 3.3, "bearing": 0, "pitch": 0 },
     "caribbean": { "center": [-75.5, 19.5], "zoom": 3.85, "bearing": 0, "pitch": 0 },
     "china": { "center": [110, 31], "zoom": 3.2, "bearing": 0, "pitch": 0 },

@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { ArrowLeft, Layers } from 'lucide-react';
 import { Map as MapLibreMap, NavigationControl, type ExpressionSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import geography from '../../../src/chefbot/maps/globe.json';
@@ -96,6 +97,9 @@ const spinDegreesPerSecond = 4;
 /**
  * The cuisine globe. On its own screen it drills down through `path`; `compact` is the smaller globe at the
  * top of the home page, which only shows continents and can spin slowly until the first touch.
+ *
+ * A branch inside a country that has no outline on the country's map (Native American in the United States)
+ * is a separate layer: a glowing switch in the map's corner opens it, and a switch on the layer goes `back`.
  */
 export default function Globe({
   tree,
@@ -105,6 +109,7 @@ export default function Globe({
   compact = false,
   spin = false,
   onFail,
+  back,
 }: {
   tree: CuisineTree;
   path: string[];
@@ -113,6 +118,7 @@ export default function Globe({
   compact?: boolean;
   spin?: boolean;
   onFail?: () => void;
+  back?: () => void;
 }) {
   const host = useRef<HTMLDivElement>(null);
   const map = useRef<MapLibreMap | null>(null);
@@ -128,6 +134,7 @@ export default function Globe({
   const [callouts, setCallouts] = useState<Callout[]>([]);
   const [settled, setSettled] = useState(false);
   const lastAnchors = useRef(new Map<string, { x: number; y: number }>());
+  const switchButton = useRef<HTMLButtonElement>(null);
 
   const children = level === 'world' ? tree.roots : (tree.nodes[level]?.children ?? []);
   const anyId = children.find((id) => tree.nodes[id]?.kind === 'any');
@@ -136,6 +143,11 @@ export default function Globe({
     [children, level, tree]
   );
   const label = (id: string) => (id === 'americas' ? 'The Americas' : cuisineLabel(id, tree));
+  const isLayer = (parent: string | undefined, id: string) =>
+    !!parent && parent !== 'world' && !!tree.nodes[id]?.children?.length && !anchors[parent]?.[id];
+  const layer = compact ? undefined : children.find((id) => isLayer(level, id));
+  const parent = path.at(-2);
+  const onLayer = !compact && !!back && isLayer(parent, level);
   const regionBoxes = useMemo(() => {
     const boxes = new Map<string, [number, number, number, number]>();
     for (const feature of features ?? []) {
@@ -168,6 +180,14 @@ export default function Globe({
       : palette.get(level + '/' + id)) ?? '#ff9a70';
   const layoutInputs = useRef({ choices, regionBoxes, level, label });
   layoutInputs.current = { choices, regionBoxes, level, label };
+
+  /** The corner switch's box, so no chip is placed under it. */
+  function reserved() {
+    const button = switchButton.current;
+    if (!button) return [];
+    const { offsetLeft: left, offsetTop: top, offsetWidth: width, offsetHeight: height } = button;
+    return [{ left, top, right: left + width, bottom: top + height }];
+  }
 
   /**
    * Screen positions of the current level's anchors. One on the far side of the globe is drawn at the
@@ -209,7 +229,8 @@ export default function Globe({
           return { id, anchor, size, width: chipWidth(label(id)), height, behind: anchor.behind };
         }),
         element.clientWidth,
-        element.clientHeight
+        element.clientHeight,
+        reserved()
       )
     );
     lastAnchors.current = points;
@@ -510,6 +531,17 @@ export default function Globe({
           ))}
         </div>
       )}
+      {!failed && (layer || onLayer) && (
+        <button
+          ref={switchButton}
+          type="button"
+          className={'globe-layer-switch' + (onLayer ? ' leave' : '')}
+          onClick={() => (onLayer ? back?.() : layer && choose(layer))}
+        >
+          {onLayer ? <ArrowLeft size={16} aria-hidden="true" /> : <Layers size={16} aria-hidden="true" />}
+          {onLayer ? label(parent!) + ' map' : label(layer!)}
+        </button>
+      )}
       {hovered && <output className="globe-location">{label(hovered)}</output>}
       {failed && (
         <p className="globe-message" role="status">
@@ -548,6 +580,12 @@ export default function Globe({
                   {label(id)}
                 </button>
               ))}
+              {layer && (
+                <button className="secondary" type="button" onClick={() => choose(layer)}>
+                  <Layers size={14} aria-hidden="true" />
+                  {label(layer)}
+                </button>
+              )}
             </div>
           </details>
         </div>

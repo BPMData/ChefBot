@@ -72,9 +72,13 @@ export function RegionIcon({ level, id }: { level?: Level | null; id: string }) 
 }
 
 export function CuisineMap({ levelId, regionId, label }: { levelId: string; regionId: string; label: string }) {
-  const level = useMapLevel(levelId);
-  const selected = level?.regions.find((region) => region.id === regionId);
-  if (!level || !selected) return null;
+  const parent = useMapLevel(levelId);
+  const region = parent?.regions.find((item) => item.id === regionId);
+  // A layer with no outline on its parent's map (Native American in the US) shows its own map, all of it lit.
+  const own = useMapLevel(parent && !region ? regionId : '');
+  const level = region ? parent : own;
+  const picked = region ? [region] : (own?.regions ?? []);
+  if (!level || !picked.length) return null;
   const bounds: Bounds = [Infinity, Infinity, -Infinity, -Infinity];
   for (const ring of [...level.background, ...level.regions.flatMap((region) => region.polygons)]) {
     for (const [x, y] of ring) {
@@ -84,7 +88,7 @@ export function CuisineMap({ levelId, regionId, label }: { levelId: string; regi
       bounds[3] = Math.max(bounds[3], y);
     }
   }
-  const tiny = selected.bbox[2] - selected.bbox[0] < 15 || selected.bbox[3] - selected.bbox[1] < 15;
+  const tiny = picked.filter(({ bbox }) => bbox[2] - bbox[0] < 15 || bbox[3] - bbox[1] < 15);
   return (
     <svg className="cuisine-map" viewBox={viewBox(bounds, 9)} role="img" aria-label={label + ' region highlighted'}>
       {level.inset_boxes?.map(([x, y, x1, y1]) => (
@@ -94,8 +98,10 @@ export function CuisineMap({ levelId, regionId, label }: { levelId: string; regi
       {level.regions.map((region) => (
         <path className="map-land" key={region.id} d={outline(region.polygons)} />
       ))}
-      <path className="map-pick" d={outline(selected.polygons)} />
-      {tiny && <circle cx={selected.center[0]} cy={selected.center[1]} r="4" className="map-pick" />}
+      <path className="map-pick" d={outline(picked.flatMap((item) => item.polygons))} />
+      {tiny.map(({ id, center }) => (
+        <circle key={id} cx={center[0]} cy={center[1]} r="4" className="map-pick" />
+      ))}
     </svg>
   );
 }

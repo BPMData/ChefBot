@@ -979,12 +979,7 @@ class ChefBotApp:
                     ))
             else:
                 crumbs = cuisines.path(branch_id)
-                parent_id = None
-                if len(crumbs) > 1:
-                    for cont in cuisines.continents():
-                        if any(c["id"] == branch_id for c in cuisines.children(cont["id"])):
-                            parent_id = cont["id"]
-                            break
+                parent_id = cuisines.parent(branch_id) if len(crumbs) > 1 else None
                 controls.append(ft.Row([
                     ft.IconButton(ft.Icons.ARROW_BACK, tooltip="Back",
                                   on_click=lambda _, pid=parent_id: switch_to(pid)),
@@ -1489,6 +1484,17 @@ class ChefBotApp:
             self.page.update()
             self._open_map_cuisine_sheet(region_id)
 
+    def _open_map_layer(self, layer_id: str):
+        """Switches the map to a separate layer of the current level (Native American on the US map)."""
+        if not self.on_map or not maps.has_sublevel(layer_id):
+            return
+        self.map_highlight_id = None
+        self.map_stack.append(layer_id)
+        self._render_map_level(transition=("in", ft.Alignment(0, 0)))
+        self.page.update()
+        if self._map_pending and isinstance(self.page, ft.Page):
+            self._run(self._play_map_transition)
+
     def _open_map_cuisine_sheet(self, node_id: str):
         node = cuisines.resolve(node_id) or cuisines.get(node_id)
         if not node:
@@ -1802,6 +1808,15 @@ class ChefBotApp:
                         any_node["label"],
                         icon=ft.Icons.PUBLIC,
                         on_click=lambda _, aid=any_id: self._open_map_cuisine_sheet(aid),
+                    ))
+            # A branch with no outline on this map (Native American in the US) is its own layer.
+            region_ids = {r["id"] for r in lvl["regions"]}
+            for child in cuisines.children(level_id):
+                if child["kind"] == "country" and child["id"] not in region_ids and maps.has_sublevel(child["id"]):
+                    header_actions.append(ft.FilledTonalButton(
+                        child["label"],
+                        icon=ft.Icons.LAYERS,
+                        on_click=lambda _, cid=child["id"]: self._open_map_layer(cid),
                     ))
 
         top_bar = ft.Container(

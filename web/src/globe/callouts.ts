@@ -26,7 +26,7 @@ export type Callout = {
   behind: boolean;
 };
 
-type Rect = { left: number; top: number; right: number; bottom: number };
+export type Rect = { left: number; top: number; right: number; bottom: number };
 
 const margin = 6;
 const gap = 4;
@@ -69,8 +69,8 @@ function lineHitsRect(line: Segment, rect: Rect) {
   return false;
 }
 
-/** Lays out chips for a frame of `width` by `height` pixels. */
-export function layoutCallouts(items: CalloutInput[], width: number, height: number): Callout[] {
+/** Lays out chips for a frame of `width` by `height` pixels, keeping them off the `reserved` boxes. */
+export function layoutCallouts(items: CalloutInput[], width: number, height: number, reserved: Rect[] = []): Callout[] {
   const anchors = items.map((item) => {
     const { x, y } = item.anchor;
     const inside = x >= margin && x <= width - margin && y >= margin && y <= height - margin;
@@ -127,6 +127,7 @@ export function layoutCallouts(items: CalloutInput[], width: number, height: num
     const rect = rectAt(spot.x, spot.y, item.width, item.height);
     if (rect.left < margin || rect.top < margin || rect.right > width - margin || rect.bottom > height - margin)
       return null;
+    if (reserved.some((box) => overlaps(rect, box))) return null;
     const moved = !anchor.inside || !!item.behind || spot.base > 0;
     const line = moved ? { x1: anchor.x, y1: anchor.y, x2: spot.x, y2: spot.y } : null;
     let cost = spot.base;

@@ -37,7 +37,7 @@ COUNTRY_CHILDREN: dict[str, list[str]] = {
     "united_states": [
         "us_any", "us_cajun", "us_creole", "us_southern_soul", "us_tex_mex", "us_new_england",
         "us_italian_american", "us_new_mexican", "us_hawaiian",
-        "us_native_american", "us_pacific_northwest", "us_great_lakes", "us_appalachian",
+        "us_native", "us_pacific_northwest", "us_great_lakes", "us_appalachian",
     ],
     "mexico": [
         "mx_any", "mx_northern_baja", "mx_central_oaxacan", "mx_yucatan",
@@ -58,6 +58,22 @@ COUNTRY_CHILDREN: dict[str, list[str]] = {
         "italy_any", "northern_italy", "roman_central_italy", "southern_sicilian_italy",
     ],
 }
+
+# Branches nested under a country (a separate map layer in the apps). Each one's first child is its
+# "any" leaf. us_native_american keeps its old id (saved chats and favorites point at it) and becomes
+# the "Any Native American" choice under the Native American layer.
+NESTED_BRANCHES: dict[str, list[str]] = {
+    "us_native": [
+        "us_native_american", "us_native_northeast", "us_native_southeast", "us_native_plains",
+        "us_native_southwest", "us_native_pacific", "us_native_alaska",
+    ],
+}
+ANY_IDS = {"us_native_american"}
+
+
+def is_any(node_id: str) -> bool:
+    return node_id.endswith("_any") or node_id in ANY_IDS
+
 
 ADDITION_CONTINENT = {
     "tunisian": "africa",
@@ -98,6 +114,14 @@ ADDITION_CONTINENT = {
     "us_pacific_northwest": "americas",
     "us_great_lakes": "americas",
     "us_appalachian": "americas",
+    # Native American regions (2026-12-02)
+    "us_native": "americas",
+    "us_native_northeast": "americas",
+    "us_native_southeast": "americas",
+    "us_native_plains": "americas",
+    "us_native_southwest": "americas",
+    "us_native_pacific": "americas",
+    "us_native_alaska": "americas",
 }
 
 # Third batch (2026-11-15): research ids that replace an existing node in place.
@@ -119,6 +143,12 @@ PROMPT_NAMES: dict[str, str] = {
     "us_pacific_northwest": "Pacific Northwestern",
     "us_great_lakes": "Great Lakes and Upper Midwest",
     "us_appalachian": "Appalachian",
+    "us_native_northeast": "Northeastern and Great Lakes Native American",
+    "us_native_southeast": "Southeastern Native American",
+    "us_native_plains": "Great Plains Native American",
+    "us_native_southwest": "Southwestern Native American",
+    "us_native_pacific": "Pacific Coast and Plateau Native American",
+    "us_native_alaska": "Alaska Native",
     "quebecois": "Québécois",
     "mx_any": "Mexican",
     "mx_northern_baja": "Northern Mexican and Baja",
@@ -684,7 +714,7 @@ def build_all() -> dict[str, list[dict]]:
         "asia": [], "africa": [], "europe": [], "americas": [], "near_east": [], "oceania": [],
     }
     for add_name in ("additions.json", "additions_europe.json", "additions_americas.json",
-                     "third_batch.json", "fourth_batch.json"):
+                     "third_batch.json", "fourth_batch.json", "native_regions.json"):
         additions_path = RESULTS_DIR / add_name
         if additions_path.exists():
             for item in json.loads(additions_path.read_text(encoding="utf-8")):
@@ -693,6 +723,7 @@ def build_all() -> dict[str, list[dict]]:
                     additions_by_continent.setdefault(target, []).append(item)
 
     all_child_ids_under_countries = {cid for kids in COUNTRY_CHILDREN.values() for cid in kids}
+    all_child_ids_under_countries |= {cid for kids in NESTED_BRANCHES.values() for cid in kids}
     output: dict[str, list[dict]] = {}
 
     for cont_id, cont_label, cont_subtitle, cont_about in CONTINENT_SPECS:
@@ -753,7 +784,7 @@ def build_all() -> dict[str, list[dict]]:
                 if r["id"] == "united_states":
                     if "quebecois" in by_id:
                         merged.append(by_id["quebecois"])
-                    for us_kid in ("us_new_mexican", "us_hawaiian", "us_native_american",
+                    for us_kid in ("us_new_mexican", "us_hawaiian", "us_native", *NESTED_BRANCHES["us_native"],
                                    "us_pacific_northwest", "us_great_lakes", "us_appalachian"):
                         if us_kid in by_id:
                             merged.append(by_id[us_kid])
@@ -800,12 +831,19 @@ def build_all() -> dict[str, list[dict]]:
             if top_id in COUNTRY_CHILDREN:
                 # Order children: *_any first, then the rest in research order
                 research_kids = [r["id"] for r in kept_raw if r["id"] in COUNTRY_CHILDREN[top_id]]
-                any_kids = [cid for cid in research_kids if cid.endswith("_any")]
-                other_kids = [cid for cid in research_kids if not cid.endswith("_any")]
+                any_kids = [cid for cid in research_kids if is_any(cid)]
+                other_kids = [cid for cid in research_kids if not is_any(cid)]
                 ordered_kids = any_kids + other_kids
                 nodes.append(build_node(raw_node, "country", ordered_kids, overrides))
                 for cid in ordered_kids:
-                    ckind = "any" if cid.endswith("_any") else "cuisine"
+                    if cid in NESTED_BRANCHES:
+                        sub_kids = [k for k in NESTED_BRANCHES[cid] if k in raw_by_id]
+                        nodes.append(build_node(raw_by_id[cid], "country", sub_kids, overrides))
+                        for sid in sub_kids:
+                            skind = "any" if is_any(sid) else "cuisine"
+                            nodes.append(build_node(raw_by_id[sid], skind, [], overrides, pantry_map.get(sid)))
+                        continue
+                    ckind = "any" if is_any(cid) else "cuisine"
                     nodes.append(build_node(raw_by_id[cid], ckind, [], overrides, pantry_map.get(cid)))
             else:
                 ckind = "any" if top_id.endswith("_any") else "cuisine"

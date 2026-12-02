@@ -111,6 +111,11 @@ def children(node_id: str) -> list[dict]:
     return [_BY_ID[cid] for cid in node.get("children", []) if cid in _BY_ID]
 
 
+def parent(node_id: str) -> str | None:
+    """Return the id of node_id's parent branch, or None for a continent or an unknown id."""
+    return _PARENT_OF.get(node_id)
+
+
 def continents() -> list[dict]:
     """Return the six continent nodes in display order."""
     return [_BY_ID[cid] for cid in CONTINENT_FILES if cid in _BY_ID]

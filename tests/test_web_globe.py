@@ -40,7 +40,10 @@ def test_every_level_has_a_view_highlights_and_anchors():
         pending += [child["id"] for child in cuisines.children(level) if cuisines.children(child["id"])]
     assert set(views) == set(levels)
     for level in levels[1:]:
-        choices = [child["id"] for child in cuisines.children(level) if child["kind"] != "any"]
+        # A branch inside a country (Native American in the US) is a separate layer behind a switch, not a region
+        layer = cuisines.get(level)["kind"] == "country"
+        choices = [child["id"] for child in cuisines.children(level)
+                   if child["kind"] != "any" and not (layer and child["kind"] == "country")]
         assert set(anchors[level]) == set(choices), level
         for cuisine in choices:
             feature = features[(level, cuisine)]

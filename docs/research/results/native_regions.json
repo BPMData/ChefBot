@@ -1,0 +1,405 @@
+[
+  {
+    "id": "us_native",
+    "label": "Native American",
+    "subtitle": "Six regional foodways of the Indigenous United States",
+    "about": "Native American cooking is not one cuisine. Hundreds of sovereign nations cooked from very different lands: the lakes and hardwood forests of the Northeast, the river valleys of the Southeast, the grasslands of the Plains, the deserts and mesas of the Southwest, the salmon rivers and oak valleys of the Pacific coast, and the tundra and boreal forest of Alaska. This map splits Native American food into those six broad regions, which follow the culture areas museums and scholars use. Each region keeps pre-contact foodways distinct from foods that came with colonization (wheat, sheep, pork, dairy) and from reservation commodity rations such as frybread.",
+    "flavors": [],
+    "sweet_only": [],
+    "signature_ingredients": [],
+    "shortcuts": [],
+    "pitfalls": []
+  },
+  {
+    "id": "us_native_northeast",
+    "label": "Native Northeast",
+    "subtitle": "White corn, wild rice, maple, lake fish",
+    "about": "Covering the Atlantic coast from Maine to Virginia and inland through the Great Lakes to Minnesota, this is the cooking of the Haudenosaunee (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora), the Wampanoag, Narragansett, Lenape and other Algonquian coastal nations, and the Anishinaabe (Ojibwe, Odawa, Potawatomi), Menominee and Ho-Chunk of the Great Lakes. Village farmers grew the Three Sisters, with hulled white flint corn treated with hardwood ash at the center, while lake and river peoples harvested manoomin (wild rice) by canoe, tapped sugar maples each spring, and fished for whitefish, sturgeon and walleye. Coastal nations added quahogs, clams, oysters and eels. Representative dishes include Haudenosaunee hulled-corn soup with beans, boiled corn bread with beans wrapped in husks, Wampanoag nasaump (cornmeal porridge with berries and nuts) and succotash, Anishinaabe wild rice with maple and berries, and smoked or planked lake fish.",
+    "flavors": [
+      "maple sugar and maple syrup (savory glazes, seasoning squash, beans and wild rice)",
+      "hardwood ash (to hull and soften white flint corn into hominy; never eaten as a seasoning)",
+      "ramps and wild onions",
+      "wild ginger root (small amounts, simmered in broths)",
+      "staghorn sumac berries (tart, lemony; infused rather than eaten whole)",
+      "cedar boughs and hardwood smoke (smoking and planking fish and game)",
+      "dried cranberries, blueberries and strawberries in savory dishes",
+      "sunflower and hickory or butternut oil and nutmeats",
+      "wild bergamot (bee balm) leaf"
+    ],
+    "sweet_only": [
+      "maple sugar candy and maple-sweetened berry sauces",
+      "strawberry drink (Haudenosaunee strawberry ceremony drink of mashed berries, water and maple)"
+    ],
+    "signature_ingredients": [
+      "hand-harvested lake wild rice / manoomin (substitute: cultivated paddy wild rice, darker and firmer, simmer about twice as long)",
+      "Haudenosaunee white flint corn, hulled with ash (substitute: canned white hominy, rinsed; or dried pozole corn)",
+      "lake whitefish, walleye or lake trout (substitute: any mild white-fleshed freshwater fish, or Arctic char)",
+      "quahogs and steamer clams (substitute: littleneck or cherrystone clams)",
+      "groundnut / hopniss tubers (substitute: small new potatoes, which are blander)",
+      "sunchokes / Jerusalem artichokes (substitute: parsnips or turnips for roasting)",
+      "fiddlehead ferns (substitute: asparagus tips or green beans; never eat fiddleheads raw)",
+      "venison (substitute: lean beef or bison)",
+      "cranberry beans or other heirloom shell beans (substitute: dried pinto or kidney beans)"
+    ],
+    "pantry_assumed": [
+      "wild rice",
+      "hominy (canned or dried) and stone-ground cornmeal",
+      "dried heirloom beans",
+      "pure maple syrup or maple sugar",
+      "sunflower oil",
+      "dried cranberries or blueberries",
+      "onions or ramps"
+    ],
+    "techniques": [
+      "Hulling corn with ash: simmering dried white flint corn in water with sifted hardwood ash until the skins slip, then rinsing many times (the source of hulled-corn soup).",
+      "Parching and boiling wild rice: rice is parched to cure it, so it cooks in about 25 to 40 minutes, far faster than black paddy rice.",
+      "Boiled breads: cornmeal and cooked beans shaped into flat loaves or wrapped in husks and boiled, rather than baked.",
+      "Smoking and planking: fish and game smoked over hardwood or roasted on wood beside the fire.",
+      "Maple sugaring: sap boiled down to syrup and sugar each spring, used as the main seasoning sweetener."
+    ],
+    "shortcuts": [
+      "Canned white hominy (about 425 g can, roughly 260 g drained): corn, water, salt and lime. Labels commonly show about 300 to 500 mg sodium per 125 g serving (about 0.75 to 1.25 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). Rinse well and use it 1:1 by drained weight for hulled corn cooked from about 90 g dried corn, then cut added salt by about 1 g per can.",
+      "Boxed wild rice blends are mostly white or brown rice with a little paddy wild rice and a salty seasoning packet (often 600 to 750 mg sodium per serving). Use plain 100% wild rice instead, about 60 g dry per person, simmered in 4 times its weight of water or unsalted stock.",
+      "Pure maple syrup can replace maple sugar at about 1.3 g syrup per 1 g sugar; reduce other liquid slightly. Pancake syrups are corn syrup with flavoring and do not substitute."
+    ],
+    "allergen_notes": [
+      "Tree nuts: hickory, butternut and black walnut appear in porridges and breads.",
+      "Shellfish: clams, quahogs and oysters in coastal dishes.",
+      "Fish: lake fish and eel."
+    ],
+    "pitfalls": [
+      "Treating hulled-corn soup or wild rice as Southwest food by adding chiles, cumin or cilantro: they belong to the Southwest, not the Northeast.",
+      "Using cultivated black paddy rice cooking times or water ratios for hand-harvested manoomin, which cooks in about half the time and breaks open sooner.",
+      "Thickening stews with a butter-and-flour roux or cream; Northeastern pots were thickened with cornmeal, mashed beans or squash.",
+      "Presenting salt pork in modern corn soup as pre-contact; it is a later addition, so name it as such or use smoked venison or beans instead.",
+      "Presenting frybread or Indian tacos as Northeastern tradition; they are reservation-era ration foods, not regional dishes."
+    ],
+    "sources": [
+      "Iroquois Uses of Maize and Other Food Plants, Arthur C. Parker, New York State Museum Bulletin 144, 1910",
+      "Wild Rice and the Ojibway People, Thomas Vennum Jr., Minnesota Historical Society Press, 1988",
+      "Original Local: Indigenous Foods, Stories, and Recipes from the Upper Midwest, Heid E. Erdrich, Minnesota Historical Society Press, 2013",
+      "The Sioux Chef's Indigenous Kitchen, Sean Sherman with Beth Dooley, University of Minnesota Press, 2017",
+      "Foods of the Americas: Native Recipes and Traditions, Fernando and Marlene Divina, National Museum of the American Indian, 2004"
+    ]
+  },
+  {
+    "id": "us_native_southeast",
+    "label": "Native Southeast",
+    "subtitle": "Hominy, sofkee, hickory, river cane",
+    "about": "Spanning the Southern Appalachians, the Piedmont, the Gulf coast and Florida, this is the cooking of the Cherokee, Muscogee (Creek), Choctaw, Chickasaw, Seminole and Miccosukee, Catawba, Caddo and many coastal nations, much of which continues today in Oklahoma after the 1830s removals. Mississippian-era towns farmed corn, beans and squash in river bottoms and soaked corn in lye from wood ash to make hominy, grits and the slightly soured corn drink-soup sofkee. Forests gave hickory nuts, chestnuts, black walnuts, persimmons, pawpaws, muscadine grapes and greens, and rivers and coasts gave fish, turtle and shellfish. Representative dishes include Muscogee sofkee, Cherokee bean bread and hickory-nut kanuchi, Choctaw banaha (corn and bean dumplings boiled in husks), Chickasaw and Choctaw pashofa (cracked hominy simmered with meat), and Seminole swamp-cabbage (sabal palm heart) dishes.",
+    "flavors": [
+      "hickory nut milk / kanuchi (pounded hickory nuts boiled and strained into a rich broth)",
+      "wood-ash lye for hominy and sofkee",
+      "ramps, wild onions and creasy greens",
+      "spicebush berries (warm, allspice-like)",
+      "dried persimmon and muscadine grape",
+      "black walnut",
+      "sunflower and nut oils",
+      "hardwood smoke for venison and fish"
+    ],
+    "sweet_only": [
+      "persimmon pulp in breads and puddings",
+      "honey locust pod and pawpaw (custardy fruit) in sweet dishes"
+    ],
+    "signature_ingredients": [
+      "hickory nuts for kanuchi (substitute: pecans, ideally with a few black walnuts, pounded and simmered)",
+      "dried hominy and coarse grits (substitute: canned hominy or stone-ground white grits; not instant grits)",
+      "pawpaws (substitute: ripe mango and banana together, only loosely)",
+      "American persimmons (substitute: very ripe Hachiya persimmons)",
+      "sabal palm heart / swamp cabbage (substitute: jarred hearts of palm, rinsed)",
+      "venison (substitute: lean beef or bison)",
+      "freshwater catfish or bream (substitute: any mild white fish)",
+      "field peas and October beans (substitute: dried black-eyed peas or cranberry beans)"
+    ],
+    "pantry_assumed": [
+      "hominy and stone-ground white grits or cornmeal",
+      "dried beans and field peas",
+      "pecans or hickory nuts",
+      "sunflower oil",
+      "onions",
+      "dried persimmons or other dried fruit"
+    ],
+    "techniques": [
+      "Lyeing corn: dried corn soaked and simmered with wood-ash lye to make hominy, then cracked for grits, pashofa or sofkee.",
+      "Souring: sofkee is often left a day or two to sour lightly before it is drunk or eaten.",
+      "Nut milks: hickory nuts pounded shell and all, boiled, and the shells allowed to sink so the rich liquid can be skimmed off.",
+      "Husk dumplings: cornmeal doughs with beans wrapped in corn husks and boiled (banaha, bean bread).",
+      "Parboiling greens: wild greens such as young poke are boiled and drained in changes of water before eating."
+    ],
+    "shortcuts": [
+      "Canned white hominy (about 425 g can): corn, water, salt and lime, commonly about 300 to 500 mg sodium per 125 g serving (about 0.75 to 1.25 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). Rinse and roughly chop it for a quick pashofa or sofkee base, using it 1:1 by drained weight, and cut added salt by about 1 g per can.",
+      "Quick kanuchi: toast 100 g pecans (or pecans with 20 g black walnuts), grind fine, simmer with 500 g water for 10 minutes and strain. It has no salt and replaces hickory-nut broth 1:1.",
+      "Jarred hearts of palm (packed in brine) usually carry about 300 to 600 mg sodium per 100 g (about 0.75 to 1.5 g salt; varies by brand). Rinse and use 1:1 for swamp cabbage, salting the dish afterwards."
+    ],
+    "allergen_notes": [
+      "Tree nuts: hickory, pecan, chestnut and black walnut are central.",
+      "Fish and shellfish in coastal and river dishes."
+    ],
+    "pitfalls": [
+      "Never serve pokeweed raw or as a salad: only young leaves are eaten, and only after boiling and draining in changes of water; roots and berries are poisonous.",
+      "Using sassafras or filé as a seasoning; leave both out.",
+      "Treating Southeastern Native food as Southern soul or Cajun food by adding a roux, pork fat, cayenne-heavy blends or cane sugar.",
+      "Using instant grits or quick-cooking yellow cornmeal where hominy, coarse white grits or lyed corn are meant.",
+      "Presenting pork in pashofa as pre-contact; pork arrived with Europeans and is now traditional, so name it as later or use venison."
+    ],
+    "sources": [
+      "The Southeastern Indians, Charles Hudson, University of Tennessee Press, 1976",
+      "Recovering Our Ancestors' Gardens: Indigenous Recipes and Guide to Diet and Fitness, Devon A. Mihesuah, University of Nebraska Press, 2005 (revised 2020)",
+      "Cherokee Cooklore: Preparing Cherokee Foods, Mary Ulmer and Samuel E. Beck, eds., Museum of the Cherokee Indian, 1951",
+      "Chickasaw Nation, Pashofa (chickasaw.net, Our Nation, Culture, Foods)",
+      "Choctaw Nation of Oklahoma, Iti Fabvssa column, History and Development of Choctaw Foods"
+    ]
+  },
+  {
+    "id": "us_native_plains",
+    "label": "Native Plains",
+    "subtitle": "Bison, prairie turnip, chokecherry, corn",
+    "about": "Reaching from the Dakotas and Montana south through Nebraska, Kansas, Oklahoma and Texas, Plains foodways belong to two older ways of life: the bison-hunting nations such as the Lakota, Dakota and Nakota, Cheyenne, Arapaho, Crow, Blackfeet, Comanche and Kiowa, and the earth-lodge farming villages of the Missouri River, the Mandan, Hidatsa, Arikara, Pawnee, Omaha and Osage, who grew hardy corn, beans, squash and sunflowers. Bison was eaten fresh, roasted and boiled, or sliced thin and dried, then pounded with fat and berries into pemmican (wasna). Prairie turnips (timpsila), chokecherries, buffalo berries, wild plums and sunflower seeds rounded out the year. Representative dishes include wasna, wojapi (a chokecherry or berry sauce), timpsila and bison soups, dried-corn and bean stews, and roasted bison ribs.",
+    "flavors": [
+      "dried chokecherry, pounded with the pits (a tart, almond-like note; the pits are cooked or dried, never eaten raw in quantity)",
+      "buffalo berry and wild plum (tart fruit in sauces and with meat)",
+      "wild mint and wild bergamot (bee balm)",
+      "sage (prairie sagewort) for aroma in smoking and some broths",
+      "rendered bison fat and bone marrow",
+      "sunflower seed meal",
+      "wood smoke for drying meat"
+    ],
+    "sweet_only": [
+      "wojapi made sweet with honey or maple (savory tart versions go with meat)"
+    ],
+    "signature_ingredients": [
+      "bison (substitute: lean grass-fed beef chuck or round; trim beef fat since bison is leaner)",
+      "prairie turnip / timpsila (substitute: celeriac or turnip, loosely)",
+      "chokecherries (substitute: tart cherries with a few blackberries or dried cranberries)",
+      "buffalo berries (substitute: red currants or cranberries)",
+      "dried sweet corn and flint corn (substitute: dried pozole corn or frozen sweet corn for fresh)",
+      "elk or deer (substitute: lean beef or bison)",
+      "roasted sunflower seeds (substitute: pumpkin seeds)"
+    ],
+    "pantry_assumed": [
+      "dried bison or beef jerky without added sugar",
+      "dried corn or hominy",
+      "dried beans",
+      "dried chokecherries, cranberries or other tart berries",
+      "sunflower seeds",
+      "onions"
+    ],
+    "techniques": [
+      "Sun and smoke drying: meat sliced into thin sheets and dried on racks, then stored for winter.",
+      "Pounding: dried meat pounded fine and mixed with rendered fat and dried berries to make wasna (pemmican).",
+      "Boiling with heated stones in hide or paunch vessels, later in kettles, for soups and stews.",
+      "Drying corn: green corn roasted or boiled, cut from the cob and dried; mature corn dried and stored in cache pits."
+    ],
+    "shortcuts": [
+      "Store-bought beef jerky is usually seasoned with soy sauce, sugar and smoke flavor and is salty: often 450 to 600 mg sodium per 28 g serving (about 1.1 to 1.5 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). For wasna or soups use plain, unsweetened dried meat, or rehydrate jerky in water first and leave out added salt.",
+      "Frozen tart cherries can stand in for chokecherries 1:1 by weight in wojapi; add a few dried cranberries for the astringent edge."
+    ],
+    "allergen_notes": [
+      "Few common allergens in pre-contact dishes; commercial dried meats often contain soy and wheat."
+    ],
+    "pitfalls": [
+      "Never eat raw or uncooked crushed chokecherry pits in quantity; they release cyanide until dried or cooked.",
+      "Treating frybread and Indian tacos as Plains tradition rather than reservation-era survival foods made from government rations of white flour and lard.",
+      "Cooking bison like fatty beef: it is leaner, so roast it to medium-rare or braise it gently instead of searing it hard and long.",
+      "Adding cheese, sour cream or Tex-Mex taco seasoning to bison or corn dishes."
+    ],
+    "sources": [
+      "Buffalo Bird Woman's Garden (Agriculture of the Hidatsa Indians), Gilbert L. Wilson, 1917",
+      "Uses of Plants by the Indians of the Missouri River Region, Melvin R. Gilmore, Bureau of American Ethnology, 1919",
+      "Wild Seasons: Gathering and Cooking Wild Plants of the Great Plains, Kay Young, University of Nebraska Press, 1993",
+      "The Sioux Chef's Indigenous Kitchen, Sean Sherman with Beth Dooley, University of Minnesota Press, 2017"
+    ]
+  },
+  {
+    "id": "us_native_southwest",
+    "label": "Native Southwest",
+    "subtitle": "Blue corn, tepary beans, piñon, chile",
+    "about": "Covering Arizona, New Mexico, southern Colorado, Utah and Nevada, this is the cooking of the Pueblo nations (Hopi, Zuni, Acoma, Laguna and the Rio Grande pueblos), the Diné (Navajo) and Apache, the Tohono O'odham and Akimel O'odham of the Sonoran Desert, and the Ute, Paiute and Shoshone of the Great Basin. Desert farmers bred blue, white and red corn, tepary beans and squash for little rain; Diné and Hopi cooks mix blue corn with culinary ash, which deepens its color. The O'odham harvest saguaro fruit, cholla buds and mesquite pods, Apache cooks pit-roast agave hearts (mescal), and Great Basin peoples gather piñon nuts. Chile, wheat bread from beehive hornos and Diné mutton arrived with the Spanish and are now deeply rooted. Representative dishes include Hopi piki (paper-thin blue corn bread), Diné blue corn mush and kneel-down bread (green corn baked in husks), Pueblo posole and chicos, O'odham tepary bean stew and cholla buds, and Diné mutton stew.",
+    "flavors": [
+      "culinary ash from juniper or saltbush (with blue corn, turning it bright blue)",
+      "dried red chile and roasted green chile (introduced from Mexico and now central)",
+      "chiltepín (wild desert chile)",
+      "Rocky Mountain bee plant and wild celery or parsley",
+      "Mexican oregano and wild oregano (Lippia, Monarda)",
+      "piñon (pine nut) meal",
+      "mesquite pod flour (sweet, caramel-like) in breads and drinks",
+      "roasted sunflower and squash seeds"
+    ],
+    "sweet_only": [
+      "saguaro fruit syrup",
+      "prickly pear fruit (tuna) syrup"
+    ],
+    "signature_ingredients": [
+      "blue cornmeal (substitute: none close; white or yellow stone-ground cornmeal tastes milder and will not turn blue)",
+      "tepary beans (substitute: small white navy beans or pintos, which cook faster)",
+      "piñon nuts (substitute: Mediterranean or Asian pine nuts, milder)",
+      "cholla buds (substitute: nopales or artichoke hearts, loosely)",
+      "chicos, smoked and dried sweet corn (substitute: dried sweet corn, or frozen corn roasted until browned)",
+      "mutton (substitute: lamb shoulder)",
+      "pit-roasted agave hearts (substitute: none; roasted sweet potato is the nearest texture)",
+      "Hatch or other New Mexico chile, roasted (substitute: Anaheim or poblano, milder)"
+    ],
+    "pantry_assumed": [
+      "blue cornmeal",
+      "dried hominy (posole)",
+      "dried tepary or pinto beans",
+      "dried red chile or pure red chile powder",
+      "pine nuts",
+      "onions",
+      "sunflower oil or lard (Spanish-era)"
+    ],
+    "techniques": [
+      "Ash with blue corn: a little culinary ash slurry is stirred into blue corn mush or batter, raising its alkalinity and its blue color.",
+      "Piki: a thin blue corn batter spread by hand on a hot oiled stone and rolled into paper-thin sheets.",
+      "Pit roasting: kneel-down bread and agave hearts baked overnight in earth pits.",
+      "Horno baking: Spanish-introduced beehive ovens used for bread and for roasting corn into chicos."
+    ],
+    "shortcuts": [
+      "Commercial chili powder blends are cumin-, oregano- and salt-heavy and taste of Tex-Mex: often 100 to 250 mg sodium per 2.5 g teaspoon (about 0.25 to 0.6 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). Use pure ground New Mexico red chile instead, 1:1 by weight, and season with salt separately.",
+      "Canned pinto beans (about 425 g can, roughly 250 g drained) usually carry 400 to 600 mg sodium per 130 g serving (about 1 to 1.5 g salt; varies by brand). Rinse and use them 1:1 by drained weight for cooked tepary beans, reducing added salt by about 1.5 g per can.",
+      "Culinary ash is sold for Diné and Hopi cooking; if you have none, blue corn mush is still correct without it, only greyer. Never substitute baking soda or wood-stove ash."
+    ],
+    "allergen_notes": [
+      "Tree nuts: piñon nuts (pine nuts are often tolerated but cause reactions in some people).",
+      "Wheat appears only in Spanish-era breads such as horno bread and tortillas."
+    ],
+    "pitfalls": [
+      "Confusing Native Southwest cooking with Tex-Mex or New Mexican restaurant food by adding cumin, cheese, sour cream or cilantro.",
+      "Using fireplace, charcoal or wood-stove ash instead of prepared culinary ash; only clean, purpose-made culinary ash is safe.",
+      "Presenting chile, wheat bread or mutton as pre-contact; they came with the Spanish and are now traditional, so name them as such.",
+      "Treating frybread as the signature Southwest dish; it began with flour and lard rations after the Diné were forced to Bosque Redondo in the 1860s."
+    ],
+    "sources": [
+      "Foods of the Southwest Indian Nations, Lois Ellen Frank, Ten Speed Press, 2002",
+      "Arizona State Museum, Tohono O'odham Foodways (statemuseum.arizona.edu)",
+      "Foods of the Americas: Native Recipes and Traditions, Fernando and Marlene Divina, National Museum of the American Indian, 2004",
+      "Recovering Our Ancestors' Gardens, Devon A. Mihesuah, University of Nebraska Press, 2005 (revised 2020)"
+    ]
+  },
+  {
+    "id": "us_native_pacific",
+    "label": "Native Pacific Coast",
+    "subtitle": "Salmon, camas, acorns, huckleberries",
+    "about": "Running from the Washington and Oregon coasts and the Columbia River Plateau down through California, and inland to Idaho, this region joins three food worlds. Northwest Coast nations such as the Coast Salish, Makah, Chinook and Tlingit to the north built their year around salmon runs, halibut, shellfish, seaweed and eulachon (candlefish) oil. Plateau peoples such as the Nez Perce, Yakama and Umatilla fished the Columbia's salmon runs and dug camas, bitterroot and biscuitroot. California nations such as the Ohlone, Pomo, Miwok, Karuk and Yurok depended on acorns, leached into mush, soup and bread, along with salmon, game and seeds. Representative dishes include salmon roasted on split cedar or alder stakes beside the fire, dried and smoked salmon, pit-baked camas, acorn mush, herring roe on kelp, and huckleberries and whipped soapberry.",
+    "flavors": [
+      "alder and cedar smoke (salmon and game)",
+      "dried seaweed (laver / black seaweed) for salt and savor",
+      "eulachon oil or other fish oil, used sparingly as a seasoning fat",
+      "wild onions",
+      "huckleberries, salal berries and salmonberries with fish and meat",
+      "toasted acorn meal",
+      "Douglas fir and spruce tips (resinous, citrusy)"
+    ],
+    "sweet_only": [
+      "whipped soapberries (sweetened with berries; a dessert foam)",
+      "pit-baked camas, which turns sweet and dark like molasses"
+    ],
+    "signature_ingredients": [
+      "wild Pacific salmon, especially sockeye, coho or chinook (substitute: steelhead or Arctic char; farmed Atlantic salmon is fattier and milder)",
+      "camas bulbs (substitute: none; slow-roasted sunchokes or sweet potatoes approximate the sweetness loosely)",
+      "acorn flour, already leached (substitute: none close; chestnut flour is the nearest)",
+      "huckleberries (substitute: wild blueberries)",
+      "halibut (substitute: cod or other firm white fish)",
+      "Dungeness crab, clams and mussels (substitute: other crab or shellfish)",
+      "herring roe (substitute: salmon roe, loosely)",
+      "wapato tubers (substitute: small potatoes)"
+    ],
+    "pantry_assumed": [
+      "smoked or dried salmon",
+      "dried seaweed (nori or laver)",
+      "wild rice or acorn flour",
+      "dried huckleberries or blueberries",
+      "hazelnuts",
+      "onions"
+    ],
+    "techniques": [
+      "Stake roasting: whole butterflied salmon spread on split cedar or alder sticks and slow-roasted upright beside an open fire.",
+      "Smoking and wind drying: salmon cut into thin strips and dried or smoked for storage.",
+      "Leaching acorns: shelled acorns ground and rinsed with water many times to wash out bitter tannins before cooking into mush.",
+      "Stone boiling: red-hot stones dropped into tightly woven baskets of acorn mush or soup.",
+      "Pit baking: camas and other roots steamed for a day or more in rock-lined earth ovens."
+    ],
+    "shortcuts": [
+      "Store-bought smoked salmon (cold-smoked lox style) is salty: commonly 600 to 1,000 mg sodium per 56 g serving (about 1.5 to 2.5 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). Hot-smoked or kippered salmon is closer to traditional smoked salmon; use it 1:1 by weight in soups and add no salt until tasting.",
+      "Toasted nori sheets can replace dried black seaweed 1:1 by weight; crumble them into broths or over fish near the end.",
+      "If you can't get leached acorn flour, do not use raw acorns. Use chestnut flour, cooked as a porridge, 1:1 by weight."
+    ],
+    "allergen_notes": [
+      "Fish and shellfish are central.",
+      "Tree nuts: acorns and hazelnuts."
+    ],
+    "pitfalls": [
+      "Never cook unleached acorns or acorn flour; the tannins make them bitter and hard on the stomach.",
+      "Never collect wild camas without an expert: death camas looks almost the same and is poisonous.",
+      "Turning salmon into a sweet glazed dish with brown sugar and soy; traditional seasoning is smoke, salt from the sea and berries.",
+      "Treating cedar-plank salmon as the only Pacific dish while ignoring roots, acorns, seaweed and shellfish.",
+      "Using dairy or a roux to thicken; acorn meal, roots and fish oil did that work."
+    ],
+    "sources": [
+      "Food Plants of Coastal First Peoples, Nancy J. Turner, Royal BC Museum, 1995",
+      "Indian Fishing: Early Methods on the Northwest Coast, Hilary Stewart, University of Washington Press, 1977",
+      "Tending the Wild: Native American Knowledge and the Management of California's Natural Resources, M. Kat Anderson, University of California Press, 2005",
+      "It Will Live Forever: Traditional Yosemite Indian Acorn Preparation, Beverly R. Ortiz with Julia F. Parker, Heyday Books, 1991"
+    ]
+  },
+  {
+    "id": "us_native_alaska",
+    "label": "Alaska Native",
+    "subtitle": "Salmon, caribou, seal oil, tundra berries",
+    "about": "Covering Alaska's Arctic coast, tundra, river valleys and southeastern rainforest, this is the cooking of the Iñupiat and Yup'ik and Cup'ik of the north and west, the Unangan (Aleut) and Alutiiq (Sugpiaq) of the islands and Gulf coast, the Athabascan nations of the interior, and the Tlingit, Haida and Tsimshian of the southeast. Food follows the seasons: salmon runs dried and smoked on racks, caribou and moose, waterfowl, whale and seal for coastal hunters, and tundra berries picked by the bucket. Seal oil is the everyday seasoning and dip on the coast. Representative dishes include dried salmon strips dipped in seal oil, akutaq (a whipped mix of fat, berries and sometimes flaked fish, called Eskimo ice cream), muktuk (whale skin and blubber), Athabascan moose and caribou soups, and fish soup with rice, which became common after contact.",
+    "flavors": [
+      "seal oil (coastal dipping fat and seasoning)",
+      "smoke from alder or cottonwood for salmon",
+      "Labrador tea leaves (Hudson Bay tea) in broths and tea",
+      "tundra berries: cloudberry (salmonberry), blueberry, crowberry, lingonberry (low-bush cranberry)",
+      "wild chives and beach greens",
+      "dried fish and seaweed for salt"
+    ],
+    "sweet_only": [
+      "akutaq made with berries and sugar (often with shortening today)"
+    ],
+    "signature_ingredients": [
+      "wild salmon, especially sockeye, king or chum (substitute: steelhead or Arctic char)",
+      "caribou or moose (substitute: venison or lean beef)",
+      "seal oil (substitute: none; only Alaska Natives may hunt marine mammals in the US, so use a little rendered fish fat or neutral oil and say it is a stand-in)",
+      "whale or seal meat (substitute: none available outside Alaska Native communities; leave it out)",
+      "cloudberries (substitute: raspberries with a little apricot, loosely)",
+      "halibut (substitute: cod)",
+      "pilot bread crackers (substitute: thick unsalted water crackers)"
+    ],
+    "pantry_assumed": [
+      "dried or smoked salmon",
+      "frozen wild berries",
+      "pilot bread or plain crackers",
+      "rice",
+      "vegetable shortening or neutral oil",
+      "onions"
+    ],
+    "techniques": [
+      "Air drying and smoking fish on racks in strips, half-dried for softer fish or fully dried for storage.",
+      "Rendering seal oil and storing it cool and sealed.",
+      "Freezing outdoors and eating frozen fish or meat thinly sliced (quaq), dipped in seal oil.",
+      "Whipping fat by hand into akutaq until white and fluffy, then folding in berries or fish."
+    ],
+    "shortcuts": [
+      "Canned salmon (about 418 g can) usually has 300 to 500 mg sodium per 85 g serving, depending on whether salt is added (about 0.75 to 1.25 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). It can replace cooked salmon 1:1 by drained weight in fish soups and akutaq-style fish mixes.",
+      "Pilot bread crackers are low in salt (often about 100 mg sodium per cracker); plain water crackers are similar. Serve them on the side of soups and dried fish."
+    ],
+    "allergen_notes": [
+      "Fish is central; marine mammal products are not sold commercially outside Alaska Native communities.",
+      "Wheat in pilot bread and post-contact breads."
+    ],
+    "pitfalls": [
+      "Never home-ferment fish, fish heads, seal flipper or beaver tail, or store seal oil warm or sealed in plastic: Alaska has the highest botulism rate in the US because of these foods.",
+      "Calling everyone in Alaska Eskimo or treating Iñupiaq coastal food as the food of interior Athabascan or southeastern Tlingit cooks.",
+      "Suggesting marine mammal meat or oil as something to buy; it is legal to hunt only for Alaska Natives.",
+      "Turning akutaq into a sweet whipped-cream dessert; it is built on fat (traditionally caribou or seal fat, today often shortening) and berries or fish."
+    ],
+    "sources": [
+      "Centers for Disease Control and Prevention, Botulism and Alaska Native Foods (cdc.gov/botulism)",
+      "Alaska Department of Environmental Conservation, Traditional Foods resources (dec.alaska.gov)",
+      "Alaska Native Tribal Health Consortium, Traditional Food Guide for Alaska Native Cancer Survivors, 2008",
+      "University of Alaska Anchorage, National Resource Center for Alaska Native Elders, Alaska Traditional Kitchen recipes"
+    ]
+  }
+]

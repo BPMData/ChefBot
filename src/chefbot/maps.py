@@ -17,6 +17,7 @@ LEVEL_IDS = (
     "africa",
     "oceania",
     "united_states",
+    "us_native",
     "mexico",
     "caribbean",
     "china",
@@ -198,6 +199,11 @@ def region_for_cuisine(node_id: str) -> tuple[dict, list[str]] | None:
     for lvl in _LEVELS.values():
         if any(r["id"] == nid for r in lvl["regions"]):
             return lvl, [nid]
+
+    # A layer that isn't a region on its parent's map (Native American on the US map): its own map, all lit.
+    if nid in _LEVELS:
+        lvl = _LEVELS[nid]
+        return lvl, [r["id"] for r in lvl["regions"]]
 
     return None
 

@@ -78,8 +78,11 @@ async function checkInfobox(page: Page, tree: Tree, id: string, name: string) {
   await expect(details).toHaveCount(0);
 }
 
+/** A branch inside a country (Native American in the US) is a separate layer behind a switch, not a region. */
+const isLayer = (tree: Tree, parent: string, id: string) =>
+  tree.nodes[parent].kind === 'country' && !!tree.nodes[id].children?.length;
 const choices = (tree: Tree, id: string) =>
-  (tree.nodes[id].children ?? []).filter((child) => tree.nodes[child].kind !== 'any');
+  (tree.nodes[id].children ?? []).filter((child) => tree.nodes[child].kind !== 'any' && !isLayer(tree, id, child));
 
 for (const continent of ['americas', 'asia', 'europe', 'near_east', 'africa', 'oceania']) {
   test(`reaches every ${continent.replace('_', ' ')} cuisine from the globe`, async ({ page }, info) => {
@@ -136,6 +139,49 @@ for (const continent of ['americas', 'asia', 'europe', 'near_east', 'africa', 'o
     await settled(page, 'world');
   });
 }
+
+test('the US map switches to the Native American layer and back', async ({ page }, info) => {
+  test.setTimeout(90_000);
+  const tree = await cuisineTree(page);
+  await openGlobe(page);
+  await page.getByRole('button', { name: 'The Americas', exact: true }).click();
+  await settled(page, 'americas');
+  await page.getByRole('button', { name: 'United States', exact: true }).click();
+  await settled(page, 'united_states');
+  const toLayer = page.getByRole('button', { name: 'Native American', exact: true }).first();
+  await expect(toLayer).toBeVisible();
+  // Nothing on the map covers the switch.
+  const box = (await toLayer.boundingBox())!;
+  const covered = await page.evaluate(({ x, y }) => !document.elementFromPoint(x, y)?.closest('.globe-layer-switch'), {
+    x: box.x + box.width / 2,
+    y: box.y + box.height / 2,
+  });
+  expect(covered).toBe(false);
+  await toLayer.click();
+  await settled(page, 'us_native');
+  await expect(page.getByRole('heading', { name: 'Native American', level: 1 })).toBeVisible();
+  const regions = choices(tree, 'us_native');
+  expect(regions).toHaveLength(6);
+  await checkCallouts(
+    page,
+    'Native American',
+    regions.map((id) => label(tree, id))
+  );
+  await page.screenshot({ path: info.outputPath('us_native.png') });
+  for (const id of regions) {
+    await page
+      .getByRole('group', { name: 'Native American regions' })
+      .getByRole('button', { name: tree.nodes[id].label, exact: true })
+      .click();
+    await checkInfobox(page, tree, id, tree.nodes[id].label);
+  }
+  await page.getByRole('button', { name: /^Any region/ }).click();
+  await checkInfobox(page, tree, 'us_native_american', 'Native American');
+  await page.getByRole('button', { name: 'United States map', exact: true }).click();
+  await settled(page, 'united_states');
+  await expect(page.getByRole('heading', { name: 'United States', level: 1 })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Native American', exact: true }).first()).toBeVisible();
+});
 
 test('goes from the home page globe to Shandong and back to the form with it picked', async ({ page }, info) => {
   await page.goto('./');
