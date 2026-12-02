@@ -378,7 +378,7 @@ def test_batch4_cuisines_and_oceania():
         "east_african": "africa",
         "ghanaian": "africa",
         "central_african": "africa",
-        "us_native_american": "united_states",
+        "us_native_american": "us_native",
         "us_pacific_northwest": "united_states",
         "us_great_lakes": "united_states",
         "us_appalachian": "united_states",
@@ -394,5 +394,35 @@ def test_batch4_cuisines_and_oceania():
     native = cuisines.get("us_native_american")
     assert "frybread" in native["avoid"]
     assert "Three Sisters" in native["about"]
+
+
+def test_native_american_regions_nest_under_their_own_branch():
+    # Native American is its own branch (a separate map layer); the old id is its "Any" choice so saved
+    # chats and favorites that point at it still resolve.
+    branch = cuisines.get("us_native")
+    assert branch["kind"] == "country"
+    assert "us_native" in cuisines.get("united_states")["children"]
+    assert "us_native_american" not in cuisines.get("united_states")["children"]
+    regions = [
+        "us_native_northeast", "us_native_southeast", "us_native_plains",
+        "us_native_southwest", "us_native_pacific", "us_native_alaska",
+    ]
+    assert branch["children"] == ["us_native_american", *regions]
+    assert cuisines.resolve("us_native_american")["kind"] == "any"
+    assert cuisines.chip_label("us_native_american") == "Native American"
+    assert cuisines.path("us_native_plains") == ["The Americas", "United States", "Native American", "Native Plains"]
+    prompt_names = set()
+    for rid in regions:
+        node = cuisines.resolve(rid)
+        assert node and node["kind"] == "cuisine"
+        assert 6 <= len(node["pantry"]) <= 10
+        assert node["flavors"] and node["signature_ingredients"] and node["pitfalls"]
+        assert "frybread" in node["avoid"]
+        assert "frybread" not in " ".join(node["flavors"] + node["signature_ingredients"]).lower()
+        prompt_names.add(node["prompt_name"])
+        assert cuisines.chip_label(rid) == node["label"]
+    assert len(prompt_names) == len(regions)
+    assert "botulism" in " ".join(cuisines.get("us_native_alaska")["pitfalls"])
+    assert "filé" in cuisines.get("us_native_southeast")["avoid"]
 
 

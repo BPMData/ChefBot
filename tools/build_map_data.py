@@ -65,7 +65,6 @@ FORCE_CALLOUT_IDS = {
     "senegalese",
     "ghanaian",
     "guianas",
-    "us_native_american",
 }
 
 # Distinct palette key per region so every continent, country, and regional cuisine is visually distinct.
@@ -150,7 +149,12 @@ REGION_COLORS: dict[str, str] = {
     "us_pacific_northwest": "cyan",
     "us_great_lakes": "indigo",
     "us_appalachian": "amber",
-    "us_native_american": "purple",
+    "us_native_northeast": "green",
+    "us_native_southeast": "coral",
+    "us_native_plains": "amber",
+    "us_native_southwest": "teal",
+    "us_native_pacific": "indigo",
+    "us_native_alaska": "cyan",
     # Mexico
     "mx_northern_baja": "amber",
     "mx_central_oaxacan": "coral",
@@ -199,13 +203,18 @@ US_NEW_ENGLAND_STATES = {"ME", "NH", "VT", "MA", "RI", "CT"}
 US_PNW_STATES = {"WA", "OR"}
 US_GREAT_LAKES_STATES = {"MN", "WI", "MI"}
 US_APPALACHIAN_STATES = {"WV", "KY"}
-# Italian-American (NYC area) and Indigenous US heartland clusters are drawn from county outlines;
-# remaining counties in those split states stay background (or New England for CT).
-US_SPLIT_STATEFP = {"04": "AZ", "09": "CT", "34": "NJ", "36": "NY", "40": "OK", "46": "SD"}
-US_NATIVE_AMERICAN_COUNTIES = {
-    "AZ": {"Apache", "Navajo"},
-    "SD": {"Oglala Lakota", "Todd", "Corson", "Dewey", "Ziebach"},
-    "OK": {"Osage", "Cherokee", "Adair", "Sequoyah", "Delaware"},
+# Italian-American (NYC area) is drawn from county outlines; remaining counties in those split states stay
+# background (or New England for CT).
+US_SPLIT_STATEFP = {"09": "CT", "34": "NJ", "36": "NY"}
+# The Native American layer (its own map level, opened from a corner switch on the US map): the six broad
+# culture areas, by state. Hawaii is left out (Native Hawaiian food is its own cuisine on the US map).
+US_NATIVE_REGION_STATES = {
+    "us_native_northeast": {"ME", "NH", "VT", "MA", "RI", "CT", "NY", "NJ", "PA", "DE", "MD", "DC", "VA", "WV",
+                            "OH", "IN", "IL", "MI", "WI", "MN"},
+    "us_native_southeast": {"NC", "SC", "GA", "FL", "AL", "MS", "TN", "KY", "AR", "LA"},
+    "us_native_plains": {"ND", "SD", "NE", "KS", "OK", "TX", "MT", "WY", "IA", "MO"},
+    "us_native_southwest": {"AZ", "NM", "CO", "UT", "NV"},
+    "us_native_pacific": {"WA", "OR", "CA", "ID"},
 }
 US_ITALIAN_AMERICAN_COUNTIES = {
     "NY": {"New York", "Kings", "Queens", "Bronx", "Richmond", "Nassau", "Suffolk", "Westchester", "Rockland",
@@ -581,7 +590,6 @@ CALLOUT_POSITIONS: dict[str, dict[str, tuple[float, float]]] = {
         "us_italian_american": (300.0, 352.0),
         "us_appalachian": (304.0, 290.0),
         "us_new_mexican": (104.0, 196.0),
-        "us_native_american": (124.0, 338.0),
         "us_hawaiian": (72.0, 384.0),
         "us_cajun": (188.0, 412.0),
         "us_creole": (282.0, 412.0),
@@ -626,8 +634,166 @@ LABEL_POS_OVERRIDES: dict[str, dict[str, tuple[float, float]]] = {
 
 # Filled by build_all(): each level's regions in longitude and latitude, before projection, for the web globe.
 RAW_LEVEL_REGIONS: dict[str, dict[str, list[list[tuple[float, float]]]]] = {}
-# The real Hawaiian islands (the phone map moves them into an inset).
+# The real Hawaiian islands and Alaska (the phone map moves them into insets).
 HAWAII_LONLAT: list[list[tuple[float, float]]] = []
+ALASKA_LONLAT: list[list[tuple[float, float]]] = []
+
+
+def finalize_level(
+    nodes: dict[str, dict],
+    level_id: str,
+    raw_regions: dict[str, list[list[tuple[float, float]]]],
+    raw_bg: list[list[tuple[float, float]]],
+    window: tuple[float, float, float, float],
+    pad: tuple[float, float, float, float],
+    any_id: str | None = None,
+    epsilon: float = 0.65,
+    min_area_px: float = 2.5,
+    anchor_overrides: dict[str, list[list[tuple[float, float]]]] | None = None,
+    inset_geo_boxes: list[tuple[float, float, float, float]] | None = None,
+) -> dict:
+    RAW_LEVEL_REGIONS[level_id] = raw_regions
+    proj_regions, proj_bg = project_and_simplify(
+        raw_regions, raw_bg, window, pad, epsilon=epsilon, min_area_px=min_area_px
+    )
+    inset_boxes: list[list[float]] = []
+    if inset_geo_boxes:
+        lon0, lat0, lon1, lat1 = window
+        pad_l, pad_t, pad_r, pad_b = pad
+        avail_w = CANVAS_W - pad_l - pad_r
+        avail_h = CANVAS_H - pad_t - pad_b
+        cos_lat = math.cos(math.radians((lat0 + lat1) * 0.5))
+        geo_w = (lon1 - lon0) * cos_lat
+        geo_h = lat1 - lat0
+        scale = min(avail_w / geo_w, avail_h / geo_h)
+        off_x = pad_l + (avail_w - geo_w * scale) * 0.5
+        off_y = pad_t + (avail_h - geo_h * scale) * 0.5
+        for bx0, by0, bx1, by1 in inset_geo_boxes:
+            px0 = off_x + (bx0 - lon0) * cos_lat * scale
+            px1 = off_x + (bx1 - lon0) * cos_lat * scale
+            py0 = off_y + (lat1 - by1) * scale
+            py1 = off_y + (lat1 - by0) * scale
+            inset_boxes.append([round(px0, 1), round(py0, 1), round(px1, 1), round(py1, 1)])
+    override_proj = {}
+    if anchor_overrides:
+        override_proj, _ = project_and_simplify(
+            anchor_overrides, [], window, pad, epsilon=epsilon, min_area_px=0.5
+        )
+
+    level_callouts = CALLOUT_POSITIONS.get(level_id, {})
+    level_label_pos = LABEL_POS_OVERRIDES.get(level_id, {})
+    region_objs: list[dict] = []
+
+    for rid, polys in proj_regions.items():
+        node = nodes[rid]
+        all_xs = [pt[0] for poly in polys for pt in poly]
+        all_ys = [pt[1] for poly in polys for pt in poly]
+        bbox = [round(min(all_xs), 1), round(min(all_ys), 1), round(max(all_xs), 1), round(max(all_ys), 1)]
+        bw = bbox[2] - bbox[0]
+        bh = bbox[3] - bbox[1]
+
+        best_poly = max(polys, key=lambda p: ring_area([(pt[0], pt[1]) for pt in p]))
+        cx, cy = visual_center([(pt[0], pt[1]) for pt in best_poly])
+        ax, ay = cx, cy
+        if rid in override_proj and override_proj[rid]:
+            ov_poly = max(override_proj[rid], key=lambda p: ring_area([(pt[0], pt[1]) for pt in p]))
+            ax, ay = visual_center([(pt[0], pt[1]) for pt in ov_poly])
+            if point_in_ring(ax, ay, [(pt[0], pt[1]) for pt in ov_poly]):
+                cx, cy = ax, ay
+
+        needs_callout = level_id != "world" and (
+            rid in FORCE_CALLOUT_IDS
+            or rid in level_callouts
+            or bw < MIN_TAP_PX
+            or bh < MIN_TAP_PX
+        )
+        callout = None
+        if needs_callout:
+            lx, ly = level_callouts.get(rid, (cx, max(24.0, cy - 36.0)))
+            callout = {
+                "anchor": [round(ax, 1), round(ay, 1)],
+                "pos": [round(lx, 1), round(ly, 1)],
+                "label": node["label"],
+            }
+
+        lbl_x, lbl_y = level_label_pos.get(rid, (cx, cy))
+        region_objs.append({
+            "id": rid,
+            "kind": node["kind"],
+            "label": node["label"],
+            "color": REGION_COLORS.get(rid, "teal"),
+            "bbox": bbox,
+            "center": [cx, cy],
+            "label_pos": [round(lbl_x, 1), round(lbl_y, 1)],
+            "polygons": polys,
+            "callout": callout,
+        })
+
+    out_lvl = {
+        "id": level_id,
+        "width": int(CANVAS_W),
+        "height": int(CANVAS_H),
+        "any_id": any_id,
+        "background": proj_bg,
+        "regions": region_objs,
+    }
+    if inset_boxes:
+        out_lvl["inset_boxes"] = inset_boxes
+    return out_lvl
+
+
+US_WINDOW = (-125.0, 19.5, -66.5, 49.6)
+US_PAD = (10.0, 36.0, 14.0, 56.0)
+# Alaska drawn into a bottom-left inset on the phone map (south of California and Arizona), like Hawaii on the
+# US map. The x scale keeps Alaska's shape at its own latitude.
+AK_REAL_CENTER = (-159.0, 61.25)
+AK_VIRTUAL_CENTER = (-116.5, 25.0)
+AK_SCALE = 0.45
+AK_COS = math.cos(math.radians(61.5)) / math.cos(math.radians((US_WINDOW[1] + US_WINDOW[3]) * 0.5))
+
+
+def alaska_inset(lon: float, lat: float) -> tuple[float, float]:
+    if lon > 0:   # the western Aleutians, past the 180th meridian
+        lon -= 360.0
+    return (AK_VIRTUAL_CENTER[0] + (lon - AK_REAL_CENTER[0]) * AK_COS * AK_SCALE,
+            AK_VIRTUAL_CENTER[1] + (lat - AK_REAL_CENTER[1]) * AK_SCALE)
+
+
+def build_us_native_level(nodes: dict[str, dict], admin1_records: list[tuple[dict, list]]) -> dict:
+    """The Native American layer of the US map: six culture areas by state, Alaska in an inset."""
+    regions: dict[str, list[list[tuple[float, float]]]] = {rid: [] for rid in US_NATIVE_REGION_STATES}
+    regions["us_native_alaska"] = []
+    region_of = {postal: rid for rid, states in US_NATIVE_REGION_STATES.items() for postal in states}
+    ALASKA_LONLAT.clear()
+    for rec, rings in admin1_records:
+        if rec["iso_a2"] != "US":
+            continue
+        postal = rec["postal"]
+        if postal == "AK":
+            ALASKA_LONLAT.extend(rings)
+            regions["us_native_alaska"].extend([[alaska_inset(lon, lat) for lon, lat in r] for r in rings])
+        elif postal in region_of:
+            regions[region_of[postal]].extend(rings)
+        elif postal != "HI":
+            raise SystemExit(f"State {postal} has no Native American region.")
+    missing = set(region_of) - {rec["postal"] for rec, _ in admin1_records if rec["iso_a2"] == "US"}
+    if missing:
+        raise SystemExit(f"States missing from the state outlines: {sorted(missing)}")
+    level = finalize_level(
+        nodes,
+        "us_native",
+        regions,
+        [],
+        window=US_WINDOW,
+        pad=US_PAD,
+        any_id="us_native_american",
+        epsilon=0.6,
+        min_area_px=1.5,
+    )
+    # Frame the Alaska inset around what is drawn (the far Aleutians are too small to draw).
+    ax0, ay0, ax1, ay1 = next(r["bbox"] for r in level["regions"] if r["id"] == "us_native_alaska")
+    level["inset_boxes"] = [[round(ax0 - 6.0, 1), round(ay0 - 6.0, 1), round(ax1 + 6.0, 1), round(ay1 + 6.0, 1)]]
+    return level
 
 
 def build_all() -> dict[str, dict]:
@@ -662,106 +828,9 @@ def build_all() -> dict[str, dict]:
     levels_out: dict[str, dict] = {}
     RAW_LEVEL_REGIONS.clear()
 
-    def finalize_level(
-        level_id: str,
-        raw_regions: dict[str, list[list[tuple[float, float]]]],
-        raw_bg: list[list[tuple[float, float]]],
-        window: tuple[float, float, float, float],
-        pad: tuple[float, float, float, float],
-        any_id: str | None = None,
-        epsilon: float = 0.65,
-        min_area_px: float = 2.5,
-        anchor_overrides: dict[str, list[list[tuple[float, float]]]] | None = None,
-        inset_geo_boxes: list[tuple[float, float, float, float]] | None = None,
-    ) -> dict:
-        RAW_LEVEL_REGIONS[level_id] = raw_regions
-        proj_regions, proj_bg = project_and_simplify(
-            raw_regions, raw_bg, window, pad, epsilon=epsilon, min_area_px=min_area_px
-        )
-        inset_boxes: list[list[float]] = []
-        if inset_geo_boxes:
-            lon0, lat0, lon1, lat1 = window
-            pad_l, pad_t, pad_r, pad_b = pad
-            avail_w = CANVAS_W - pad_l - pad_r
-            avail_h = CANVAS_H - pad_t - pad_b
-            cos_lat = math.cos(math.radians((lat0 + lat1) * 0.5))
-            geo_w = (lon1 - lon0) * cos_lat
-            geo_h = lat1 - lat0
-            scale = min(avail_w / geo_w, avail_h / geo_h)
-            off_x = pad_l + (avail_w - geo_w * scale) * 0.5
-            off_y = pad_t + (avail_h - geo_h * scale) * 0.5
-            for bx0, by0, bx1, by1 in inset_geo_boxes:
-                px0 = off_x + (bx0 - lon0) * cos_lat * scale
-                px1 = off_x + (bx1 - lon0) * cos_lat * scale
-                py0 = off_y + (lat1 - by1) * scale
-                py1 = off_y + (lat1 - by0) * scale
-                inset_boxes.append([round(px0, 1), round(py0, 1), round(px1, 1), round(py1, 1)])
-        override_proj = {}
-        if anchor_overrides:
-            override_proj, _ = project_and_simplify(
-                anchor_overrides, [], window, pad, epsilon=epsilon, min_area_px=0.5
-            )
+    def level(*args, **kwargs) -> dict:
+        return finalize_level(nodes, *args, **kwargs)
 
-        level_callouts = CALLOUT_POSITIONS.get(level_id, {})
-        level_label_pos = LABEL_POS_OVERRIDES.get(level_id, {})
-        region_objs: list[dict] = []
-
-        for rid, polys in proj_regions.items():
-            node = nodes[rid]
-            all_xs = [pt[0] for poly in polys for pt in poly]
-            all_ys = [pt[1] for poly in polys for pt in poly]
-            bbox = [round(min(all_xs), 1), round(min(all_ys), 1), round(max(all_xs), 1), round(max(all_ys), 1)]
-            bw = bbox[2] - bbox[0]
-            bh = bbox[3] - bbox[1]
-
-            best_poly = max(polys, key=lambda p: ring_area([(pt[0], pt[1]) for pt in p]))
-            cx, cy = visual_center([(pt[0], pt[1]) for pt in best_poly])
-            ax, ay = cx, cy
-            if rid in override_proj and override_proj[rid]:
-                ov_poly = max(override_proj[rid], key=lambda p: ring_area([(pt[0], pt[1]) for pt in p]))
-                ax, ay = visual_center([(pt[0], pt[1]) for pt in ov_poly])
-                if point_in_ring(ax, ay, [(pt[0], pt[1]) for pt in ov_poly]):
-                    cx, cy = ax, ay
-
-            needs_callout = level_id != "world" and (
-                rid in FORCE_CALLOUT_IDS
-                or rid in level_callouts
-                or bw < MIN_TAP_PX
-                or bh < MIN_TAP_PX
-            )
-            callout = None
-            if needs_callout:
-                lx, ly = level_callouts.get(rid, (cx, max(24.0, cy - 36.0)))
-                callout = {
-                    "anchor": [round(ax, 1), round(ay, 1)],
-                    "pos": [round(lx, 1), round(ly, 1)],
-                    "label": node["label"],
-                }
-
-            lbl_x, lbl_y = level_label_pos.get(rid, (cx, cy))
-            region_objs.append({
-                "id": rid,
-                "kind": node["kind"],
-                "label": node["label"],
-                "color": REGION_COLORS.get(rid, "teal"),
-                "bbox": bbox,
-                "center": [cx, cy],
-                "label_pos": [round(lbl_x, 1), round(lbl_y, 1)],
-                "polygons": polys,
-                "callout": callout,
-            })
-
-        out_lvl = {
-            "id": level_id,
-            "width": int(CANVAS_W),
-            "height": int(CANVAS_H),
-            "any_id": any_id,
-            "background": proj_bg,
-            "regions": region_objs,
-        }
-        if inset_boxes:
-            out_lvl["inset_boxes"] = inset_boxes
-        return out_lvl
 
     # 1. WORLD
     world_regions: dict[str, list[list[tuple[float, float]]]] = {
@@ -814,7 +883,7 @@ def build_all() -> dict[str, dict]:
         else:
             world_bg.extend(rings)
 
-    levels_out["world"] = finalize_level(
+    levels_out["world"] = level(
         "world",
         world_regions,
         world_bg,
@@ -885,7 +954,7 @@ def build_all() -> dict[str, dict]:
         else:
             am_bg.extend(rings)
 
-    levels_out["americas"] = finalize_level(
+    levels_out["americas"] = level(
         "americas",
         am_regions,
         am_bg,
@@ -922,7 +991,7 @@ def build_all() -> dict[str, dict]:
         if not matched and rec["CONTINENT"] in ("Asia", "Europe", "Oceania"):
             as_bg.extend(rings)
 
-    levels_out["asia"] = finalize_level(
+    levels_out["asia"] = level(
         "asia",
         as_regions,
         as_bg,
@@ -969,7 +1038,7 @@ def build_all() -> dict[str, dict]:
         if not matched:
             eu_bg.extend(r for r in rings if ring_bbox(r)[2] > -30.0 and ring_bbox(r)[0] < 60.0 and ring_bbox(r)[3] > 28.0)
 
-    levels_out["europe"] = finalize_level(
+    levels_out["europe"] = level(
         "europe",
         eu_regions,
         eu_bg,
@@ -1000,7 +1069,7 @@ def build_all() -> dict[str, dict]:
         if not matched:
             ne_bg.extend(rings)
 
-    levels_out["near_east"] = finalize_level(
+    levels_out["near_east"] = level(
         "near_east",
         ne_regions,
         ne_bg,
@@ -1038,7 +1107,7 @@ def build_all() -> dict[str, dict]:
         if not matched and rec["CONTINENT"] == "Africa":
             af_bg.extend(rings)
 
-    levels_out["africa"] = finalize_level(
+    levels_out["africa"] = level(
         "africa",
         af_regions,
         af_bg,
@@ -1072,7 +1141,7 @@ def build_all() -> dict[str, dict]:
                 if x0 > 100.0 and y0 > -48.0:
                     oc_bg.append(r)
 
-    levels_out["oceania"] = finalize_level(
+    levels_out["oceania"] = level(
         "oceania",
         oc_regions,
         oc_bg,
@@ -1095,7 +1164,6 @@ def build_all() -> dict[str, dict]:
         "us_pacific_northwest": [],
         "us_great_lakes": [],
         "us_appalachian": [],
-        "us_native_american": [],
     }
     us_bg: list[list[tuple[float, float]]] = []
     HAWAII_LONLAT.clear()
@@ -1107,7 +1175,7 @@ def build_all() -> dict[str, dict]:
         else:
             us_regions["us_southern_soul"].extend(rings)
     found = {key for key in split_counties}
-    for county_map in (US_ITALIAN_AMERICAN_COUNTIES, US_NATIVE_AMERICAN_COUNTIES):
+    for county_map in (US_ITALIAN_AMERICAN_COUNTIES,):
         for state, names in county_map.items():
             missing = {n for n in names if (state, n) not in found}
             if missing:
@@ -1115,8 +1183,6 @@ def build_all() -> dict[str, dict]:
     for (state, cname), rings in split_counties.items():
         if cname in US_ITALIAN_AMERICAN_COUNTIES.get(state, ()):
             us_regions["us_italian_american"].extend(rings)
-        elif cname in US_NATIVE_AMERICAN_COUNTIES.get(state, ()):
-            us_regions["us_native_american"].extend(rings)
         elif state in US_NEW_ENGLAND_STATES:
             us_regions["us_new_england"].extend(rings)
         else:
@@ -1165,7 +1231,7 @@ def build_all() -> dict[str, dict]:
         else:
             us_bg.extend(rings)
 
-    levels_out["united_states"] = finalize_level(
+    levels_out["united_states"] = level(
         "united_states",
         us_regions,
         us_bg,
@@ -1176,6 +1242,7 @@ def build_all() -> dict[str, dict]:
         min_area_px=1.5,
         inset_geo_boxes=[hi_inset_geo],
     )
+    levels_out["us_native"] = build_us_native_level(nodes, admin1_records)
 
     # 8. MEXICO
     mx_regions: dict[str, list[list[tuple[float, float]]]] = {
@@ -1197,7 +1264,7 @@ def build_all() -> dict[str, dict]:
         else:
             mx_bg.extend(rings)
 
-    levels_out["mexico"] = finalize_level(
+    levels_out["mexico"] = level(
         "mexico",
         mx_regions,
         mx_bg,
@@ -1227,7 +1294,7 @@ def build_all() -> dict[str, dict]:
         if not matched and rec["SUBREGION"] == "Caribbean":
             car_bg.extend(rings)
 
-    levels_out["caribbean"] = finalize_level(
+    levels_out["caribbean"] = level(
         "caribbean",
         car_regions,
         car_bg,
@@ -1270,7 +1337,7 @@ def build_all() -> dict[str, dict]:
         if not matched:
             cn_bg.extend(rings)
 
-    levels_out["china"] = finalize_level(
+    levels_out["china"] = level(
         "china",
         cn_regions,
         cn_bg,
@@ -1300,7 +1367,7 @@ def build_all() -> dict[str, dict]:
         else:
             jp_bg.extend(filtered)
 
-    levels_out["japan"] = finalize_level(
+    levels_out["japan"] = level(
         "japan",
         jp_regions,
         jp_bg,
@@ -1333,7 +1400,7 @@ def build_all() -> dict[str, dict]:
         else:
             in_bg.extend(rings)
 
-    levels_out["india"] = finalize_level(
+    levels_out["india"] = level(
         "india",
         in_regions,
         in_bg,
@@ -1364,7 +1431,7 @@ def build_all() -> dict[str, dict]:
         else:
             it_bg.extend(rings)
 
-    levels_out["italy"] = finalize_level(
+    levels_out["italy"] = level(
         "italy",
         it_regions,
         it_bg,
@@ -1578,10 +1645,10 @@ def lonlat_geometry(shape, epsilon: float, min_area: float) -> dict | None:
 
 # Degrees of simplification for the web globe: continent levels show whole countries, the
 # drill-down levels show provinces and states, and the Italian-American counties are small.
-WEB_EPSILON = {"americas": 0.06, "asia": 0.06, "europe": 0.04, "near_east": 0.04, "africa": 0.06, "oceania": 0.05}
+WEB_EPSILON = {"us_native": 0.05, "americas": 0.06, "asia": 0.06, "europe": 0.04, "near_east": 0.04, "africa": 0.06, "oceania": 0.05}
 WEB_EPSILON_DEFAULT = 0.025
 WEB_EPSILON_REGION = {
-    "us_italian_american": 0.006, "us_creole": 0.01, "us_native_american": 0.012,
+    "us_italian_american": 0.006, "us_creole": 0.01, "us_native_alaska": 0.08,
     "russian": 0.12, "nordic": 0.08, "united_states": 0.1, "chilean": 0.09, "indonesian": 0.08, "australian": 0.08,
     "china": 0.08, "brazilian": 0.08,
 }
@@ -1598,10 +1665,13 @@ WEB_ANCHORS: dict[str, dict[str, tuple[float, float]]] = {
     "near_east": {"palestinian_levantine": (36.2, 33.2), "persian": (54.0, 32.5), "turkish": (34.5, 39.0)},
     "africa": {"central_african": (21.0, -2.0), "east_african": (36.5, -3.0), "south_african": (24.5, -30.0)},
     "oceania": {"new_zealander": (172.5, -42.0)},
-    "united_states": {"us_native_american": (-109.8, 35.6), "us_italian_american": (-74.0, 40.75),
+    "united_states": {"us_italian_american": (-74.0, 40.75),
                       "us_new_england": (-71.8, 43.6), "us_southern_soul": (-86.5, 33.0),
                       "us_great_lakes": (-89.5, 45.5), "us_creole": (-89.9, 29.9), "us_cajun": (-92.2, 30.3),
                       "us_hawaiian": (-155.5, 19.6)},
+    "us_native": {"us_native_northeast": (-75.5, 42.8), "us_native_southeast": (-85.5, 33.2),
+                  "us_native_plains": (-100.0, 41.5), "us_native_southwest": (-110.5, 36.5),
+                  "us_native_pacific": (-120.5, 44.0), "us_native_alaska": (-152.0, 64.5)},
     "caribbean": {"caribbean_cuban": (-79.5, 21.9)},
     "china": {"cantonese": (113.3, 23.2)},
     "japan": {"kanto": (139.7, 36.0), "kansai": (135.6, 34.6)},
@@ -1618,8 +1688,8 @@ def build_web_geojson() -> tuple[dict, dict, dict]:
                 lands.append({"type": "Feature", "properties": {}, "geometry": geometry})
 
     build_all()
-    if not HAWAII_LONLAT:
-        raise SystemExit("Hawaii is missing from the state outlines.")
+    if not HAWAII_LONLAT or not ALASKA_LONLAT:
+        raise SystemExit("Hawaii or Alaska is missing from the state outlines.")
     nodes = load_node_labels()
     regions = []
     anchors: dict[str, dict[str, list[float]]] = {
@@ -1632,6 +1702,8 @@ def build_web_geojson() -> tuple[dict, dict, dict]:
         for rid, rings in raw_regions.items():
             if rid == "us_hawaiian":
                 rings = HAWAII_LONLAT
+            elif rid == "us_native_alaska":
+                rings = ALASKA_LONLAT
             epsilon = WEB_EPSILON_REGION.get(rid, WEB_EPSILON.get(level, WEB_EPSILON_DEFAULT))
             polygons = _simplify_and_subdivide_lonlat(rings, epsilon_deg=epsilon, min_area_deg2=epsilon * epsilon * 4)
             if not polygons:

@@ -1,4 +1,4 @@
-# ChefBot handoff (as of 2026-11-21)
+# ChefBot handoff (as of 2026-12-02)
 
 Everything a new session needs to keep going without the original conversation. Read this first, then
 `README.md` (features, how models were chosen) and `docs/EMAIL.md` (mail relay setup).
@@ -19,6 +19,18 @@ more than cost.
   opens the PR, Bryan merges it.
 
 ## Pinned (do these next, in this order)
+
+**Native American layer on the US map (2026-12-02, branch `claude/project-thread-65ahvd`, PR waiting for Bryan's
+review).** The US map keeps its usual regions; a glowing "Native American" switch in the map's bottom-right corner
+opens a separate layer with six regional cuisines (`us_native_northeast`, `_southeast`, `_plains`, `_southwest`,
+`_pacific`, `us_native_alaska`, Alaska in a phone-map inset), and a "United States map" switch goes back. In the
+cuisine tree this is a branch `us_native` under `united_states`; the old id `us_native_american` is its "Any"
+choice, so saved chats and favorites keep working. Research in `docs/research/results/native_regions.json`,
+regions by state in `tools/build_map_data.py` (`US_NATIVE_REGION_STATES`). The Flet map gets the same switch as
+a header button. **Gotcha:** the Census county file couldn't be downloaded from the cloud session, so
+`src/chefbot/maps/united_states.json` was patched by hand (the old Native American counties moved into the
+background); rerun `tools/build_map_data.py` and `--geojson` with the source files to make it exact (the web
+files and `us_native.json` already match the builder, checked against Natural Earth 5.1.1).
 
 **Phone recipe view (2026-11-25, branch `claude/project-thread-wug19l`, PR waiting for Bryan's review).**
 On the web at phone widths (640px or less) and in short windows (560px tall or less), a recipe page now scrolls as a

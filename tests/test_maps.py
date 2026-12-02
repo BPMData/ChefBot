@@ -16,7 +16,7 @@ def test_every_selectable_cuisine_and_country_has_a_map_region():
     any_ids = {lvl["any_id"] for lvl in maps.levels().values() if lvl["any_id"]}
     for leaf in cuisines.leaves():
         if leaf["kind"] == "any":
-            assert leaf["id"].endswith("_any")
+            assert leaf["id"].endswith("_any") or leaf["id"] == "us_native_american"
             assert leaf["id"] in any_ids
         else:
             assert leaf["id"] in region_ids, f"Missing map region for leaf cuisine {leaf['id']!r}"
@@ -38,6 +38,16 @@ def test_every_selectable_cuisine_and_country_has_a_map_region():
                 for grandchild in cuisines.children(child["id"]):
                     if grandchild["kind"] == "any":
                         assert country_lvl["any_id"] == grandchild["id"]
+                    elif grandchild["kind"] == "country":
+                        # A layer (Native American): its own map, opened from a switch, not a region
+                        layer_lvl = maps.get_level(grandchild["id"])
+                        assert layer_lvl is not None and grandchild["id"] not in country_region_ids
+                        layer_ids = {r["id"] for r in layer_lvl["regions"]}
+                        for leaf in cuisines.children(grandchild["id"]):
+                            if leaf["kind"] == "any":
+                                assert layer_lvl["any_id"] == leaf["id"]
+                            else:
+                                assert leaf["id"] in layer_ids
                     else:
                         assert grandchild["id"] in country_region_ids
 
@@ -72,7 +82,6 @@ def test_small_regions_and_known_cases_have_callouts():
         "us_italian_american",
         "us_hawaiian",
         "us_appalachian",
-        "us_native_american",
         "venezuelan",
         "chilean",
         "guianas",
@@ -262,6 +271,30 @@ def test_map_browser_and_info_sheet_ui_flow(monkeypatch, tmp_path):
         assert has_canvas(app.root.content), f"Level {lid!r} failed to render map canvas"
         if lvl["any_id"]:
             assert "Any" in collect_texts(app.root.content)
+
+    # The US map has a "Native American" layer switch; the layer has its own regions and Back returns to the US
+    def find_button(ctrl, label):
+        if isinstance(ctrl, ft.FilledTonalButton) and ctrl.content == label:
+            return ctrl
+        for attr in ("controls", "content"):
+            sub = getattr(ctrl, attr, None)
+            for item in sub if isinstance(sub, list) else [sub]:
+                if isinstance(item, ft.Control) and (found := find_button(item, label)):
+                    return found
+        return None
+
+    app.map_stack = ["world", "americas", "united_states"]
+    app._render_map_level()
+    find_button(app.root.content, "Native American").on_click(None)
+    assert app.map_stack == ["world", "americas", "united_states", "us_native"]
+    assert "The Americas > United States > Native American" in collect_texts(app.root.content)
+    assert find_button(app.root.content, "Native American") is None
+    dialogs.clear()
+    asyncio.run(app._trigger_map_region("us_native_plains"))
+    assert len(dialogs) == 1 and has_canvas(dialogs[0])
+    dialogs.clear()
+    app._map_back()
+    assert app.map_stack == ["world", "americas", "united_states"]
 
     app.map_stack = ["world", "asia", "china"]
     app._render_map_level()
@@ -499,7 +532,6 @@ def test_batch4_oceania_and_new_map_regions():
         "east_african": "africa",
         "ghanaian": "africa",
         "central_african": "africa",
-        "us_native_american": "united_states",
         "us_pacific_northwest": "united_states",
         "us_great_lakes": "united_states",
         "us_appalachian": "united_states",
@@ -510,6 +542,25 @@ def test_batch4_oceania_and_new_map_regions():
         reg = next(r for r in lvl["regions"] if r["id"] == cid)
         assert maps.hit_test(lvl["id"], reg["center"][0], reg["center"][1]) == cid
 
-    us_native = next(r for r in maps.get_level("united_states")["regions"] if r["id"] == "us_native_american")
-    assert us_native["callout"] is not None
+
+
+def test_native_american_layer_map():
+    us_ids = {r["id"] for r in maps.get_level("united_states")["regions"]}
+    assert not any(rid.startswith("us_native") for rid in us_ids), "Native American regions belong on their own layer"
+    layer = maps.get_level("us_native")
+    assert layer["any_id"] == "us_native_american"
+    assert layer.get("inset_boxes"), "The Native American layer needs its Alaska inset"
+    regions = {r["id"]: r for r in layer["regions"]}
+    assert set(regions) == {"us_native_northeast", "us_native_southeast", "us_native_plains",
+                            "us_native_southwest", "us_native_pacific", "us_native_alaska"}
+    ax0, ay0, ax1, ay1 = layer["inset_boxes"][0]
+    bx0, by0, bx1, by1 = regions["us_native_alaska"]["bbox"]
+    assert ax0 <= bx0 and ay0 <= by0 and bx1 <= ax1 and by1 <= ay1
+    for rid, reg in regions.items():
+        assert maps.hit_test("us_native", *reg["center"]) == rid
+        assert maps.region_for_cuisine(rid) == (layer, [rid])
+    # Saved chats and favorites that point at the old id light up the whole layer
+    lvl, lit = maps.region_for_cuisine("us_native_american")
+    assert lvl["id"] == "us_native" and set(lit) == set(regions)
+    assert maps.has_sublevel("us_native")
 

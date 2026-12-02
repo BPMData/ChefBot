@@ -164,7 +164,9 @@ def test_favorites_hierarchy_six_continents_sorting_and_legacy_fallback():
     # Country with subcategories -> top 3 across country + subcategories sorted by access_count desc
     us = favorites.build_country_view(favs, "americas", "united_states")
     assert [c.id for c in us["top_recent"]] == ["f_us_na", "f_us_cj", "f_us_gl"]
-    assert [s["id"] for s in us["subcategories"]][0] == "us_native_american"
+    # The old Native American id now sits in the Native American folder (us_native) under the US
+    assert [s["id"] for s in us["subcategories"]][0] == "us_native"
+    assert [c.id for c in favorites.build_leaf_list(favs, ("americas", "united_states", "us_native"))] == ["f_us_na"]
 
     # Legacy "Chinese (Hong Kong)" resolved into ("asia", "china", "cantonese")
     china = favorites.build_country_view(favs, "asia", "china")

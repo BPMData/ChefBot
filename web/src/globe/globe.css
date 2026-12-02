@@ -111,3 +111,53 @@
     padding: 0 0.5rem 0.5rem;
   }
 }
+/* The corner switch to a separate layer of the map (Native American on the US map), and back. */
+.globe-layer-switch {
+  position: absolute;
+  right: 0.65rem;
+  bottom: 2.4rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0 0.9rem;
+  border: 1.5px solid #f3c77a;
+  border-radius: 1.25rem;
+  font:
+    600 14px/1 'DM Sans',
+    system-ui,
+    sans-serif;
+  color: #fff3dc;
+  background: #2a1f17ee;
+  text-shadow: 0 0 8px #f3c77acc;
+  box-shadow:
+    0 0 10px #f3c77a88,
+    0 0 22px #f3c77a44;
+  cursor: pointer;
+  animation: globe-layer-glow 2.4s ease-in-out infinite;
+}
+.globe-layer-switch:hover,
+.globe-layer-switch:focus-visible {
+  background: #3d2b22;
+  color: #fff;
+}
+.globe-layer-switch.leave {
+  border-color: var(--border);
+  color: #f7ede4;
+  text-shadow: none;
+  box-shadow: 0 2px 6px #0007;
+  animation: none;
+}
+@keyframes globe-layer-glow {
+  50% {
+    box-shadow:
+      0 0 16px #f3c77acc,
+      0 0 34px #f3c77a66;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .globe-layer-switch {
+    animation: none;
+  }
+}

@@ -808,5 +808,69 @@
       "Thickening pre-colonial stews with European butter-and-wheat-flour roux or heavy cream instead of squash puree, parched cornmeal, or natural starch from steeping.",
       "Assuming cultivated black paddy rice cooks like hand-harvested lake manoomin, which is lighter brown-green, nuttier, and cooks in roughly half the time."
     ]
+  },
+  "us_native_northeast": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux",
+      "cumin"
+    ]
+  },
+  "us_native_southeast": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux",
+      "filé",
+      "sassafras"
+    ]
+  },
+  "us_native_plains": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux"
+    ]
+  },
+  "us_native_southwest": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux",
+      "cumin"
+    ]
+  },
+  "us_native_pacific": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux"
+    ]
+  },
+  "us_native_alaska": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "heavy cream",
+      "butter-flour roux"
+    ]
   }
 }
