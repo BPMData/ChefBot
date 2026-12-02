@@ -161,7 +161,7 @@ test('the US map switches to the Native American layer and back', async ({ page 
   await settled(page, 'us_native');
   await expect(page.getByRole('heading', { name: 'Native American', level: 1 })).toBeVisible();
   const regions = choices(tree, 'us_native');
-  expect(regions).toHaveLength(6);
+  expect(regions).toHaveLength(7);
   await checkCallouts(
     page,
     'Native American',

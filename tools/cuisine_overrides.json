@@ -857,6 +857,18 @@
       "cumin"
     ]
   },
+  "us_native_great_basin": {
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "cumin",
+      "chile powder",
+      "heavy cream",
+      "manoomin (Great Lakes wild rice)"
+    ]
+  },
   "us_native_pacific": {
     "avoid": [
       "frybread",

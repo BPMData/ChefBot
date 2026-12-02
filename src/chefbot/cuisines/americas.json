@@ -253,8 +253,8 @@
     "id": "us_native",
     "kind": "country",
     "label": "Native American",
-    "subtitle": "Six regional foodways of the Indigenous United States",
-    "about": "Native American cooking is not one cuisine. Hundreds of sovereign nations cooked from very different lands: the lakes and hardwood forests of the Northeast, the river valleys of the Southeast, the grasslands of the Plains, the deserts and mesas of the Southwest, the salmon rivers and oak valleys of the Pacific coast, and the tundra and boreal forest of Alaska. This map splits Native American food into those six broad regions, which follow the culture areas museums and scholars use. Each region keeps pre-contact foodways distinct from foods that came with colonization (wheat, sheep, pork, dairy) and from reservation commodity rations such as frybread.",
+    "subtitle": "Seven regional foodways of the Indigenous United States",
+    "about": "Native American cooking is not one cuisine. Hundreds of sovereign nations cooked from very different lands: the lakes and hardwood forests of the Northeast, the river valleys of the Southeast, the grasslands of the Plains, the deserts and mesas of the Southwest, the sagebrush valleys and desert lakes of the Great Basin, the salmon rivers and oak valleys of the Pacific coast, and the tundra and boreal forest of Alaska. This map splits Native American food into those seven broad regions, which follow the culture areas museums and scholars use. Each region keeps pre-contact foodways distinct from foods that came with colonization (wheat, sheep, pork, dairy) and from reservation commodity rations such as frybread.",
     "prompt_name": "",
     "flavors": [],
     "sweet_only": [],
@@ -268,6 +268,7 @@
       "us_native_southeast",
       "us_native_plains",
       "us_native_southwest",
+      "us_native_great_basin",
       "us_native_pacific",
       "us_native_alaska"
     ]
@@ -277,7 +278,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Three Sisters, wild rice, salmon, bison",
-    "about": "Native American cooking is the food of hundreds of sovereign nations across six broad regions, many of them farming the Three Sisters of corn, beans and squash. In the Northeast and Great Lakes, Haudenosaunee cooks hull white corn with hardwood ash for soup, and the Anishinaabe harvest manoomin (wild rice) and boil maple sap into sugar. In the Southeast, the Cherokee, Muscogee, Choctaw and Chickasaw make hominy, sofke and hickory-nut kanuchi. Plains nations such as the Lakota dry bison and pound it with fat into wasna, while Mandan, Hidatsa and Arikara villages farmed corn. In the Southwest, Pueblo, Diné and O'odham cooks grow blue corn and tepary beans and gather mesquite and cholla buds, and Great Basin peoples gather piñon nuts. Pacific nations roast salmon on cedar skewers, pit-bake camas and leach acorns into soup, and Alaska Native peoples dry salmon and dip it in seal oil. Chile, wheat and sheep came in the Spanish era, and frybread from rations issued after the 1864 Navajo Long Walk.",
+    "about": "Native American cooking is the food of hundreds of sovereign nations across seven broad regions, many of them farming the Three Sisters of corn, beans and squash. In the Northeast and Great Lakes, Haudenosaunee cooks hull white corn with hardwood ash for soup, and the Anishinaabe harvest manoomin (wild rice) and boil maple sap into sugar. In the Southeast, the Cherokee, Muscogee, Choctaw and Chickasaw make hominy, sofke and hickory-nut kanuchi. Plains nations such as the Lakota dry bison and pound it with fat into wasna, while Mandan, Hidatsa and Arikara villages farmed corn. In the Southwest, Pueblo, Diné and O'odham cooks grow blue corn and tepary beans and gather mesquite and cholla buds. Great Basin peoples such as the Paiute, Shoshone, Ute and Washoe gather pine nuts and seeds and hunt rabbits. Pacific nations roast salmon on cedar skewers, pit-bake camas and leach acorns into soup, and Alaska Native peoples dry salmon and dip it in seal oil. Chile, wheat and sheep came in the Spanish era, and frybread from rations issued after the 1864 Navajo Long Walk.",
     "prompt_name": "Native American",
     "flavors": [
       "staghorn or three-leaf sumac (Ojibwe: baakwaanaatig, sumac, Navajo: chiiłchin, sumac berries and the pudding made from them)",
@@ -555,7 +556,7 @@
     "kind": "cuisine",
     "label": "Native Southwest",
     "subtitle": "Blue corn, tepary beans, piñon, chile",
-    "about": "Centered on Arizona and New Mexico and reaching into southern Colorado, Utah and Nevada, this is the cooking of the Pueblo nations (Hopi, Zuni, Acoma, Laguna and the Rio Grande pueblos), the Diné (Navajo), the Apache nations, the Tohono O'odham, Akimel O'odham and Piipaash of the Sonoran Desert, Yuman peoples such as the Havasupai, Hualapai and Yavapai, and the Ute, Paiute and Shoshone of the Great Basin, who lived more by gathering piñon nuts and seeds than by farming. Farmers bred blue corn, tepary beans and squash for little rain. Cooks stir culinary ash (juniper for Diné cooks, often four-wing saltbush for Hopi cooks) into blue corn, turning it a brighter blue and adding calcium. The O'odham harvest saguaro fruit, cholla buds and mesquite pods, and Apache families pit-roast mescal (agave) hearts. Chile, wheat, hornos and sheep came in the Spanish era and are now deeply rooted. Dishes include Hopi piki, Diné tóshchíín (blue corn mush) and nitsidigo'i' (kneel-down bread), Pueblo posole and chicos, O'odham tepary beans and cholla buds, and Diné mutton stew.",
+    "about": "Centered on Arizona and New Mexico and reaching into southern Colorado and Utah, this is the cooking of the Pueblo nations (Hopi, Zuni, Acoma, Laguna and the Rio Grande pueblos), the Diné (Navajo), the Apache nations, the Tohono O'odham, Akimel O'odham and Piipaash of the Sonoran Desert, Yuman peoples such as the Havasupai, Hualapai and Yavapai. Southern Paiute and Ute neighbors on its northern edge share many foods with the Great Basin. Farmers bred blue corn, tepary beans and squash for little rain. Cooks stir culinary ash (juniper for Diné cooks, often four-wing saltbush for Hopi cooks) into blue corn, turning it a brighter blue and adding calcium. The O'odham harvest saguaro fruit, cholla buds and mesquite pods, and Apache families pit-roast mescal (agave) hearts. Chile, wheat, hornos and sheep came in the Spanish era and are now deeply rooted. Dishes include Hopi piki, Diné tóshchíín (blue corn mush) and nitsidigo'i' (kneel-down bread), Pueblo posole and chicos, O'odham tepary beans and cholla buds, and Diné mutton stew.",
     "prompt_name": "Southwestern Native American",
     "flavors": [
       "culinary ash: juniper (Diné)",
@@ -611,6 +612,82 @@
       "pine nuts",
       "onions",
       "sunflower oil or lard (Spanish-era)"
+    ],
+    "substitutes": []
+  },
+  {
+    "id": "us_native_great_basin",
+    "kind": "cuisine",
+    "label": "Native Great Basin",
+    "subtitle": "Pine nuts, seeds, rabbit, lake fish",
+    "about": "Centered on Nevada and Utah, the Great Basin reaches into western Colorado, southern Idaho, southeastern Oregon, eastern California (Owens Valley, Mono Basin, Lake Tahoe) and western Wyoming. Its nations include the Western Shoshone (Newe), Goshute, Northern Paiute (Numu), Southern Paiute (Nuwuvi), Owens Valley Paiute (Nüümü), Ute (Nuche), Shoshone-Bannock and Washoe (Washiw); all but the Washoe speak Numic languages. Families followed the seasons: piñon nuts in fall, Indian ricegrass and other seeds, roots, cattail and berries in spring and summer, and deer, pronghorn, waterfowl and communal rabbit drives, whose skins became blankets. Lake peoples fished: Pyramid Lake Paiute for cui-ui and Lahontan cutthroat trout, Walker River Paiute (Agai Dicutta, trout eaters) and Washoe at Lake Tahoe. Southern Paiute irrigated corn, squash and sunflowers. Wheat flour, frybread and cattle came with settlers, whose livestock and piñon cutting shrank wild harvests. Dishes include pine nut soup, ricegrass porridge, rabbit stew, dried trout and Washoe acorn soup.",
+    "prompt_name": "Great Basin Native American",
+    "flavors": [
+      "roasted piñon (pine nut) meal, ground fine, enriching and thickening soups and mush",
+      "wild onion (Washoe and Ute); Washoe cooks dry it for use year-round",
+      "wild parsley added to soups (Washoe)",
+      "chokecherry, tart and astringent, eaten as juice, cakes, mush or pudding",
+      "buffalo berry (buckberry)",
+      "wood smoke from drying fish and meat on racks",
+      "salt, gathered at salt flats and traded between peoples"
+    ],
+    "sweet_only": [
+      "chokecherry or buckberry pudding, served at gatherings (Washoe)",
+      "wild honey, eaten when found (Washoe)"
+    ],
+    "signature_ingredients": [
+      "piñon nuts from single-leaf or Colorado pinyon (duvuh in Shoshoni; tah gum in Washoe) (substitute: mediterranean or Asian pine nuts, milder and less resinous)",
+      "Indian ricegrass seed meal (substitute: none close; hulled millet, toasted and ground, is the nearest small-seed meal)",
+      "jackrabbit or cottontail (substitute: farmed rabbit, milder and more tender than jackrabbit)",
+      "pronghorn (substitute: venison or lean beef round)",
+      "mule deer (substitute: lean beef or bison)",
+      "lahontan cutthroat trout (substitute: rainbow trout; the wild fish is federally threatened)",
+      "ducks and other waterfowl (substitute: farmed duck)",
+      "black oak acorn flour, leached (Washoe) (substitute: none in a typical supermarket; chestnut flour loosely, without the bitterness)",
+      "chokecherries (substitute: tart cherries with a few cranberries)",
+      "buffalo berries (substitute: red currants or cranberries)",
+      "cattail shoots and rhizomes (substitute: hearts of palm or the white of leeks, loosely)",
+      "yampa root (Ute) (substitute: parsnip or carrot, loosely)"
+    ],
+    "tips": [
+      "Store-bought pine nuts are usually raw, unsalted and often imported. Toast them in a dry pan until golden, cool, then pulse in a blender or food processor in short bursts to a coarse meal; stop before they turn to butter. Simmer the meal in water, with more water for soup and less for mush.",
+      "Boxed or canned broth often carries 500 to 900 mg sodium per 240 ml cup (about 1.3 to 2.3 g salt, using about 2.5 g salt per 1,000 mg sodium; varies by brand). Use plain water as classic versions do, or low-sodium broth, and salt separately to taste.",
+      "Store-bought beef jerky is usually seasoned with soy sauce, sugar and smoke flavor: often 450 to 600 mg sodium per 28 g serving (about 1.1 to 1.5 g salt; varies by brand). For soups and mush use plain, unsweetened dried meat, or soak jerky in water first and leave out added salt.",
+      "Frozen tart cherries can stand in for chokecherries 1:1 by weight; add a few dried cranberries for the astringent edge.",
+      "Farmed rabbit, sold frozen whole, replaces wild rabbit 1:1 by weight; it is more tender and cooks faster than jackrabbit."
+    ],
+    "pitfalls": [
+      "Treating Great Basin cooking as Southwest or Tex-Mex food by adding chile, cumin, cheese or sour cream; Great Basin peoples cooked with nut meal, seeds, game, fish and berries.",
+      "Presenting frybread, wheat bread or beef as pre-contact; they came with settlers, rations and ranching, and are now part of many families' cooking.",
+      "Calling Indian ricegrass 'wild rice'; it is a desert bunchgrass with tiny seeds, unrelated to the Great Lakes wild rice.",
+      "Wild plant look-alikes: death camas bulbs look like wild onion and grow beside it, and as few as two bulbs can kill; death camas has no onion smell.",
+      "Poison hemlock and water hemlock look like yampa and other wild carrot-family plants.",
+      "Only eat wild plants identified with full certainty by an expert.",
+      "Tularemia: wear gloves when cleaning wild rabbits, never use a rabbit that seemed sick or was found dead, and always cook rabbit meat thoroughly.",
+      "Acorns must always be leached before eating; raw acorns are bitter with tannins.",
+      "Do not crush or grind chokecherry pits at home; the pits, stems and leaves contain cyanogenic compounds.",
+      "Use pitted fruit or strained juice.",
+      "Do not call for wild cui-ui or Lahontan cutthroat trout in recipes; cui-ui is endangered and the trout is threatened, so use farmed rainbow trout."
+    ],
+    "avoid": [
+      "frybread",
+      "shredded cheddar cheese",
+      "sour cream",
+      "Tex-Mex taco seasoning",
+      "cumin",
+      "chile powder",
+      "heavy cream",
+      "manoomin (Great Lakes wild rice)"
+    ],
+    "children": [],
+    "pantry": [
+      "pine nuts",
+      "dried chokecherries, tart cherries or cranberries",
+      "sunflower seeds",
+      "stone-ground cornmeal",
+      "plain unsweetened dried meat",
+      "hulled millet (as a stand-in for wild seed meal)",
+      "onions"
     ],
     "substitutes": []
   },

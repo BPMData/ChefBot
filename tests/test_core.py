@@ -405,7 +405,7 @@ def test_native_american_regions_nest_under_their_own_branch():
     assert "us_native_american" not in cuisines.get("united_states")["children"]
     regions = [
         "us_native_northeast", "us_native_southeast", "us_native_plains",
-        "us_native_southwest", "us_native_pacific", "us_native_alaska",
+        "us_native_southwest", "us_native_great_basin", "us_native_pacific", "us_native_alaska",
     ]
     assert branch["children"] == ["us_native_american", *regions]
     assert cuisines.resolve("us_native_american")["kind"] == "any"
@@ -428,5 +428,8 @@ def test_native_american_regions_nest_under_their_own_branch():
     assert "Mashantucket and Eastern Pequot, Mohegan" in cuisines.get("us_native_northeast")["about"]
     assert "Eskimo ice cream" not in cuisines.get("us_native_alaska")["about"]
     assert "acorn soup" in cuisines.get("us_native_pacific")["about"]
+    # The Great Basin is its own region (Bryan's ask), so the Southwest card no longer claims Nevada
+    assert "Shoshone" in cuisines.get("us_native_great_basin")["about"]
+    assert "Nevada" not in cuisines.get("us_native_southwest")["about"]
 
 

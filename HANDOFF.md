@@ -22,7 +22,8 @@ more than cost.
 
 **Native American layer on the US map (2026-12-02, merged in PR #52, then an accuracy pass checked against tribal sources; reviewer notes in `docs/research/results/raw/native_review/`; follow-up PR waiting for Bryan's
 review).** The US map keeps its usual regions; a glowing "Native American" switch in the map's bottom-right corner
-opens a separate layer with six regional cuisines (`us_native_northeast`, `_southeast`, `_plains`, `_southwest`,
+opens a separate layer with seven regional cuisines (`us_native_northeast`, `_southeast`, `_plains`, `_southwest`,
+`_great_basin` (drawn as Nevada and Utah; added in the follow-up PR at Bryan's ask),
 `_pacific`, `us_native_alaska`, Alaska in a phone-map inset), and a "U.S. regional cuisines" switch goes back. In the
 cuisine tree this is a branch `us_native` under `united_states`; the old id `us_native_american` is its "Any"
 choice, so saved chats and favorites keep working. Research in `docs/research/results/native_regions.json`,

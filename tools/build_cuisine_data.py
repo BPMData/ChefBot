@@ -65,7 +65,7 @@ COUNTRY_CHILDREN: dict[str, list[str]] = {
 NESTED_BRANCHES: dict[str, list[str]] = {
     "us_native": [
         "us_native_american", "us_native_northeast", "us_native_southeast", "us_native_plains",
-        "us_native_southwest", "us_native_pacific", "us_native_alaska",
+        "us_native_southwest", "us_native_great_basin", "us_native_pacific", "us_native_alaska",
     ],
 }
 ANY_IDS = {"us_native_american"}
@@ -120,6 +120,7 @@ ADDITION_CONTINENT = {
     "us_native_southeast": "americas",
     "us_native_plains": "americas",
     "us_native_southwest": "americas",
+    "us_native_great_basin": "americas",
     "us_native_pacific": "americas",
     "us_native_alaska": "americas",
 }
@@ -147,6 +148,7 @@ PROMPT_NAMES: dict[str, str] = {
     "us_native_southeast": "Southeastern Native American",
     "us_native_plains": "Great Plains Native American",
     "us_native_southwest": "Southwestern Native American",
+    "us_native_great_basin": "Great Basin Native American",
     "us_native_pacific": "Pacific Coast and Plateau Native American",
     "us_native_alaska": "Alaska Native",
     "quebecois": "Québécois",
