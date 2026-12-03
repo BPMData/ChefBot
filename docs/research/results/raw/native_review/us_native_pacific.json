@@ -1,0 +1,271 @@
+{
+  "id": "us_native_pacific",
+  "verdict": "Broadly sound on foods and techniques, and the acorn and camas safety warnings are correct. Main problems: Tlingit is out of region, eulachon grease, herring roe on kelp and whipped soapberry are really BC/Alaska-centred, 'acorn mush' is not the name the Karuk and other Klamath River nations prefer, wild rice does not belong, and southern California and Oregon nations are missing.",
+  "corrections": [
+    {
+      "field": "about",
+      "current": "Northwest Coast nations such as the Coast Salish, Makah, Chinook and Tlingit to the north",
+      "proposed": "Coast nations such as the Nisqually and other Coast Salish tribes, the Makah, the Chinook Indian Nation and the Cowlitz",
+      "why": "Tlingit homeland is Southeast Alaska (and neighbouring BC/Yukon), not Washington, Oregon, California or Idaho; the Alaska region already lists the Tlingit. 'Coast Salish' is a language/culture family of many separate tribes, so name at least one. The Chinook's own name is the Chinook Indian Nation (Clatsop, Cathlamet, Lower Chinook, Wahkiakum, Willapa). Makah self-name: qʷidiččaʔa·tx̌. Cowlitz are central to the Columbia eulachon story.",
+      "sources": [
+        "https://tlingitandhaida.gov/about-us/history/",
+        "https://chinooknation.org/?p=483",
+        "https://makah.com/makah-tribal-info/",
+        "https://nwtreatytribes.org/nisqually-tribe-uses-traditional-knowledge-to-attract-herring-spawn/",
+        "https://www.streetroots.org/?p=14870"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "salmon runs, halibut, shellfish, seaweed and eulachon (candlefish) oil",
+      "proposed": "salmon runs, halibut, shellfish, seaweed, herring spawn and eulachon (smelt)",
+      "why": "Rendered eulachon grease is best documented as a Nass River (Nisga'a) and central/northern BC specialty traded up and down that coast. On the Columbia, eulachon were a huge spring run but the Cowlitz describe them served smoked, fried or dried; I found no source for grease-making in this region.",
+      "sources": [
+        "https://www.nationalgeographic.com/history/article/150707-salvation-fish-canada-first-nations-animals-conservation-world",
+        "https://www.streetroots.org/?p=14870"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Plateau peoples such as the Nez Perce, Yakama and Umatilla fished the Columbia's salmon runs and dug camas, bitterroot and biscuitroot.",
+      "proposed": "Plateau peoples such as the Nimiipuu (Nez Perce), the Yakama Nation and the Cayuse, Umatilla and Walla Walla fished the Columbia's salmon and dug camas, bitterroot and cous (biscuitroot).",
+      "why": "Nez Perce call themselves Nimiipuu on their tribal site. 'Umatilla' alone is one of three tribes of the Confederated Tribes of the Umatilla Indian Reservation (Cayuse, Umatilla, Walla Walla). CTUIR's own First Foods page names the root cous ('Kowsh'), 'also called biscuitroot'. Yakama spelling (changed from Yakima in 1993) is correct.",
+      "sources": [
+        "https://nezperce.org/about/",
+        "https://ctuir.org/about/first-foods/",
+        "https://critfc.org/member-tribes-overview/the-confederated-tribes-and-bands-of-the-yakama-nation/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "California nations such as the Ohlone, Pomo, Miwok, Karuk and Yurok depended on acorns, leached into mush, soup and bread",
+      "proposed": "California nations such as the Karuk, Yurok, Hupa, Pomo, Miwok, Maidu, Ohlone and, in the south, the Chumash and Kumeyaay relied on acorns, leached and cooked into soup, mush and bread",
+      "why": "The region covers all of California, but the list stops at central/north California. Hupa (Hoopa Valley Tribe; Na:tinixwe) are a major acorn people of the Klamath-Trinity area; Kumeyaay acorn mush (shawii) is well attested; Chumash are the largest south-central coast nation (Chumash food claim is from general knowledge, not a page I read: LOW for that name). Note the official spellings Me-Wuk / Miwuk are used by some Sierra Miwok tribes.",
+      "sources": [
+        "https://camodelcurricula.ucdavis.edu/node/1981",
+        "https://www.sandiego.edu/kumeyaay-garden/plant.php?ID=8",
+        "https://kumeyaay.com/little-acorn-has-big-history-as-native-staple.html"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "acorn mush, herring roe on kelp, and huckleberries and whipped soapberry.",
+      "proposed": "acorn soup (xuun in Karuk), herring eggs gathered on boughs or kelp, and huckleberries.",
+      "why": "See the acorn-naming note in additions: the Karuk Tribe's own guide is titled 'xuun – acorn soup'. Roe-on-kelp is chiefly a Haida, Heiltsuk and Tlingit (BC/Alaska) dish; in this region the attested Coast Salish method is sinking cedar boughs and evergreens (Nisqually) and taking spawn from eelgrass and kelp. Whipped soapberry is mainly British Columbia and the interior; it was eaten in nearby Washington and Oregon but is not representative of this region as a whole, so drop it from the headline dishes (keep it in sweet_only).",
+      "sources": [
+        "https://sipnuuk.karuk.us/system/files/atoms/file/AFRIFoodSecurity_UCB_LisaHillman_003_010.pdf",
+        "https://nwtreatytribes.org/nisqually-tribe-uses-traditional-knowledge-to-attract-herring-spawn/",
+        "https://seagardens.net/herring-gardens",
+        "https://www.researchgate.net/profile/Carla_Burton/publication/271530893_Soapaberry_Unique_Northwestern_Foaming_Fruit/links/54cc35d30cf24601c08a4367.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "eulachon oil or other fish oil, used sparingly as a seasoning fat",
+      "proposed": "smoked or dried eulachon (smelt) and salmon oil; rendered eulachon grease is a northern (BC) trade good",
+      "why": "Grease rendering is documented for the Nisga'a and other BC nations, with Columbia eulachon eaten smoked, fried or dried by the Cowlitz. Salmon oil as a seasoning is my general knowledge, not from a page read: LOW for that part.",
+      "sources": [
+        "https://www.nationalgeographic.com/history/article/150707-salvation-fish-canada-first-nations-animals-conservation-world",
+        "https://www.streetroots.org/?p=14870"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "sweet_only",
+      "current": "whipped soapberries (sweetened with berries; a dessert foam)",
+      "proposed": "whipped soapberries (Halq'eméylem sx̌ʷōsem; Chinook Jargon soopolallie), whipped by hand into a foam and sweetened with other berries, sugar after contact; a mainly British Columbia and Plateau treat",
+      "why": "Turner and Burton: eaten mainly in British Columbia and adjoining Washington, Oregon and Montana, by Interior Salish (Okanagan, Secwepemc, Nlaka'pamux, St'át'imc), Coast Salish via trade, and northern nations; traditionally sweetened with saskatoons or raspberries, sugar and other fruit after contact; no grease may touch them or they will not whip. The Proto-Salish root s-x̌ʷus-m underlies most Salish names, so 'sxusem' is a Salish word but not a Lushootseed/Washington one I could confirm.",
+      "sources": [
+        "https://www.researchgate.net/profile/Carla_Burton/publication/271530893_Soapaberry_Unique_Northwestern_Foaming_Fruit/links/54cc35d30cf24601c08a4367.pdf",
+        "https://www.sfu.ca/halk-ethnobiology/html/plants/soapberry.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pantry_assumed",
+      "current": "wild rice or acorn flour",
+      "proposed": "acorn flour (leached)",
+      "why": "Wild rice (Zizania) is a Great Lakes food (Northeast region), not part of Pacific Coast foodways.",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Leaching acorns: shelled acorns ground and rinsed with water many times to wash out bitter tannins before cooking into mush.",
+      "proposed": "Leaching acorns: shelled, dried acorns ground to flour and rinsed with water (traditionally in a sand basin, poured through conifer boughs; hot water speeds it) until no bitterness remains, before cooking into soup or bread.",
+      "why": "Karuk Tribe guide: flour leached in a sand basin under flowing water, today often on cotton mesh in a sink; boiling water shortens leaching; stir until sweet. Barrett and Gifford (Miwok): about ten pours, cold then hotter, done when no longer bitter and whitish. Ortiz: never cook in aluminum, as acorn reacts with the metal.",
+      "sources": [
+        "https://sipnuuk.karuk.us/system/files/atoms/file/AFRIFoodSecurity_UCB_LisaHillman_003_010.pdf",
+        "https://www.yosemite.ca.us/library/miwok_material_culture/oaks_acorns.html",
+        "https://fs.usda.gov/psw/publications/documents/psw_gtr214/psw_gtr214_419-425_ortiz.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Stone boiling: red-hot stones dropped into tightly woven baskets of acorn mush or soup.",
+      "proposed": "Stone boiling: red-hot stones stirred with a paddle through tightly woven baskets of acorn soup (and, on the Northwest Coast, in bentwood cedar boxes).",
+      "why": "Basket stone-boiling and mush paddles confirmed by the Hearst Museum. The bentwood box addition is general knowledge (LOW for that clause).",
+      "sources": [
+        "https://hearstmuseum.berkeley.edu/exhibit/exploring-california-indigenous-food-practices-traditional-acorn-mush/",
+        "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_CaliforniaIndianFoodAndCulture-1.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Never cook unleached acorns or acorn flour; the tannins make them bitter and hard on the stomach.",
+      "proposed": "Never cook or eat acorns or acorn flour that have not been fully leached; the tannins are very bitter, can make a person sick, and in quantity block nutrient absorption. Leach until the flour tastes sweet, not bitter.",
+      "why": "The statement is correct but undersells it: the Hearst Museum's kit says tannic acid 'tastes bitter and can make a person sick'; the Kumeyaay workshop source says it can be toxic in large amounts. Every tradition found leaches, so 'never' is justified.",
+      "sources": [
+        "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_CaliforniaIndianFoodAndCulture-1.pdf",
+        "https://kumeyaay.com/little-acorn-has-big-history-as-native-staple.html",
+        "https://www.webmd.com/diet/are-acorns-safe-to-eat",
+        "https://sipnuuk.karuk.us/system/files/atoms/file/AFRIFoodSecurity_UCB_LisaHillman_003_010.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Never collect wild camas without an expert: death camas looks almost the same and is poisonous.",
+      "proposed": "Never dig wild camas without someone who knows the plants: death camas grows in the same meadows, the bulbs are almost impossible to tell apart once flowers have withered, and it is one of the most toxic plants in the West. Buy camas from a tribal or trusted grower.",
+      "why": "Correct, but the key fact is that the two grow intermixed and are only reliably told apart in bloom (blue vs. creamy-white flowers); WSU/OSU extension calls meadow death camas one of the most toxic plants in the western US, with every part poisonous. Tribes weeded death camas out of camas grounds while both were in flower.",
+      "sources": [
+        "https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-3886-sku-PNW104.pdf",
+        "https://www.heraldnet.com/life/sampling-camas-in-the-wild-ensure-its-not-the-toxic-type/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Using dairy or a roux to thicken; acorn meal, roots and fish oil did that work.",
+      "proposed": "Using dairy or a roux to thicken; acorn meal and pounded roots did that work.",
+      "why": "Fish oil enriches but does not thicken.",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Treating cedar-plank salmon as the only Pacific dish while ignoring roots, acorns, seaweed and shellfish.",
+      "proposed": "Treating cedar-plank salmon as the only Pacific dish; stake-roasting beside the fire and smoking/drying are the older methods, and roots, acorns, seaweed and shellfish matter as much.",
+      "why": "Plank-baking in an oven is widely described as a later adaptation; I did not find a tribal page to confirm its history, hence LOW.",
+      "sources": [],
+      "confidence": "LOW"
+    },
+    {
+      "field": "techniques",
+      "current": "Pit baking: camas and other roots steamed for a day or more in rock-lined earth ovens.",
+      "proposed": "Pit baking: camas bulbs steamed for a day or more in rock-lined earth ovens until dark and sweet, then eaten or dried into cakes.",
+      "why": "Long cooking converts camas carbohydrate to sweet fructose; bulbs were pit cooked, then dried and ground. The 'day or more' duration is general knowledge, not confirmed in a page I read.",
+      "sources": [
+        "https://www.heraldnet.com/life/sampling-camas-in-the-wild-ensure-its-not-the-toxic-type/",
+        "https://ctuir.org/about/first-foods/"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "additions": [
+    {
+      "field": "naming note (acorn soup vs acorn mush), for the app owner",
+      "proposed": "Use 'acorn soup' as the main English name, with 'acorn mush' as a second name: 'acorn soup (acorn mush)'. Indigenous names, well attested: Karuk xuun; Northern Pomo tʰoʔo: (acorn mush); Sierra Miwok nü'ppa (thin soup) versus yo'kko (thick mush), with nyp:a as the modern linguistic spelling of the noun stem; Kumeyaay shawii. Not found with confidence: Yurok, Hupa, Ohlone (Chochenyo) and Maidu words for the dish, so do not show any (a Maidu si-yahm' appears only in a 1900s word list, LOW).",
+      "why": "The Karuk Tribe's own practitioner guide is titled 'xuun – acorn soup' and never says 'mush'. Klamath River (Karuk/Hoopa) community events call it acorn soup; the Ohlone/Miwok page at CSU East Bay (Ruth Orta, taught by Julia Parker) says 'acorn soup'; Beverly Ortiz, co-author with Julia Parker of the book the entry cites, writes 'acorn soup' even when it is thick, and notes many people simply call it 'acorn'. 'Acorn mush' is used by the NPS at Yosemite, the Hearst Museum, Kumeyaay sources, and the Grand Ronde/Siletz acorn camp (Oregon), so it is not wrong, just less preferred in the north. Miwok usage shows both are real dishes: soup is thin, mush is thick.",
+      "sources": [
+        "https://sipnuuk.karuk.us/system/files/atoms/file/AFRIFoodSecurity_UCB_LisaHillman_003_010.pdf",
+        "https://www.northcoastjournal.com/eat-drink/acorn-soup-2131538/",
+        "https://www.csueastbay.edu/museum/virtual-museum/native-california/restore-learn-share/acorn-soup.html",
+        "https://fs.usda.gov/psw/publications/documents/psw_gtr214/psw_gtr214_419-425_ortiz.pdf",
+        "https://www.nps.gov/yose/learn/historyculture/plant-use.htm",
+        "https://hearstmuseum.berkeley.edu/exhibit/exploring-california-indigenous-food-practices-traditional-acorn-mush/",
+        "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_CaliforniaIndianFoodAndCulture-1.pdf",
+        "https://www.yosemite.ca.us/library/miwok_material_culture/oaks_acorns.html",
+        "https://huntergatherer.la.utexas.edu/lexical/feature/601",
+        "https://northernpomolanguagetools.com/qr_codes/acorn_mush.html",
+        "https://www.sandiego.edu/kumeyaay-garden/plant.php?ID=8",
+        "https://kumeyaay.com/little-acorn-has-big-history-as-native-staple.html",
+        "https://ictnews.org/news/how-acorns-carry-cultural-knowledge/",
+        "https://xucyun.berkeley.edu/amham-food",
+        "https://camodelcurricula.ucdavis.edu/node/1981"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about / nations",
+      "proposed": "Mention the Klamath Tribes (Oregon) and their wocus (pond-lily seed) harvest, and the Confederated Tribes of Grand Ronde and Siletz, whose acorn camps show acorns were an Oregon food too.",
+      "why": "Major Oregon nations and foods missing from the entry.",
+      "sources": [
+        "https://opb.org/article/2025/02/17/klamath-tribes-first-food-wocus",
+        "https://ictnews.org/news/how-acorns-carry-cultural-knowledge/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "wapato tubers: note they were a Chinookan and Kalapuyan staple of the lower Columbia and Willamette, roasted in hot ashes like a potato",
+      "why": "Context for an ingredient the entry lists without nations.",
+      "sources": [
+        "https://www.nps.gov/articles/000/wapato.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "cous (biscuitroot, Lomatium), dried into cakes (substitute: none close)",
+      "why": "A CTUIR First Food and Plateau staple named in 'about' but not in the ingredient list.",
+      "sources": [
+        "https://ctuir.org/about/first-foods/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "shortcuts",
+      "proposed": "Cook acorn in stainless steel or enamel, not aluminum.",
+      "why": "Ortiz: acorn reacts with aluminum.",
+      "sources": [
+        "https://fs.usda.gov/psw/publications/documents/psw_gtr214/psw_gtr214_419-425_ortiz.pdf"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "proposed_about": "Running from the Washington and Oregon coasts and the Columbia River Plateau down through California, and inland to Idaho, this region joins three food worlds. Coast nations such as the Makah, the Nisqually and other Coast Salish tribes, the Chinook Indian Nation and the Cowlitz built their year around salmon runs, halibut, shellfish, seaweed, herring spawn and eulachon (smelt). Plateau peoples such as the Nimiipuu (Nez Perce), Yakama, and Cayuse, Umatilla and Walla Walla fished the Columbia's salmon and dug camas, bitterroot and cous; the Klamath Tribes gathered wocus seeds. California nations such as the Karuk, Yurok, Hupa, Pomo, Miwok, Ohlone, Chumash and Kumeyaay relied on acorns, leached and cooked into soup, mush and bread, with salmon, game and seeds. Representative dishes include salmon roasted on stakes beside the fire, smoked and dried salmon, pit-baked camas, acorn soup (xuun in Karuk), herring eggs gathered on boughs or kelp, and huckleberries.",
+  "sources_read": [
+    "https://camodelcurricula.ucdavis.edu/node/1981",
+    "https://chinooknation.org/?p=483",
+    "https://critfc.org/member-tribes-overview/the-confederated-tribes-and-bands-of-the-yakama-nation/",
+    "https://ctuir.org/about/first-foods/",
+    "https://fs.usda.gov/psw/publications/documents/psw_gtr214/psw_gtr214_419-425_ortiz.pdf",
+    "https://hearstmuseum.berkeley.edu/exhibit/exploring-california-indigenous-food-practices-traditional-acorn-mush/",
+    "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_CaliforniaIndianFoodAndCulture-1.pdf",
+    "https://huntergatherer.la.utexas.edu/lexical/feature/601",
+    "https://ictnews.org/news/how-acorns-carry-cultural-knowledge/",
+    "https://kumeyaay.com/little-acorn-has-big-history-as-native-staple.html",
+    "https://makah.com/makah-tribal-info/",
+    "https://nezperce.org/about/",
+    "https://northernpomolanguagetools.com/qr_codes/acorn_mush.html",
+    "https://nwtreatytribes.org/nisqually-tribe-uses-traditional-knowledge-to-attract-herring-spawn/",
+    "https://opb.org/article/2025/02/17/klamath-tribes-first-food-wocus",
+    "https://seagardens.net/herring-gardens",
+    "https://sipnuuk.karuk.us/system/files/atoms/file/AFRIFoodSecurity_UCB_LisaHillman_003_010.pdf",
+    "https://tlingitandhaida.gov/about-us/history/",
+    "https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-3886-sku-PNW104.pdf",
+    "https://www.csueastbay.edu/museum/virtual-museum/native-california/restore-learn-share/acorn-soup.html",
+    "https://www.heraldnet.com/life/sampling-camas-in-the-wild-ensure-its-not-the-toxic-type/",
+    "https://www.nationalgeographic.com/history/article/150707-salvation-fish-canada-first-nations-animals-conservation-world",
+    "https://www.northcoastjournal.com/eat-drink/acorn-soup-2131538/",
+    "https://www.nps.gov/articles/000/wapato.htm",
+    "https://www.nps.gov/articles/camas-nepe.htm",
+    "https://www.nps.gov/yose/learn/historyculture/plant-use.htm",
+    "https://www.researchgate.net/profile/Carla_Burton/publication/271530893_Soapaberry_Unique_Northwestern_Foaming_Fruit/links/54cc35d30cf24601c08a4367.pdf",
+    "https://www.sandiego.edu/kumeyaay-garden/plant.php?ID=8",
+    "https://www.sfu.ca/halk-ethnobiology/html/plants/soapberry.htm",
+    "https://www.streetroots.org/?p=14870",
+    "https://www.suddenoakdeath.org/wp-content/uploads/2012/08/Processing-acorns.pdf",
+    "https://www.webmd.com/diet/are-acorns-safe-to-eat",
+    "https://www.yosemite.ca.us/library/miwok_material_culture/oaks_acorns.html",
+    "https://xucyun.berkeley.edu/amham-food"
+  ]
+}

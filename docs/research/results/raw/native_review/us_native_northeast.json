@@ -1,0 +1,276 @@
+{
+  "id": "us_native_northeast",
+  "verdict": "Broadly accurate and respectful, but it misclassifies Haudenosaunee white corn as a flint corn, recommends wild ginger root (which contains aristolochic acids), overstates nasaump as a berry-and-nut dish, leaves out the Pequot, Mohegan and Wabanaki nations, and its subtitle is over the 6-word limit. Southern New England specifics (yokeag, eight-row flint corn, Green Corn festivals, dried shellfish) are missing.",
+  "corrections": [
+    {
+      "field": "subtitle",
+      "current": "White corn, wild rice, maple, lake fish",
+      "proposed": "Corn, wild rice, maple, fish, shellfish",
+      "why": "Current subtitle is 7 words, over the 6-word limit; the proposed one also covers the coastal nations' shellfish, which the current one leaves out.",
+      "sources": [],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the Haudenosaunee (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora), the Wampanoag, Narragansett, Lenape and other Algonquian coastal nations",
+      "proposed": "the Wabanaki nations of Maine, the Haudenosaunee (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora), the Wampanoag, Narragansett, Mashantucket and Eastern Pequot, Mohegan, Lenape and other Algonquian coastal nations",
+      "why": "Adds the owner's requested wording. Names checked against the nations' own sites: Mashantucket Pequot Tribal Nation (schemitzun.com footer), Eastern Pequot Tribal Nation (its own site), The Mohegan Tribe (mohegan.nsn.us), Narragansett Indian Tribe (its own site), Wampanoag (Aquinnah and Mashpee tribal sites). 'Mashantucket and Eastern Pequot' correctly names two separate Pequot nations. The entry claims to cover Maine but names no Maine nation; the Wabanaki nations are Panawahpskek (Penobscot), Peskotomuhkati (Passamaquoddy), Mi'kmaq, Wolastoqiyik (Maliseet) and Abenaki.",
+      "sources": [
+        "https://www.schemitzun.com/",
+        "https://www.easternpequottribalnation.org",
+        "https://portal.ct.gov/sde/publications/teaching-native-american-studies/eastern-pequot-tribal-nation/eptn-history",
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+        "https://narragansettindiannation.org/history/early/",
+        "https://wampanoagtribe-nsn.gov/wampanoag-history",
+        "https://mashpeewampanoagtribe-nsn.gov/2023-october-mittark-feature",
+        "https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Wabanaki%20Studies%20-%20About%20Wabanaki%20Nations%20-%209.20.2024.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "with hulled white flint corn treated with hardwood ash at the center",
+      "proposed": "Haudenosaunee white flour corn hulled with hardwood ash, and eight-row flint corn in southern New England",
+      "why": "Haudenosaunee (Iroquois) white corn is a flour corn, not a flint corn; Ganondagan's White Corn Project names its flint corn (hehgowa:h) as a different variety from the white corn. Southern New England nations grew eight-row flint corn (Mohegan mortar and pestle 'used to grind eight-row flint corn'; Mashpee Wampanoag grow eight-row King Philip flint corn).",
+      "sources": [
+        "https://smallfarms.cornell.edu/2018/06/an-indigenous-corn-makes-a-comeback",
+        "https://ganondagan.org/whitecorn/about",
+        "https://www.mohegan.nsn.us/explore/museum/artifacts",
+        "https://mashpeewampanoagtribe-nsn.gov/2023-october-mittark-feature"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Wampanoag nasaump (cornmeal porridge with berries and nuts)",
+      "proposed": "nasaump (corn porridge, today often cooked with berries or nuts)",
+      "why": "Roger Williams' 1643 Narragansett vocabulary records 'Nasàump: A kind of meale pottage, unpartch'd', so the word is Narragansett as well as Wampanoag (related languages). Plimoth Patuxet calls nasaump a Wampanoag 'corn porridge'. Berries and nuts come from modern recipes, not from the word itself.",
+      "sources": [
+        "https://gutenberg.org/files/63701/old/63701-h/63701-h.htm",
+        "https://plimoth.org/yath/unit-3/nasaump",
+        "https://plimoth.org/yath/unit-4/what-did-they-eat-at-the-1621-harvest-celebration"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "and succotash",
+      "proposed": "and succotash of corn and beans",
+      "why": "The Mohegan Tribe describes 'the traditional succotash, a combination of corn and beans'. The English word comes from the Narragansett msíckquatash, which Williams glossed in 1643 as 'Boild corne whole'. Making the dish explicit stops the AI drifting to the modern lima-bean-and-butter Southern version.",
+      "sources": [
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+        "https://gutenberg.org/files/63701/old/63701-h/63701-h.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "wild ginger root (small amounts, simmered in broths)",
+      "proposed": "",
+      "why": "Wild ginger (Asarum canadense) contains aristolochic acids, which can cause kidney damage and cancer. A 2017 study found AA I 'in high amounts in A. canadense' and concluded 'we cannot conclude that root and rhizome samples are safe to use'. A recipe app should not recommend eating it.",
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fphar.2017.00215/full"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "hardwood ash (to hull and soften white flint corn into hominy; never eaten as a seasoning)",
+      "proposed": "hardwood ash (to hull and soften dried corn into hulled corn; rinsed away, not a seasoning)",
+      "why": "The corn is white flour corn, not flint. The wording also avoids 'never', following the app's style rule, while still saying the ash is not eaten.",
+      "sources": [
+        "https://smallfarms.cornell.edu/2018/06/an-indigenous-corn-makes-a-comeback",
+        "https://ganondagan.org/whitecorn/about"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "current": "Haudenosaunee white flint corn, hulled with ash (substitute: canned white hominy, rinsed; or dried pozole corn)",
+      "proposed": "Haudenosaunee white corn (a flour corn), hulled with ash; or southern New England eight-row flint corn, parched and ground (substitute: canned white hominy, rinsed, or dried pozole corn for hulled corn; stone-ground white cornmeal for ground corn)",
+      "why": "Same flour-versus-flint correction. The proposed text also adds the flint corn that southern New England nations grind.",
+      "sources": [
+        "https://smallfarms.cornell.edu/2018/06/an-indigenous-corn-makes-a-comeback",
+        "https://ganondagan.org/whitecorn/about",
+        "https://www.mohegan.nsn.us/explore/museum/artifacts",
+        "https://mashpeewampanoagtribe-nsn.gov/2023-october-mittark-feature"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Hulling corn with ash: simmering dried white flint corn in water with sifted hardwood ash until the skins slip, then rinsing many times (the source of hulled-corn soup).",
+      "proposed": "Hulling corn with ash: simmering dried white corn in water with sifted hardwood ash until the skins slip, then rinsing many times (the source of hulled-corn soup). Some producers today use culinary lime instead.",
+      "why": "Cornell Small Farms says the traditional method uses 'hard wood ash to remove the hull' and that the Iroquois White Corn Project now uses 'culinary lime, which accomplishes the same results'.",
+      "sources": [
+        "https://smallfarms.cornell.edu/2018/06/an-indigenous-corn-makes-a-comeback"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Presenting frybread or Indian tacos as Northeastern tradition; they are reservation-era ration foods, not regional dishes.",
+      "proposed": "Presenting frybread or Indian tacos as pre-contact Northeastern food. They are post-contact foods. Today they are sold at regional powwows such as Mashantucket's Schemitzun as contemporary fare, beside traditional chowders, local fish and game, so label them that way.",
+      "why": "Mashantucket Pequot's own Schemitzun site lists 'Indian tacos, burgers, fry bread' as contemporary items. Saying they are 'not regional dishes' is too strong; the accurate point is that they are not pre-contact.",
+      "sources": [
+        "https://www.schemitzun.com/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Parching and boiling wild rice: rice is parched to cure it, so it cooks in about 25 to 40 minutes, far faster than black paddy rice.",
+      "proposed": "Parching and boiling wild rice: fresh rice is dried and parched over a fire, then hulled and winnowed. Hand-finished lake rice usually cooks in about 25 to 40 minutes, much faster than dark cultivated paddy rice.",
+      "why": "Cultivated paddy rice is parched too, so parching alone does not explain the shorter cooking time. Cooking times not checked against a tribal source in this session.",
+      "sources": [],
+      "confidence": "LOW"
+    }
+  ],
+  "additions": [
+    {
+      "field": "techniques",
+      "proposed": "Parching and pounding corn: dried flint corn is parched, then pounded in a wooden mortar into a fine meal, which the Mohegan call yokeag and the Narragansett called nokehick. It is eaten with water as a ready travel food and is still ground and served at the Mohegan Wigwam Festival.",
+      "why": "The Mohegan Tribe: 'Corn gains increased significance when it is parched and ground as yokeag'; 'Mohegans have beaten corn with a mortar and pestle since the earliest times'; yokeag 'might be served in a number of ways, including on ice cream'. Williams (1643, Narragansett): 'Nókehick: Parch'd meal, which is a readie very wholesome food'.",
+      "sources": [
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+        "https://www.mohegan.nsn.us/explore/museum/artifacts",
+        "https://gutenberg.org/files/63701/old/63701-h/63701-h.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "proposed": "Preserving seafood: fish boiled, roasted, smoked or dried; shellfish cooked at once, or opened, strung and dried for later.",
+      "why": "Mashantucket Pequot Museum: 'Seafood was a staple in Pequot meals throughout the year' and 'Shellfish ... were cooked immediately or pried open, strung, and dried.'",
+      "sources": [
+        "https://www.pequotmuseum.org/?p=6909"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "seasonal_notes (or about)",
+      "proposed": "Green Corn: the Mohegan Wigwam (Green Corn) Festival, held with the corn harvest on the third weekend of August, gives thanks for the corn; its meals have included clam chowder, oyster stew, succotash and yokeag. Mashantucket's Schemitzun is the 'Feast of Green Corn and Dance', held to thank the Creator for the harvest. Other seasonal markers: maple sap boiled to syrup and sugar in early spring, the June 'Strawberry Moon', and Cranberry Day on Aquinnah (Martha's Vineyard) in autumn.",
+      "why": "These are confirmed on tribally run sites. Use them in recipe context ('for a Green Corn feast'), and don't make up ceremony details.",
+      "sources": [
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+        "https://www.schemitzun.com/",
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf",
+        "https://www.pequotmuseum.org/wp-content/uploads/Garden-Booklet-proof4.pdf",
+        "https://wampanoagtribe-nsn.gov/wampanoag-history"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "lamb's quarters greens (Pequot: skaneesa), boiled like spinach in spring and early summer (substitute: spinach)",
+      "why": "Mashantucket Pequot Museum farmstead guide: 'the leaves of this plant were boiled and eaten like spinach'.",
+      "sources": [
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "Add the Pequot name to the existing groundnut item: groundnut (Pequot: punahk; also called hopniss), boiled or roasted like a potato",
+      "why": "The Pequot farmstead guide gives 'Ground Nut (Punahk)' and says it 'was boiled or roasted and eaten like a potato'. Where the name 'hopniss' comes from was not confirmed.",
+      "sources": [
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "acorns, hazelnuts and hickory nuts, ground into flour or crushed and boiled for oil",
+      "why": "Pequot farmstead guide: acorn foraging has 'continued since pre-contact'; hazelnuts eaten raw or stored. Plimoth: Wampanoag women 'crushed and boiled nuts ... to obtain the oil' and 'ground nuts into flour'. Add acorns to the tree-nut allergen note.",
+      "sources": [
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf",
+        "https://plimoth.org/yath/unit-4/what-did-they-eat-at-the-1621-harvest-celebration"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Treating apples and peaches as pre-contact; Europeans introduced them, though many Native communities later kept large orchards.",
+      "why": "Pequot farmstead guide: apple and peach trees 'were introduced by Europeans' and 'Many people in our area maintained sizable orchards.'",
+      "sources": [
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Presenting milk-based clam chowder or oyster stew as pre-contact. They are long-standing Mohegan festival foods, but the dairy arrived with Europeans, so call them tribal festival dishes rather than ancient ones.",
+      "why": "The Mohegan Tribe lists 'clam chowder, oyster stew, succotash, and yokeag' as Wigwam Festival foods. The point that the dairy is post-contact is general knowledge and does not come from that page.",
+      "sources": [
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients (fiddleheads, safety wording)",
+      "proposed": "fiddlehead ferns, ostrich fern only (substitute: asparagus tips or green beans; never eat raw: boil 15 minutes or steam 10 to 12 minutes)",
+      "why": "Keeps the existing 'never eat raw' safety rule, which is correct, and adds the cooking times from UMaine Extension: 'boil for 15 minutes or steam for 10 - 12 minutes'.",
+      "sources": [
+        "https://extension.umaine.edu/food-health/2023/04/17/fiddleheads-and-food-safety/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "sources",
+      "proposed": "Add: Mashantucket Pequot Museum and Research Center (pequotmuseum.org); The Mohegan Tribe, Wigwam Festival and Tantaquidgeon Museum pages (mohegan.nsn.us); Roger Williams, A Key into the Language of America, 1643",
+      "why": "These are tribally run, or a primary source, for the southern New England claims.",
+      "sources": [
+        "https://www.pequotmuseum.org/?p=6909",
+        "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf",
+        "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+        "https://www.mohegan.nsn.us/explore/museum/artifacts",
+        "https://gutenberg.org/files/63701/old/63701-h/63701-h.htm"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "proposed_about": "Covering the Atlantic coast from Maine to Virginia and inland through the Great Lakes to Minnesota, this is the cooking of the Wabanaki nations, the Haudenosaunee (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora), the Wampanoag, Narragansett, Mashantucket and Eastern Pequot, Mohegan, Lenape and other Algonquian coastal nations, and the Anishinaabe (Ojibwe, Odawa, Potawatomi), Menominee and Ho-Chunk of the Great Lakes. Farmers grew the Three Sisters: Haudenosaunee white flour corn hulled with hardwood ash, and southern New England flint corn parched and pounded into a travel meal the Mohegan call yokeag. Lake peoples harvested manoomin (wild rice) by canoe, maple sap was boiled into sugar each spring, and coastal nations smoked and dried fish, clams and oysters. Representative dishes include Haudenosaunee hulled-corn soup and boiled corn bread with beans, nasaump (corn porridge) and succotash of corn and beans, Anishinaabe wild rice with maple and berries, and smoked lake fish, with Green Corn feasts each late summer.",
+  "sources_read": [
+    "https://www.pequotmuseum.org/?p=6909",
+    "https://www.pequotmuseum.org/wp-content/uploads/FOX_101661_2023_Farmstead_Brochure_O2.pdf",
+    "https://www.pequotmuseum.org/wp-content/uploads/Garden-Booklet-proof4.pdf",
+    "https://www.schemitzun.com/",
+    "https://www.mohegan.nsn.us/explore/heritage/wigwam-festival",
+    "https://www.mohegan.nsn.us/explore/museum/artifacts",
+    "https://www.mohegan.nsn.us/explore",
+    "https://www.mohegan.nsn.us/about/our-tribal-history/in-memoriam/gladys-tantaquidgeon",
+    "https://www.mohegan.nsn.us/sitemap",
+    "https://gutenberg.org/files/63701/old/63701-h/63701-h.htm",
+    "https://plimoth.org/yath/unit-3/nasaump",
+    "https://plimoth.org/yath/unit-4/what-did-they-eat-at-the-1621-harvest-celebration",
+    "https://www.plimoth.org/explore/historic-patuxet",
+    "https://mashpeewampanoagtribe-nsn.gov/2023-october-mittark-feature",
+    "https://wampanoagtribe-nsn.gov/wampanoag-history",
+    "https://narragansettindiannation.org/history/early/",
+    "https://www.easternpequottribalnation.org",
+    "https://portal.ct.gov/sde/publications/teaching-native-american-studies/eastern-pequot-tribal-nation/eptn-history",
+    "https://smallfarms.cornell.edu/2018/06/an-indigenous-corn-makes-a-comeback",
+    "https://ganondagan.org/whitecorn/about",
+    "https://www.frontiersin.org/articles/10.3389/fphar.2017.00215/full",
+    "https://extension.umaine.edu/food-health/2023/04/17/fiddleheads-and-food-safety/",
+    "https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Wabanaki%20Studies%20-%20About%20Wabanaki%20Nations%20-%209.20.2024.pdf"
+  ],
+  "tribal_source_access": {
+    "opened": [
+      "Mashantucket Pequot Museum: Reclaiming the Waterways exhibit page (pequotmuseum.org/?p=6909)",
+      "Mashantucket Pequot Museum: 2023 Farmstead brochure PDF (Pequot plant names)",
+      "Mashantucket Pequot Museum: Garden booklet PDF (general content, not Pequot-specific; no dish names)",
+      "Schemitzun site run by the Mashantucket Pequot Tribal Nation (schemitzun.com, reached by a redirect from schemitzun.mptn-nsn.gov)",
+      "Mohegan Tribe: Wigwam Festival page",
+      "Mohegan Tribe: Tantaquidgeon Museum page (/explore) - no food content",
+      "Mohegan Tribe: Museum artifacts page (mortar and pestle, succotash bowls)",
+      "Mohegan Tribe: Gladys Tantaquidgeon memorial page - plant medicine only, no food",
+      "Mohegan Tribe: sitemap - no food, recipe or language pages listed"
+    ],
+    "could_not_open_or_found_nothing": [
+      "Schemitzun brochure PDF (schemitzun.mptn-nsn.gov/uploadedFiles/Brochure.pdf) redirected to the home page, so the PDF itself was not reached",
+      "No Mashantucket Pequot Museum page about dishes or the Green Corn ceremony was found by search; parched corn, succotash and nokehick do not appear on the museum pages read",
+      "No Mohegan page about recipes or food words other than yokeag and succotash was found; the Mohegan Moments video page was not opened"
+    ]
+  }
+}

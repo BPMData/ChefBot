@@ -153,6 +153,7 @@ REGION_COLORS: dict[str, str] = {
     "us_native_southeast": "coral",
     "us_native_plains": "amber",
     "us_native_southwest": "teal",
+    "us_native_great_basin": "pink",
     "us_native_pacific": "indigo",
     "us_native_alaska": "cyan",
     # Mexico
@@ -206,14 +207,17 @@ US_APPALACHIAN_STATES = {"WV", "KY"}
 # Italian-American (NYC area) is drawn from county outlines; remaining counties in those split states stay
 # background (or New England for CT).
 US_SPLIT_STATEFP = {"09": "CT", "34": "NJ", "36": "NY"}
-# The Native American layer (its own map level, opened from a corner switch on the US map): the six broad
-# culture areas, by state. Hawaii is left out (Native Hawaiian food is its own cuisine on the US map).
+# The Native American layer (its own map level, opened from a corner switch on the US map): the broad
+# culture areas, by state. The Great Basin also reaches western Colorado, southern Idaho and southeastern
+# Oregon but is drawn as Nevada and Utah. Hawaii is left out (Native Hawaiian food is its own cuisine on the
+# US map).
 US_NATIVE_REGION_STATES = {
     "us_native_northeast": {"ME", "NH", "VT", "MA", "RI", "CT", "NY", "NJ", "PA", "DE", "MD", "DC", "VA", "WV",
                             "OH", "IN", "IL", "MI", "WI", "MN"},
     "us_native_southeast": {"NC", "SC", "GA", "FL", "AL", "MS", "TN", "KY", "AR", "LA"},
     "us_native_plains": {"ND", "SD", "NE", "KS", "OK", "TX", "MT", "WY", "IA", "MO"},
-    "us_native_southwest": {"AZ", "NM", "CO", "UT", "NV"},
+    "us_native_southwest": {"AZ", "NM", "CO"},
+    "us_native_great_basin": {"NV", "UT"},
     "us_native_pacific": {"WA", "OR", "CA", "ID"},
 }
 US_ITALIAN_AMERICAN_COUNTIES = {
@@ -760,7 +764,7 @@ def alaska_inset(lon: float, lat: float) -> tuple[float, float]:
 
 
 def build_us_native_level(nodes: dict[str, dict], admin1_records: list[tuple[dict, list]]) -> dict:
-    """The Native American layer of the US map: six culture areas by state, Alaska in an inset."""
+    """The Native American layer of the US map: seven culture areas by state, Alaska in an inset."""
     regions: dict[str, list[list[tuple[float, float]]]] = {rid: [] for rid in US_NATIVE_REGION_STATES}
     regions["us_native_alaska"] = []
     region_of = {postal: rid for rid, states in US_NATIVE_REGION_STATES.items() for postal in states}
@@ -1670,7 +1674,8 @@ WEB_ANCHORS: dict[str, dict[str, tuple[float, float]]] = {
                       "us_great_lakes": (-89.5, 45.5), "us_creole": (-89.9, 29.9), "us_cajun": (-92.2, 30.3),
                       "us_hawaiian": (-155.5, 19.6)},
     "us_native": {"us_native_northeast": (-75.5, 42.8), "us_native_southeast": (-85.5, 33.2),
-                  "us_native_plains": (-100.0, 41.5), "us_native_southwest": (-110.5, 36.5),
+                  "us_native_plains": (-100.0, 41.5), "us_native_southwest": (-108.5, 35.0),
+                  "us_native_great_basin": (-115.0, 39.5),
                   "us_native_pacific": (-120.5, 44.0), "us_native_alaska": (-152.0, 64.5)},
     "caribbean": {"caribbean_cuban": (-79.5, 21.9)},
     "china": {"cantonese": (113.3, 23.2)},

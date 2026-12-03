@@ -1,0 +1,389 @@
+{
+  "id": "us_native_southeast",
+  "verdict": "Broadly accurate and well chosen, but several dish descriptions drift from the nations' own accounts (banaha is a cornmeal dumpling with beans optional; Cherokee bean bread is wrapped in corn blades; sofke is not always soured), Muscogee and Seminole spellings are merged, and a few items are post-contact or non-native (creasy greens, field peas). The pork/sugar pitfall contradicts the nations' own published recipes, and the subtitle's 'river cane' is not a food.",
+  "corrections": [
+    {
+      "field": "subtitle",
+      "current": "Hominy, sofkee, hickory, river cane",
+      "proposed": "Hominy, sofke, hickory, bean bread",
+      "why": "River cane is a basketry, blowgun and building material, not a food; the subtitle feeds the recipe model. 'Sofke' is the Mvskoke-side spelling (sofkee is the Florida Seminole spelling). 5 words.",
+      "sources": [
+        "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/",
+        "https://projects.sare.org/project-reports/cs11-084/",
+        "https://semtribe.com/culture/seminole-food"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "Cherokee, Muscogee (Creek), Choctaw, Chickasaw, Seminole and Miccosukee, Catawba, Caddo",
+      "proposed": "Cherokee, Muscogee, Choctaw, Chickasaw, Seminole, Miccosukee, Catawba, Caddo",
+      "why": "The Muscogee Nation's own site header and seal now read 'Muscogee Nation' (the body text still also uses 'Muscogee (Creek) Nation', so either is acceptable; 'Muscogee (Creek)' is the common English form). Miccosukee is a separate nation (Miccosukee Tribe of Indians of Florida), not a subset of Seminole, so list it on its own.",
+      "sources": [
+        "https://muscogeenation.com/",
+        "https://miccosukee.com/miccosukee-tribe-history/",
+        "https://semtribe.com/culture/seminole-food"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "much of which continues today in Oklahoma after the 1830s removals",
+      "proposed": "much of which continues today in Oklahoma after the 1830s removals, and also in the homelands with the Eastern Band of Cherokee Indians (North Carolina), the Mississippi Band of Choctaw Indians, and the Seminole Tribe of Florida and Miccosukee Tribe of Indians of Florida",
+      "why": "As written it implies the tradition now lives only in Oklahoma. Several nations stayed in or returned to the Southeast and run their own food programs (EBCI food site; Mississippi Choctaw hominy; Seminole and Miccosukee in Florida).",
+      "sources": [
+        "https://food.ebci-nsn.gov/cherokee-foodways/",
+        "https://www.usda.gov/node/16896",
+        "https://semtribe.com/culture/seminole-food",
+        "https://miccosukee.com/miccosukee-tribe-history/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the slightly soured corn drink-soup sofkee",
+      "proposed": "the corn drink-soup sofke (Mvskoke osafke; Seminole sofkee), eaten fresh or left to sour",
+      "why": "Spelling: Muscogee sources write osafke / O'safke / sofke (and Muriel Wright 'osafki'); Seminole Tribe of Florida writes sofkee or sofk. Souring varies: Oklahoma Historical Society says it 'tends to be sour', but Creek makers quoted in Edible Tulsa say most eat it bland off the stove and only some leave it to sour.",
+      "sources": [
+        "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/",
+        "https://projects.sare.org/project-reports/cs11-084/",
+        "https://www.okhistory.org/publications/enc/entry.php?entry=SO003",
+        "https://edibletulsa.ediblecommunities.com/food-thought/lyes-we-told",
+        "https://semtribe.com/culture/seminole-food"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Muscogee sofkee",
+      "proposed": "Mvskoke sofke (osafke)",
+      "why": "Use the Muscogee spelling for the Muscogee dish; keep sofkee for the Florida Seminole version.",
+      "sources": [
+        "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/",
+        "https://projects.sare.org/project-reports/cs11-084/",
+        "https://semtribe.com/culture/seminole-food"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Cherokee bean bread and hickory-nut kanuchi",
+      "proposed": "Cherokee bean bread (corn and beans wrapped in corn blades and boiled) and kanuchi (ganatsi, hickory-nut soup served with hominy or rice)",
+      "why": "Kanuchi is the Cherokee Nation's and EBCI's own English spelling (Cherokee Nation gives ᎦᎾᏥ, Ganatsi; ICT also prints kanuche). Bean bread is traditionally wrapped in corn blades (leaves) and boiled, not husks; Cherokee Nation's recipe booklet also gives a modern skillet-baked version.",
+      "sources": [
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+        "https://theonefeather.com/?p=62706",
+        "https://ictnews.org/archive/kanuche-ancient-dish-modern-times/",
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach",
+        "https://www.pbs.org/native-america/blog/discover-a-traditional-cherokee-bean-bread"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Choctaw banaha (corn and bean dumplings boiled in husks)",
+      "proposed": "Choctaw banaha (pvlvska bvnaha: cornmeal dough, sometimes with peas or beans, boiled in corn husks)",
+      "why": "The Choctaw Nation describes banaha as cornmeal mixed with pea-hull ash and water, wrapped in green husks and boiled; the Chickasaw Nation and Devon Mihesuah (Choctaw) list peas or beans as an optional addition. So beans are a variant, not the definition.",
+      "sources": [
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/",
+        "https://www.chickasaw.net/Our-Nation/Culture/Foods/Choctaw-Chickasaw-Banaha-Bread.aspx",
+        "https://aihd.ku.edu/foods/choctaw.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Chickasaw and Choctaw pashofa (cracked hominy simmered with meat)",
+      "proposed": "Chickasaw pashofa (Choctaw tanchi labona: cracked hominy boiled for hours with meat, today usually pork)",
+      "why": "The Choctaw Nation says 'pashofa' is the Chickasaw name and gives the Choctaw name Tanchi Labona (spelled once 'Tachi Labona'; Mihesuah also lists tash pishofa, tash lubona). The Chickasaw Nation's own recipe uses fresh pork; traditionally native game meat.",
+      "sources": [
+        "https://chickasaw.net/Our-Nation/Culture/Foods/Pashofa",
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/",
+        "https://aihd.ku.edu/foods/choctaw.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Seminole swamp-cabbage (sabal palm heart) dishes",
+      "proposed": "Seminole swamp cabbage (taal-holelke, boiled sabal palm heart) and sofkee made from corn, rice or, formerly, coontie",
+      "why": "The Seminole Tribe of Florida gives the name Taal-holelke for boiled swamp cabbage (its tourism site spells it Taal-holeelke) and says Florida sofkee is made from corn or rice, formerly coontie flour.",
+      "sources": [
+        "https://semtribe.com/culture/seminole-food",
+        "https://floridaseminoletourism.com/seminole-foods-resistance-resilience/",
+        "https://www.semtribe.com/culture/recipes"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "hickory nut milk / kanuchi (pounded hickory nuts boiled and strained into a rich broth)",
+      "proposed": "hickory-nut kanuchi (nuts pounded with some shell into balls, boiled so shell sinks, then strained)",
+      "why": "Matches the EBCI and ICT descriptions: nuts pounded in the kanona into a ball, boiled, shell sinks or is strained out. Cherokee cooks serve it with hominy or rice, savory or sweetened.",
+      "sources": [
+        "https://theonefeather.com/?p=62706",
+        "https://ictnews.org/archive/kanuche-ancient-dish-modern-times/",
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "ramps, wild onions and creasy greens",
+      "proposed": "ramps, wild onions and sochan (cutleaf coneflower greens)",
+      "why": "Creasy greens (Barbarea verna, land cress) are a Mediterranean plant introduced to North America; they are Appalachian settler food, not a Native signature. Sochan is the Cherokee green named in EBCI and UNC sources.",
+      "sources": [
+        "https://gd.eppo.int/taxon/BARVE",
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach",
+        "https://food.ebci-nsn.gov/cherokee-foodways/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "spicebush berries (warm, allspice-like)",
+      "proposed": "spicewood (spicebush) twigs and berries",
+      "why": "Cherokee sources name 'spicewood' among wild ingredients; I did not find a tribal source this session for the berries specifically as a seasoning. Keep but LOW confidence on the berry use.",
+      "sources": [
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "field": "flavors",
+      "current": "sunflower and nut oils",
+      "proposed": "hickory and other nut oils",
+      "why": "Hickory (and chestnut) oil used to flavor corn dishes is attested by Mihesuah and the Encyclopedia of Alabama; I found no source this session for sunflower oil as a Southeastern Native fat.",
+      "sources": [
+        "https://aihd.ku.edu/foods/choctaw.html",
+        "https://encyclopediaofalabama.org/article/h-2150"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "signature_ingredients",
+      "current": "field peas and October beans (substitute: dried black-eyed peas or cranberry beans)",
+      "proposed": "dried beans such as October or cranberry beans; field peas (black-eyed peas) as a post-contact addition used in some banaha (substitute: pinto or cranberry beans)",
+      "why": "Field peas/black-eyed peas are cowpeas, an Old World crop that reached the American mainland in the 1700s; they are now used in Choctaw-Chickasaw banaha but should not be presented as pre-contact. Cherokee Nation's bean bread uses pinto beans.",
+      "sources": [
+        "https://www.nal.usda.gov/exhibits/ipd/carver/items/show/43",
+        "https://www.chickasaw.net/Our-Nation/Culture/Foods/Choctaw-Chickasaw-Banaha-Bread.aspx",
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pantry_assumed",
+      "current": "dried beans and field peas",
+      "proposed": "dried beans (field peas are a post-contact addition)",
+      "why": "Same reason as above.",
+      "sources": [
+        "https://www.nal.usda.gov/exhibits/ipd/carver/items/show/43"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Souring: sofkee is often left a day or two to sour lightly before it is drunk or eaten.",
+      "proposed": "Souring: some families leave sofke a day or so to sour; many eat it fresh and bland straight from the pot. The Koasati make it with salted water instead of lye.",
+      "why": "Creek makers quoted in Edible Tulsa say most eat it bland off the stove and only some leave it to sour; Oklahoma Historical Society notes the Koasati exception.",
+      "sources": [
+        "https://edibletulsa.ediblecommunities.com/food-thought/lyes-we-told",
+        "https://www.okhistory.org/publications/enc/entry.php?entry=SO003"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Nut milks: hickory nuts pounded shell and all, boiled, and the shells allowed to sink so the rich liquid can be skimmed off.",
+      "proposed": "Nut broths: cracked hickory nuts, with most shell removed, pounded in a mortar into balls; the ball is boiled, the remaining shell sinks, and the liquid is strained for kanuchi.",
+      "why": "EBCI's Cherokee One Feather says most of the shell is removed before pounding and the remaining pieces sink; Cherokee Nation's recipe sifts the dissolved ball to remove shell. Choctaw make a similar broth, uksak ulhkomo, by boiling a cloth sack of crushed nuts.",
+      "sources": [
+        "https://theonefeather.com/?p=62706",
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Husk dumplings: cornmeal doughs with beans wrapped in corn husks and boiled (banaha, bean bread).",
+      "proposed": "Wrapped dumplings: corn dough wrapped and boiled, in green corn husks for Choctaw banaha (beans or peas optional) and in corn blades (leaves) for Cherokee bean bread and chestnut bread.",
+      "why": "Banaha base is cornmeal (Choctaw Nation uses pea-hull ash); Cherokee bean bread and chestnut bread are wrapped in corn blades or leaves and boiled.",
+      "sources": [
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/",
+        "https://www.chickasaw.net/Our-Nation/Culture/Foods/Choctaw-Chickasaw-Banaha-Bread.aspx",
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach",
+        "https://food.ebci-nsn.gov/?p=4673",
+        "https://www.pbs.org/native-america/blog/discover-a-traditional-cherokee-bean-bread"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Never serve pokeweed raw or as a salad: only young leaves are eaten, and only after boiling and draining in changes of water; roots and berries are poisonous.",
+      "proposed": "Never serve pokeweed raw: all parts contain toxins, the roots and seeds (berries) most of all. Only young shoots and leaves are eaten, boiled at least twice with the water thrown out each time.",
+      "why": "UF/IFAS says all parts contain saponins, oxalates and phytolaccine, with highest levels in roots and seeds, and that it must be boiled at least twice with the water removed. 'Never' is justified here; 'poke salad' as a dish name refers to the cooked greens, so drop 'or as a salad'.",
+      "sources": [
+        "https://ask.ifas.ufl.edu/publication/AG254/pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Treating Southeastern Native food as Southern soul or Cajun food by adding a roux, pork fat, cayenne-heavy blends or cane sugar.",
+      "proposed": "Turning it into Cajun or soul food with a roux or cayenne-heavy blends. Pork, lard, bacon drippings and sugar do appear in many family recipes today (Chickasaw pashofa, Cherokee bean bread, sweetened kanuchi), so label them as post-contact rather than treating them as wrong.",
+      "why": "Tribal sources themselves use these: the Chickasaw Nation's pashofa uses pork, Cherokee Nation's bean bread uses bacon drippings, kanuchi is often sweetened with sugar. Banning them contradicts the nations' own recipes.",
+      "sources": [
+        "https://chickasaw.net/Our-Nation/Culture/Foods/Pashofa",
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+        "https://ictnews.org/archive/kanuche-ancient-dish-modern-times/",
+        "https://festival.si.edu/blog/bradley-dry-cherokee-cuisine"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "sources",
+      "current": "Cherokee Cooklore: Preparing Cherokee Foods, Mary Ulmer and Samuel E. Beck, eds., Museum of the Cherokee Indian, 1951",
+      "proposed": "Cherokee Cooklore: Preparing Cherokee Foods, Mary Ulmer (Chiltoskey) and Samuel E. Beck, eds., Museum of the Cherokee Indian, 1951",
+      "why": "The UNC exhibit cites it as Chiltoskey (1951); adding her later surname helps find it. Publisher not re-verified.",
+      "sources": [
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "field": "sources",
+      "current": "Chickasaw Nation, Pashofa (chickasaw.net, Our Nation, Culture, Foods)",
+      "proposed": "Chickasaw Nation, Pashofa, https://chickasaw.net/Our-Nation/Culture/Foods/Pashofa",
+      "why": "Give the full URL.",
+      "sources": [
+        "https://chickasaw.net/Our-Nation/Culture/Foods/Pashofa"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "sources",
+      "current": "Choctaw Nation of Oklahoma, Iti Fabvssa column, History and Development of Choctaw Foods",
+      "proposed": "Choctaw Nation of Oklahoma, Iti Fabvssa, History and Development of Choctaw Foods, https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/",
+      "why": "Give the full URL.",
+      "sources": [
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "additions": [
+    {
+      "field": "about (optional sentence)",
+      "proposed": "Choctaw people gathered sassafras leaves and traded them in Gulf towns to make filé, the stew thickener later central to Cajun gumbo.",
+      "why": "Stated by the Choctaw Nation's own Iti Fabvssa column. Offered as an optional history line only; it is not added to flavors or ingredients, and the existing pitfall against using filé or sassafras stays. Including it in 'about' may prime the recipe model to reach for filé, so the app owner may prefer to leave it out.",
+      "sources": [
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "proposed": "wild grapes and berries in grape dumplings",
+      "why": "Grape dumplings are a living dish across the region: Cherokee Nation 'Telvladi Digalvnvi', Mvskoke 'pvrko afke', Chickasaw grape dumplings, Choctaw walakshi (fruit dumplings, a wedding food).",
+      "sources": [
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+        "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/",
+        "https://chickasaw.net/Our-Nation/Culture/Foods",
+        "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "dishes / about",
+      "proposed": "Mvskoke cvtvhakv (blue bread) and taklik-kvmokse (sour cornbread)",
+      "why": "Named in the College of the Muscogee Nation project and Mvskoke Media's foodways contest; worth listing as Muscogee dishes alongside sofke.",
+      "sources": [
+        "https://projects.sare.org/project-reports/cs11-084/",
+        "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "dishes / about",
+      "proposed": "Wild onions and eggs (spring dish; eggs are post-contact)",
+      "why": "Listed by both the Cherokee Nation and the Chickasaw Nation as a traditional dish.",
+      "sources": [
+        "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+        "https://chickasaw.net/Our-Nation/Culture/Foods"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "coontie flour (Florida Seminole; historical only, do not use in recipes)",
+      "why": "Seminole sofkee was formerly made with coontie (Zamia) flour, but the roots contain poisonous cycasin and need long grating, rinsing and straining; the app should mention it only as history and never as an ingredient to prepare.",
+      "sources": [
+        "https://floridaseminoletourism.com/seminole-foods-resistance-resilience/",
+        "https://semtribe.com/culture/seminole-food"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "proposed": "Garfish roe is toxic; do not eat it or let it touch the meat when cleaning gar.",
+      "why": "Seminole source notes gar roe is toxic and cleaners must avoid contaminating the meat; relevant if the app writes Florida fish recipes.",
+      "sources": [
+        "https://floridaseminoletourism.com/seminole-foods-resistance-resilience/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about / allergen_notes",
+      "proposed": "American chestnuts were largely lost to blight in the early 1900s; chestnut bread today uses imported or hybrid chestnuts.",
+      "why": "EBCI and the UNC exhibit name chestnut bread as a Cherokee dish; the blight note keeps the model from treating fresh American chestnuts as easy to get.",
+      "sources": [
+        "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach",
+        "https://food.ebci-nsn.gov/?p=4673"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "proposed": "Name other homeland nations: Poarch Band of Creek Indians (Alabama), Alabama-Coushatta and Koasati, Tunica-Biloxi, Chitimacha, United Keetoowah Band of Cherokee Indians.",
+      "why": "Koasati and Alabama are named by the Oklahoma Historical Society as sofkey makers; the others are well-known federally recognized Southeastern nations but I did not open their own sites this session.",
+      "sources": [
+        "https://www.okhistory.org/publications/enc/entry.php?entry=SO003"
+      ],
+      "confidence": "LOW"
+    }
+  ],
+  "proposed_about": "Spanning the Southern Appalachians, the Piedmont, the Gulf coast and Florida, this is the cooking of the Cherokee, Muscogee, Choctaw, Chickasaw, Seminole, Miccosukee, Catawba, Caddo and many other nations. After the 1830s removals much of it continues in Oklahoma, and it is also kept in the homelands by the Eastern Band of Cherokee Indians, the Mississippi Band of Choctaw Indians and the Seminole and Miccosukee tribes of Florida. Towns farmed corn, beans and squash and boiled corn with wood-ash lye into hominy, the base of grits, pashofa and sofke. Forests gave hickory nuts, chestnuts, walnuts, persimmons, pawpaws, wild grapes and greens such as sochan, and rivers and coasts gave fish, turtle and shellfish. Representative dishes include Mvskoke sofke (osafke), Cherokee kanuchi and bean bread boiled in corn blades, Choctaw banaha, Chickasaw pashofa (Choctaw tanchi labona), grape dumplings, and Seminole sofkee and swamp cabbage (taal-holelke).",
+  "sources_read": [
+    "https://aihd.ku.edu/foods/choctaw.html",
+    "https://aihd.ku.edu/recipes/chahta_banaha.html",
+    "https://ask.ifas.ufl.edu/publication/AG254/pdf",
+    "https://chickasaw.net/Our-Nation/Culture/Foods",
+    "https://chickasaw.net/Our-Nation/Culture/Foods/Pashofa",
+    "https://edibletulsa.ediblecommunities.com/food-thought/lyes-we-told",
+    "https://encyclopediaofalabama.org/article/h-2150",
+    "https://ethnobiology.org/soup-nuts-ecology-nutrition-and-consumption-kunuche",
+    "https://festival.si.edu/blog/bradley-dry-cherokee-cuisine",
+    "https://floridaseminoletourism.com/seminole-foods-resistance-resilience/",
+    "https://food.ebci-nsn.gov/?p=4673",
+    "https://food.ebci-nsn.gov/cherokee-foodways/",
+    "https://gd.eppo.int/taxon/BARVE",
+    "https://ictnews.org/archive/kanuche-ancient-dish-modern-times/",
+    "https://language.cherokee.gov/media/fwxpqb1k/cherokee-recipes-for-web-final.pdf",
+    "https://miccosukee.com/miccosukee-tribe-history/",
+    "https://muscogeenation.com/",
+    "https://projects.sare.org/project-reports/cs11-084/",
+    "https://recres.sils.unc.edu/exhibits/show/western-main/western-cherokee-rockenbach",
+    "https://semtribe.com/culture/seminole-food",
+    "https://theonefeather.com/?p=62706",
+    "https://www.chickasaw.net/Our-Nation/Culture/Foods/Choctaw-Chickasaw-Banaha-Bread.aspx",
+    "https://www.choctawnation.com/news/iti-fabvssa/history-and-development-of-choctaw-foods/",
+    "https://www.mvskokemedia.com/mvskoke-foodways-offered-taste-of-tradition/",
+    "https://www.nal.usda.gov/exhibits/ipd/carver/items/show/43",
+    "https://www.okhistory.org/publications/enc/entry.php?entry=SO003",
+    "https://www.pbs.org/native-america/blog/discover-a-traditional-cherokee-bean-bread",
+    "https://www.semtribe.com/culture/recipes",
+    "https://www.usda.gov/node/16896"
+  ]
+}

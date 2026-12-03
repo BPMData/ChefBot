@@ -999,7 +999,7 @@
   ],
   "us_native_southeast": [
     "hominy and stone-ground white grits or cornmeal",
-    "dried beans and field peas",
+    "dried beans",
     "pecans or hickory nuts",
     "sunflower oil",
     "onions",
@@ -1022,10 +1022,19 @@
     "onions",
     "sunflower oil or lard (Spanish-era)"
   ],
+  "us_native_great_basin": [
+    "pine nuts",
+    "dried chokecherries, tart cherries or cranberries",
+    "sunflower seeds",
+    "stone-ground cornmeal",
+    "plain unsweetened dried meat",
+    "hulled millet (as a stand-in for wild seed meal)",
+    "onions"
+  ],
   "us_native_pacific": [
     "smoked or dried salmon",
     "dried seaweed (nori or laver)",
-    "wild rice or acorn flour",
+    "acorn flour (leached)",
     "dried huckleberries or blueberries",
     "hazelnuts",
     "onions"

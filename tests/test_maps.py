@@ -552,7 +552,8 @@ def test_native_american_layer_map():
     assert layer.get("inset_boxes"), "The Native American layer needs its Alaska inset"
     regions = {r["id"]: r for r in layer["regions"]}
     assert set(regions) == {"us_native_northeast", "us_native_southeast", "us_native_plains",
-                            "us_native_southwest", "us_native_pacific", "us_native_alaska"}
+                            "us_native_southwest", "us_native_great_basin", "us_native_pacific",
+                            "us_native_alaska"}
     ax0, ay0, ax1, ay1 = layer["inset_boxes"][0]
     bx0, by0, bx1, by1 = regions["us_native_alaska"]["bbox"]
     assert ax0 <= bx0 and ay0 <= by0 and bx1 <= ax1 and by1 <= ay1

@@ -1,0 +1,295 @@
+{
+  "id": "us_native_plains",
+  "verdict": "Broadly sound on ingredients and techniques, but it equates wasna with pemmican too simply, uses a spelling and safety framing for chokecherry pits that conflicts with some extension guidance, presents mounted bison hunting as older than it is, misplaces the Osage among Missouri River earth-lodge villages, and lists Oklahoma and Texas without saying that most Plains nations there were relocated or (in Texas) expelled.",
+  "corrections": [
+    {
+      "field": "about",
+      "current": "then pounded with fat and berries into pemmican (wasna)",
+      "proposed": "then pounded with fat (and often dried chokecherries) into wasna, the Lakota food outsiders call pemmican; Lakota cooks also make wasna from corn and from tinpsila",
+      "why": "Wasna is a Lakota word (a Lakota-led health board glosses it as wa 'anything' + sna 'ground up') and covers more than the meat-fat-berry mix: the board calls papa (dried meat) wasna and tinpsila wasna two of 'four types of sacred wasna', and Thunder Valley CDC lists corn as used in wasna. Papa wasna is just dried meat and fat, so berries are not essential. 'Pemmican' is a Cree-derived word (pimikan), so it is the outsiders' term, not a translation.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/12-Wasna.pdf",
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/14-Papa-Wasna.pdf",
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/13-Tinpsila-Wasna.pdf",
+        "https://thundervalley.org/corn",
+        "https://thecanadianencyclopedia.ca/en/article/pemmican",
+        "https://sdpb.sd.gov/Oceti/documents/LakotatermsTable.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "two older ways of life: the bison-hunting nations such as the Lakota, Dakota and Nakota, Cheyenne, Arapaho, Crow, Blackfeet, Comanche and Kiowa",
+      "proposed": "bison hunting and river-valley farming. Hunting nations include the Lakota, Dakota, Nakoda (Assiniboine), Cheyenne, Arapaho, Apsáalooke (Crow), Blackfeet, Comanche (Nʉmʉnʉʉ) and Kiowa; several reached the Plains, and took up mounted hunting, only in the 1700s",
+      "why": "Horse-mounted nomadic bison hunting is post-contact for several of these nations: the Comanche separated from the Shoshone and moved onto the Plains in the late 1600s and early 1700s; the Kiowa reached the Black Hills by 1775 and the southern Plains later; the Cheyenne and Arapaho were once agricultural peoples near the Great Lakes. Calling it an 'older way of life' overstates its age.",
+      "sources": [
+        "https://www.comanchenation.com/about/page/history",
+        "https://www.okhistory.org/publications/enc/entry?entryname=KIOWA",
+        "https://www.ou.edu/gaylord/exiled-to-indian-country/tribes/cheyenne-arapaho"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "the earth-lodge farming villages of the Missouri River, the Mandan, Hidatsa, Arikara, Pawnee, Omaha and Osage",
+      "proposed": "the Mandan, Hidatsa and Arikara (Sahnish), Pawnee, Omaha and Ponca, who farmed in earth-lodge villages, while the Osage and Wichita farmed farther south",
+      "why": "The Osage lived along the Osage River in present-day Missouri in wooden longhouses, not Missouri River earth lodges. The Arikara call themselves Sahnish, and the MHA Nation uses that name. The Ponca, a major Missouri River farming nation, were missing.",
+      "sources": [
+        "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.078.html",
+        "https://mhanation.com/history",
+        "https://www.ndstudies.gov/mandan-hidatsa-sahnish",
+        "https://www.usbr.gov/native/support/tribes/GreatPlainsTribes.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Reaching from the Dakotas and Montana south through Nebraska, Kansas, Oklahoma and Texas",
+      "proposed": "From the Dakotas and Montana south through Nebraska, Kansas, western Oklahoma and the Texas plains ... Many nations now in Oklahoma, including the Pawnee, Ponca, Osage and Southern Cheyenne and Arapaho, were moved there from elsewhere.",
+      "why": "The southern Plains did reach into western Oklahoma and Texas (Comanche, Kiowa, Plains Apache, Wichita, Tonkawa). But the Pawnee and Ponca were removed from Nebraska, the Osage from Kansas, and the Cheyenne and Arapaho were assigned reservations there by the 1867 Medicine Lodge Treaty. Texas expelled its reservation peoples (Penateka Comanche, Tonkawa and others) to Indian Territory in 1859, so no Plains nation is based in Texas today. Listing both states without this framing implies continuous homelands. The eastern parts of both states belong to the Southeast and Southern Woodlands regions.",
+      "sources": [
+        "https://okhistory.org/research/removal",
+        "https://www.okhistory.org/publications/enc/entry?entry=AM010",
+        "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.078.html",
+        "https://www.texasbeyondhistory.net/forts/images/comanchemarker.html",
+        "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.116.html",
+        "https://www.ou.edu/gaylord/exiled-to-indian-country/tribes/cheyenne-arapaho"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Lakota, Dakota and Nakota",
+      "proposed": "Lakota, Dakota, Nakoda (Assiniboine)",
+      "why": "'Nakota' is often used for the Yankton and Yanktonai, but the Yankton Sioux Tribe's listed traditional language is Dakota (the state page lists the division as 'Dakota and Nakota', so usage is mixed). The Nakoda or Assiniboine of Fort Peck and Fort Belknap in Montana are a distinct Plains nation and were otherwise missing. I could not open a linguistic source on the Nakota label, so the naming point is LOW confidence; adding the Assiniboine is HIGH.",
+      "sources": [
+        "https://sdtribalrelations.sd.gov/tribes/Yankton-Sioux-Tribe.aspx",
+        "https://www.usbr.gov/native/support/tribes/GreatPlainsTribes.pdf"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "field": "about",
+      "current": "Crow, Blackfeet",
+      "proposed": "Apsáalooke (Crow), Blackfeet",
+      "why": "The Crow name themselves Apsáalooke. 'Blackfeet' is correct for the Montana nation: the Blackfoot Confederacy names it 'Aamskapi Pikuni, or Blackfeet Nation'. 'Blackfoot' is the name of the Siksika Nation in Alberta, and of the four-nation confederacy as a whole. Keep 'Blackfeet' for the US nation. Use 'Blackfoot' only for the Canadian Siksika or the confederacy.",
+      "sources": [
+        "https://tribalnations.mt.gov/crow",
+        "https://blackfootconfederacy.ca/?p=26"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about",
+      "current": "Prairie turnips (timpsila)",
+      "proposed": "tinpsila (prairie turnip; also spelled timpsila, thíŋpsiŋla)",
+      "why": "Lakota-run and South Dakota sources spell it tinpsila: the Great Plains Tribal Chairmen's Health Board, the SD state history unit, and a Lakota author's 2026 piece. The KU page uses both tinpsila and Timpsula. Gilmore (1919) gives the Dakota form as tipsinna. Thíŋpsiŋla follows the Lakota Language Consortium orthography, but I saw it only in non-tribal sources, so that spelling is MEDIUM. The plant is Pediomelum (Psoralea) esculentum. It was dug in June when it flowers, peeled, strung or braided and dried, and pounded into flour.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/13-Tinpsila-Wasna.pdf",
+        "https://sd4history.sd.gov/Unit2/prairie_turnip.htm",
+        "https://aihd.ku.edu/foods/prairie_turnip.html",
+        "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt",
+        "https://foragerchef.com/wild-berry-thinpsinla-wozapi/",
+        "https://pressbooks.pub/holdingtheworldinbalance/?p=79"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "about",
+      "current": "wojapi (a chokecherry or berry sauce)",
+      "proposed": "wóžapi (wojapi; Lakota chokecherry sauce)",
+      "why": "Wojapi is a Lakota word and dish. A Lakota-led health board (Cheyenne River) says it 'long ago' was ripe chokecherries with crushed tinpsila. UNMC says it was made pre-contact from dried chokecherry patties, thickened with powdered tinpsila. Today it is also made with other berries and sweetened. The standard-orthography spelling wóžapi appears in a recipe by forager-chef Alan Bergo (not a tribal source), so that spelling is MEDIUM.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/21-Wojapi.pdf",
+        "https://www.unmc.edu/nursing/partnerships/cultural-diversity/recipes-from-lakota-sioux.html",
+        "https://nativepartnership.org/wojapi-recipe/",
+        "https://foragerchef.com/wild-berry-thinpsinla-wozapi/",
+        "https://archive.jamesbeard.org/recipes/wojape"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "flavors",
+      "current": "dried chokecherry, pounded with the pits (a tart, almond-like note; the pits are cooked or dried, never eaten raw in quantity)",
+      "proposed": "dried chokecherry (čhaŋpȟá), traditionally pounded with the pits and sun-dried into patties; tart and astringent with an almond-like note",
+      "why": "The traditional practice is correct: patties are pounded with the stones and dried. The safety caveat should not sit in a flavor line, and its wording overstates certainty (see pitfalls). The Lakota name čhaŋpȟá comes from a non-tribal source, so mark the name LOW.",
+      "sources": [
+        "https://extension.sdstate.edu/sites/default/files/2023-06/P-00273.pdf",
+        "https://foragerchef.com/wild-berry-thinpsinla-wozapi/",
+        "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Never eat raw or uncooked crushed chokecherry pits in quantity; they release cyanide until dried or cooked.",
+      "proposed": "Do not crush or grind chokecherry pits in home recipes: the pits, stems and leaves contain cyanogenic compounds. Traditional patties are pounded with the pits and then sun-dried or boiled, which SDSU Extension says makes them safe, but other extension guidance advises using only juice or pulp. Use pitted fruit or strained juice.",
+      "why": "The sources disagree. SDSU Extension says boiling or drying 'will neutralize the acid'. Utah State Extension says 'Do not crush or grind chokecherry seeds', warns that the compounds can release cyanide 'when chewed or digested', and does not say heat or drying fixes this. The current line asserts the SDSU view as settled fact and implies that crushed pits are fine once dried or cooked. For an app that writes recipes for home cooks, the cautious USU guidance should lead, and the traditional practice should be described rather than recommended.",
+      "sources": [
+        "https://extension.sdstate.edu/sites/default/files/2023-06/P-00273.pdf",
+        "https://extension.usu.edu/preserve-the-harvest/research/preserving-the-harvest-how-to-preserve-chokecherries.php",
+        "https://ask.extension.org/kb/faq.php?id=837961"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "pitfalls",
+      "current": "Treating frybread and Indian tacos as Plains tradition rather than reservation-era survival foods made from government rations of white flour and lard.",
+      "proposed": "Presenting frybread or Indian tacos as pre-contact: they date from the reservation era (ration flour, lard and sugar) and are now a widely loved, and debated, intertribal food, central at powwows.",
+      "why": "The origin is correct. But saying frybread is not 'Plains tradition' dismisses a food many Plains people today regard as their own and serve at powwows, which a museum source calls 'a symbol of Native pride and unity' for some. The real error to avoid is calling it pre-contact.",
+      "sources": [
+        "https://www.smithsonianmag.com/arts-culture/frybread-79191/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "sage (prairie sagewort) for aroma in smoking and some broths",
+      "proposed": "",
+      "why": "Gilmore records wild sage (Artemisia) as burned 'to exorcise evil influences', a ceremonial use. I found no source for sage as a seasoning in Plains broths. Listing it as a flavor risks recipes that treat a ceremonial plant as a kitchen herb. Remove it, or say plainly that it is ceremonial and not a seasoning.",
+      "sources": [
+        "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "flavors",
+      "current": "wild mint and wild bergamot (bee balm)",
+      "proposed": "wild mint and wild bergamot (bee balm), mainly as teas and aromatics",
+      "why": "Gilmore lists Monarda fistulosa among plants valued 'for their fragrance'. I did not reach a passage confirming either plant as a meat or stew seasoning, so food-flavoring use is unconfirmed.",
+      "sources": [
+        "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "field": "sweet_only",
+      "current": "wojapi made sweet with honey or maple (savory tart versions go with meat)",
+      "proposed": "wojapi sweetened today with sugar, honey or maple syrup (older versions were unsweetened and thickened with the fruit itself or tinpsila; tart versions go with meat)",
+      "why": "Sweetening is modern. The tribal health board recipe uses sugar, Splenda or honey, and Sherman uses honey or maple. Older wojapi was chokecherry patties thickened by the fruit or by tinpsila. Honeybees are an introduced species, so honey is post-contact; I found no source here for that point.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/21-Wojapi.pdf",
+        "https://archive.jamesbeard.org/recipes/wojape",
+        "https://www.unmc.edu/nursing/partnerships/cultural-diversity/recipes-from-lakota-sioux.html",
+        "https://foragerchef.com/wild-berry-thinpsinla-wozapi/"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "field": "techniques",
+      "current": "Drying corn: green corn roasted or boiled, cut from the cob and dried; mature corn dried and stored in cache pits.",
+      "proposed": "Drying corn: green corn partly boiled (or roasted), kernels stripped from the cob and dried on a stage; mature ears braided into strings, dried and stored with shelled corn in cache pits.",
+      "why": "Buffalo Bird Woman (Hidatsa) describes partly boiling green corn, stripping the kernels and drying them about four days on a tent cover on the drying stage. She also describes braiding ears into strings, tied in bundles of ten, for the cache pit. 'Cut from the cob' is slightly off; kernels were shelled with the thumb or a mussel shell.",
+      "sources": [
+        "https://www.gutenberg.org/files/60313/60313-h/60313-h.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "current": "Pounding: dried meat pounded fine and mixed with rendered fat and dried berries to make wasna (pemmican).",
+      "proposed": "Pounding: dried meat pounded fine and mixed with rendered fat (kidney fat is preferred), often with dried chokecherry patties, to make wasna (pemmican); corn and tinpsila are also pounded with fat into wasna.",
+      "why": "Lakota recipes from the tribal health board use kidney fat or rendered fat. Papa wasna has no berries, and there are tinpsila and corn versions.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/14-Papa-Wasna.pdf",
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/13-Tinpsila-Wasna.pdf",
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/12-Wasna.pdf",
+        "https://thundervalley.org/corn"
+      ],
+      "confidence": "HIGH"
+    }
+  ],
+  "additions": [
+    {
+      "field": "signature_ingredients",
+      "proposed": "dried squash rings and braided dried corn (Mandan, Hidatsa, Arikara gardens)",
+      "why": "Core village-farming foods, missing from the list. MHA Nation shows squash drying on racks, and Buffalo Bird Woman describes braided corn strings.",
+      "sources": [
+        "https://mhanation.com/history",
+        "https://www.gutenberg.org/files/60313/60313-h/60313-h.htm",
+        "https://digital.library.upenn.edu/women/buffalo/garden/garden-V.html"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "techniques",
+      "proposed": "Sunflower meal balls: seeds parched, pounded fine and pressed by hand until their own oil binds them, carried as travel food.",
+      "why": "Buffalo Bird Woman describes this Hidatsa technique, and it fits the existing sunflower entries.",
+      "sources": [
+        "https://www.gutenberg.org/files/60313/60313-h/60313-h.htm"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about or techniques",
+      "proposed": "Green corn and green beans boiled together; wild plums dried whole for winter.",
+      "why": "Hidatsa boiled pounded green corn with shelled green beans. Gilmore notes the Pawnee carried plums 'dried entire without pitting' when moved to Oklahoma.",
+      "sources": [
+        "https://digital.library.upenn.edu/women/buffalo/garden/garden-VI.html",
+        "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "signature_ingredients",
+      "proposed": "papa (Lakota dried bison meat) as the base of wasna and soups",
+      "why": "Named by the tribal health board as the dried meat used in 'most traditional foods for the Lakota'.",
+      "sources": [
+        "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/14-Papa-Wasna.pdf"
+      ],
+      "confidence": "HIGH"
+    },
+    {
+      "field": "about (nations)",
+      "proposed": "Consider naming the Aaniiih (Gros Ventre), Chippewa Cree, Eastern Shoshone, Kaw, Otoe-Missouria, Iowa, Plains Apache, Wichita and Tonkawa somewhere in the region data, even if not in the 160-word paragraph.",
+      "why": "All are Plains nations listed in federal or state tribal lists and encyclopedias, and all were missing.",
+      "sources": [
+        "https://www.usbr.gov/native/support/tribes/GreatPlainsTribes.pdf",
+        "https://okhistory.org/research/removal",
+        "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.116.html"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "proposed_about": "From the Dakotas and Montana south through Nebraska, Kansas, western Oklahoma and the Texas plains, Plains foodways joined bison hunting with river-valley farming. Hunting nations include the Lakota, Dakota, Nakoda (Assiniboine), Cheyenne, Arapaho, Apsáalooke (Crow), Blackfeet, Comanche (Nʉmʉnʉʉ) and Kiowa; several reached the Plains, and took up mounted hunting, only in the 1700s. The Mandan, Hidatsa and Arikara (Sahnish), Pawnee, Omaha and Ponca grew corn, beans, squash and sunflowers in earth-lodge villages, while the Osage and Wichita farmed farther south. Many nations now in Oklahoma, including the Pawnee, Ponca, Osage and Southern Cheyenne and Arapaho, were moved there from elsewhere. Bison was eaten fresh or sliced thin and dried; Lakota cooks pound dried meat with fat into wasna (pemmican to outsiders), and also make wasna from corn and tinpsila (prairie turnip). Chokecherries, buffalo berries and wild plums were dried for winter. Representative dishes include wasna, wóžapi (Lakota chokecherry sauce), dried-corn and bean stews, and bison soups.",
+  "sources_read": [
+    "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/12-Wasna.pdf",
+    "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/14-Papa-Wasna.pdf",
+    "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/13-Tinpsila-Wasna.pdf",
+    "https://depts.washington.edu/cooking-for-health/wp-content/uploads/2024/09/21-Wojapi.pdf",
+    "https://thundervalley.org/corn",
+    "https://thecanadianencyclopedia.ca/en/article/pemmican",
+    "https://sdpb.sd.gov/Oceti/documents/LakotatermsTable.pdf",
+    "https://extension.sdstate.edu/sites/default/files/2023-06/P-00273.pdf",
+    "https://extension.usu.edu/preserve-the-harvest/research/preserving-the-harvest-how-to-preserve-chokecherries.php",
+    "https://ask.extension.org/kb/faq.php?id=837961",
+    "https://foragerchef.com/wild-berry-thinpsinla-wozapi/",
+    "https://archive.jamesbeard.org/recipes/wojape",
+    "https://www.unmc.edu/nursing/partnerships/cultural-diversity/recipes-from-lakota-sioux.html",
+    "https://nativepartnership.org/wojapi-recipe/",
+    "https://aihd.ku.edu/foods/prairie_turnip.html",
+    "https://sd4history.sd.gov/Unit2/prairie_turnip.htm",
+    "https://pressbooks.pub/holdingtheworldinbalance/?p=79",
+    "https://archive.org/stream/usesofplantsbyin00gilm/usesofplantsbyin00gilm_djvu.txt",
+    "https://blackfootconfederacy.ca/?p=26",
+    "https://okhistory.org/research/removal",
+    "https://www.okhistory.org/publications/enc/entry?entry=AM010",
+    "https://www.okhistory.org/publications/enc/entry?entryname=KIOWA",
+    "https://www.comanchenation.com/about/page/history",
+    "https://www.ou.edu/gaylord/exiled-to-indian-country/tribes/cheyenne-arapaho",
+    "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.078.html",
+    "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.116.html",
+    "https://www.texasbeyondhistory.net/forts/images/comanchemarker.html",
+    "https://mhanation.com/history",
+    "https://www.ndstudies.gov/mandan-hidatsa-sahnish",
+    "https://tribalnations.mt.gov/crow",
+    "https://www.usbr.gov/native/support/tribes/GreatPlainsTribes.pdf",
+    "https://sdtribalrelations.sd.gov/tribes/Yankton-Sioux-Tribe.aspx",
+    "https://www.gutenberg.org/files/60313/60313-h/60313-h.htm",
+    "https://digital.library.upenn.edu/women/buffalo/garden/garden-V.html",
+    "https://digital.library.upenn.edu/women/buffalo/garden/garden-VI.html",
+    "https://www.smithsonianmag.com/arts-culture/frybread-79191/",
+    "https://www.ndsu.edu/agriculture/sites/default/files/2026-07/fn2306.pdf",
+    "https://blackhillsbadlands.com/blog/flavor-culture-indigenous-cuisine-black-hills-badlands"
+  ]
+}
