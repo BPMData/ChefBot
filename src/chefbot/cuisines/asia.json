@@ -83,6 +83,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Takeout favorites, stir-fries",
+    "taste": "Sweet, salty, garlicky",
     "about": "Outside China, 'Chinese food' often means an export repertoire shaped first by Cantonese-speaking migrants and later by Sichuan, Hunan, Taiwanese and other influences. Fried rice, dumplings, chow mein, sweet-and-sour dishes and stir-fries are recognizable international examples, but this is an export category rather than a faithful national summary.",
     "prompt_name": "Chinese",
     "flavors": [
@@ -133,6 +134,7 @@
     "kind": "cuisine",
     "label": "Sichuan",
     "subtitle": "Chile, peppercorn, fermented depth",
+    "taste": "Numbing, fiery, savory",
     "about": "Sichuan and Chongqing sit in a mountain-ringed basin along the upper Yangtze in southwest China. Migration and fertile agriculture helped produce a cuisine famous for intricate seasoning systems rather than heat alone; mapo tofu, gongbao chicken, twice-cooked pork and fish-fragrant eggplant are representative.",
     "prompt_name": "Sichuan (Chinese)",
     "flavors": [
@@ -187,6 +189,7 @@
     "kind": "cuisine",
     "label": "Hunan",
     "subtitle": "Fresh chile, smoke, sourness",
+    "taste": "Hot, sour, smoky",
     "about": "Hunan lies south of the middle Yangtze, with humid river valleys, Dongting Lake and mountainous western areas. Its cooking prizes fresh and preserved chiles, smoked and cured foods, pickles and sharp savory flavors; steamed fish head with chopped chile, Chairman Mao's red-braised pork, farmhouse stir-fried pork and smoked meats are representative.",
     "prompt_name": "Hunan (Chinese)",
     "flavors": [
@@ -236,6 +239,7 @@
     "kind": "cuisine",
     "label": "Cantonese",
     "subtitle": "Freshness, seafood, gentle seasoning",
+    "taste": "Fresh, delicate, savory",
     "about": "Cantonese cooking centers on Guangzhou, the Pearl River Delta and related Yue-speaking areas of Guangdong. Dense trade networks, subtropical agriculture and coastal seafood shaped a cuisine that often favors freshness and technical precision; steamed whole fish, white-cut chicken, char siu and dim sum are representative.",
     "prompt_name": "Cantonese (Chinese)",
     "flavors": [
@@ -288,6 +292,7 @@
     "kind": "cuisine",
     "label": "Shandong",
     "subtitle": "Scallion, seafood, powerful broths",
+    "taste": "Savory, salty, pungent",
     "about": "Shandong projects into the Yellow Sea and Bohai Sea in northern China, with the lower Yellow River crossing the province. Lu cuisine is an old and influential northern tradition known for seafood, scallion, broths and exacting heat control; braised sea cucumber with scallion, sweet-and-sour carp, Dezhou braised chicken and quick-fried organ or seafood dishes are representative.",
     "prompt_name": "Shandong (Chinese)",
     "flavors": [
@@ -337,6 +342,7 @@
     "kind": "cuisine",
     "label": "Jiangsu",
     "subtitle": "River fish, knife work, balance",
+    "taste": "Sweet, mellow, balanced",
     "about": "Jiangsu stretches from the lower Yangtze and Grand Canal to lakes and the Yellow Sea; major culinary centers include Huai'an, Yangzhou, Nanjing, Suzhou and Wuxi. Huaiyang prestige cooking is especially known for seasonality and knife work, while southern Jiangsu can run sweeter; lion's-head meatballs, Yangzhou fried rice, Wensi tofu and squirrel-shaped mandarin fish are representative.",
     "prompt_name": "Jiangsu (Chinese)",
     "flavors": [
@@ -390,6 +396,7 @@
     "kind": "cuisine",
     "label": "Zhejiang",
     "subtitle": "Fresh, wine-fragrant, gently sweet",
+    "taste": "Fragrant, sweet, light",
     "about": "Zhejiang lies on China's east coast south of Shanghai, with Hangzhou and West Lake inland from the coast, Shaoxing amid waterways and Ningbo facing the sea. Its major subtraditions emphasize fresh seasonal ingredients, seafood, rice wine and restrained sweet-sour seasoning; West Lake fish in vinegar, Dongpo pork, Longjing shrimp and Ningbo-style seafood are representative.",
     "prompt_name": "Zhejiang (Chinese)",
     "flavors": [
@@ -441,6 +448,7 @@
     "kind": "cuisine",
     "label": "Fujian",
     "subtitle": "Seafood, broths, fermented savor",
+    "taste": "Brothy, savory, tangy",
     "about": "Fujian faces the Taiwan Strait on China's mountainous southeast coast and historically connected China to maritime Southeast Asia. Coastal seafood, mountain produce, soups, red-fermented rice and diaspora networks shape its varied Fuzhou, southern Fujian and western traditions; Buddha Jumps Over the Wall, fish balls, oyster omelet and red-wine-lees dishes are representative.",
     "prompt_name": "Fujian (Chinese)",
     "flavors": [
@@ -492,6 +500,7 @@
     "kind": "cuisine",
     "label": "Anhui",
     "subtitle": "Mountain foods, braises, wild herbs",
+    "taste": "Earthy, rich, salty",
     "about": "Anhui lies inland west of the lower Yangtze, with the Huangshan mountains and historic Huizhou in its south. Hui cuisine grew from mountain ingredients, preserved foods, bamboo shoots, mushrooms and careful braising; stinky mandarin fish, Li Hongzhang mixed stew, braised soft-shell turtle and bamboo-shoot dishes are representative.",
     "prompt_name": "Anhui (Chinese)",
     "flavors": [
@@ -586,6 +595,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Sushi, ramen, teriyaki",
+    "taste": "Savory, sweet, clean",
     "about": "Internationally, Japanese food is commonly represented by sushi, ramen, tempura, teriyaki, miso soup and rice bowls. These are genuinely Japanese foods, but the export image underrepresents ordinary simmered dishes, grilled fish, pickles, regional foods and home-style vegetable cookery.",
     "prompt_name": "Japanese",
     "flavors": [
@@ -640,6 +650,7 @@
     "kind": "cuisine",
     "label": "Kanto",
     "subtitle": "Dark soy, bonito, Edo",
+    "taste": "Salty, smoky, bold",
     "about": "Kanto surrounds Tokyo on eastern Honshu and includes the historic city of Edo. Urban Edo food culture favored darker koikuchi soy sauce and bonito-rich stocks and developed famous street and restaurant foods; Edomae sushi, Edo tempura, soba and grilled eel are representative.",
     "prompt_name": "Kanto (Japanese)",
     "flavors": [
@@ -689,6 +700,7 @@
     "kind": "cuisine",
     "label": "Kansai",
     "subtitle": "Kombu, light soy, refinement",
+    "taste": "Light, subtle, savory",
     "about": "Kansai is western-central Japan around Osaka, Kyoto, Kobe and neighboring prefectures. Ancient court culture in Kyoto, merchant culture in Osaka and trade routes carrying kombu helped shape its food; Kyoto kaiseki, kitsune udon, Osaka okonomiyaki and takoyaki are representative.",
     "prompt_name": "Kansai (Japanese)",
     "flavors": [
@@ -786,6 +798,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Restaurant curry, naan, tandoor",
+    "taste": "Creamy, spiced, rich",
     "about": "Internationally recognized Indian food is disproportionately shaped by Punjabi, Delhi and Mughlai restaurant traditions plus globally popular biryanis and southern dishes such as dosa. Butter chicken, chicken tikka masala, naan, paneer dishes and dal are familiar export markers, but this image is far narrower and creamier than everyday Indian cooking.",
     "prompt_name": "Indian",
     "flavors": [
@@ -842,6 +855,7 @@
     "kind": "cuisine",
     "label": "North India",
     "subtitle": "Wheat, dairy, warm spices",
+    "taste": "Warm, rich, smoky",
     "about": "This broad app category covers the Indo-Gangetic plain, Punjab, Delhi, Uttar Pradesh, Bihar, Kashmir and Himalayan regions, whose cuisines differ substantially. Persianate and Mughal court traditions strongly shaped some urban northern cooking while farming and pastoral traditions shaped others; roti with dal or vegetables, kebabs, biryani and Punjabi-style tandoori foods are representative but not universal.",
     "prompt_name": "North Indian",
     "flavors": [
@@ -900,6 +914,7 @@
     "kind": "cuisine",
     "label": "South India",
     "subtitle": "Rice, tamarind, curry leaves",
+    "taste": "Tangy, hot, coconutty",
     "about": "This broad category covers Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana, from tropical coasts to dry interior plateaus. Dravidian food traditions, temple cultures, maritime trade, Muslim communities and later colonial contacts produced enormous variation; dosa, idli, sambar, rasam and regional rice meals are familiar representatives rather than universal defaults.",
     "prompt_name": "South Indian",
     "flavors": [
@@ -956,6 +971,7 @@
     "kind": "cuisine",
     "label": "West & Central India",
     "subtitle": "Millets, kokum, jaggery, roasted masalas",
+    "taste": "Sweet, sour, spicy",
     "about": "Spanning the Arabian Sea coast, the Sahyadri (Western Ghats) mountains, the Deccan plateau, the Narmada and Chambal river basins, and the arid Thar Desert across Maharashtra, Gujarat, Rajasthan, Madhya Pradesh, and Goa, this region shifts from lush tropical shoreline to dryland interior plains. Arabian Sea maritime trade, Maratha and Rajput courts, Bhopal's Nawabi kitchens, Jain and Vaishnava mercantile communities, and Portuguese rule in Goa shaped cooking that ranges from sweet-sour vegetarian thalis and desert-adapted preserves to fiery Deccan masalas and vinegar-tangy coastal seafood and meats. Meals center on sorghum (jowar), pearl millet (bajra), wheat, or coastal rice paired with pulses, peanuts, sesame, and souring agents such as kokum, tamarind, and toddy vinegar; representative dishes include Maharashtrian varan-bhaat, Gujarati undhiyu, Rajasthani dal baati churma, Madhya Pradesh poha or dal bafla, and Goan vindaloo.",
     "prompt_name": "West and Central Indian",
     "flavors": [
@@ -1024,6 +1040,7 @@
     "kind": "cuisine",
     "label": "Korean",
     "subtitle": "Jang, garlic, chile, fermentation",
+    "taste": "Spicy, fermented, garlicky",
     "about": "Korean cuisine developed on the Korean Peninsula, with cold winters encouraging extensive preservation and fermentation and strong regional differences between coasts, mountains and plains. Rice, soups, banchan and fermented jang form major foundations; kimchi jjigae, bibimbap, bulgogi and doenjang jjigae are representative.",
     "prompt_name": "Korean",
     "flavors": [
@@ -1078,6 +1095,7 @@
     "kind": "cuisine",
     "label": "Thai",
     "subtitle": "Herbs, fish sauce, curry pastes",
+    "taste": "Hot, sour, herbal",
     "about": "Thailand runs from northern mountains through the Chao Phraya plain to a long southern peninsula, producing sharply different regional cuisines. Trade with China, India, maritime Southeast Asia and Europeans added techniques and ingredients to older Tai foodways; tom yum, green curry, som tam and pad thai are familiar representatives but come from different regional histories.",
     "prompt_name": "Thai",
     "flavors": [
@@ -1134,6 +1152,7 @@
     "kind": "cuisine",
     "label": "Vietnamese",
     "subtitle": "Fish sauce, herbs, rice",
+    "taste": "Fresh, herbal, light",
     "about": "Vietnam stretches along the South China Sea from the Red River Delta around Hanoi through central mountains and coast to the Mekong Delta. Chinese rule and exchange, Cham and Khmer contacts, southward Vietnamese migration and French colonialism shaped distinct northern, central and southern cuisines; phở, bún chả, bánh xèo and cá kho are representative.",
     "prompt_name": "Vietnamese",
     "flavors": [
@@ -1190,6 +1209,7 @@
     "kind": "cuisine",
     "label": "Filipino",
     "subtitle": "Vinegar, garlic, sour-savory depth",
+    "taste": "Sour, salty, garlicky",
     "about": "The Philippines is an archipelago of more than seven thousand islands between the South China Sea and Pacific, with major Luzon, Visayan and Mindanao traditions. Indigenous Austronesian foodways absorbed Chinese trade and migration, Spanish and Mexican colonial influences and later American influence; adobo, sinigang, pancit and kare-kare are representative.",
     "prompt_name": "Filipino",
     "flavors": [
@@ -1247,6 +1267,7 @@
     "kind": "cuisine",
     "label": "Indonesian",
     "subtitle": "Bumbu, sambal, coconut, fermentation",
+    "taste": "Spicy, sweet, rich",
     "about": "Indonesia spans thousands of islands between the Indian and Pacific oceans, so Javanese, Sumatran, Balinese, Sulawesi and eastern Indonesian cuisines can differ dramatically. Austronesian foundations, the spice trade, Indian and Middle Eastern links, Chinese migration and Dutch colonialism all contributed; rendang, nasi goreng, soto and gado-gado are recognizable examples.",
     "prompt_name": "Indonesian",
     "flavors": [
@@ -1305,6 +1326,7 @@
     "kind": "cuisine",
     "label": "Malaysia & SG",
     "subtitle": "Malay, Chinese, Indian, Peranakan",
+    "taste": "Spicy, pungent, rich",
     "about": "Malaysia and Singapore sit at a historic maritime crossroads linking the Indian Ocean and South China Sea. Malay, Chinese, Indian, Peranakan, indigenous and colonial communities created overlapping but distinct food traditions; nasi lemak, laksa, roti canai, Hainanese chicken rice and char kway teow are representative across the combined app category.",
     "prompt_name": "Malaysian and Singaporean",
     "flavors": [
@@ -1361,6 +1383,7 @@
     "kind": "cuisine",
     "label": "Afghan",
     "subtitle": "Palaw, dumplings, yogurt, cumin",
+    "taste": "Mild, warm, tangy",
     "about": "Afghanistan lies among the Hindu Kush mountains between Iran, Central Asia and Pakistan, with foodways shaped by Persianate cities, Turkic and Pashtun communities, farming and pastoral traditions. Many celebrated dishes balance rice, browned onions, aromatic spices, yogurt and sometimes dried fruit, but heat and ingredients differ by region and household. Representative dishes include qabili palaw, mantu, ashak and bolani.",
     "prompt_name": "Afghan",
     "flavors": [
@@ -1418,6 +1441,7 @@
     "kind": "cuisine",
     "label": "Pakistani",
     "subtitle": "Karahi, biryani, chilies, aromatics",
+    "taste": "Hot, rich, gingery",
     "about": "Pakistan spans the Indus plains of Punjab and Sindh, the mountains of Khyber Pakhtunkhwa, and Balochistan's dry plateaus and coast. Punjabi, Sindhi, Pashtun, Baloch, Mughal and migrant communities contribute varied rice, flatbread, lentil, vegetable and meat dishes with substantial overlap with North India and Afghanistan. Representative dishes include chicken karahi, nihari, Sindhi biryani and chapli kebab.",
     "prompt_name": "Pakistani",
     "flavors": [

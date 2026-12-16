@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 RESULTS_DIR = ROOT / "docs" / "research" / "results"
 OVERRIDES_PATH = ROOT / "tools" / "cuisine_overrides.json"
 PANTRY_PATH = ROOT / "tools" / "cuisine_pantry.json"
+TASTES_PATH = ROOT / "tools" / "cuisine_tastes.json"   # three words for what each cuisine tastes like
+TASTES: dict[str, str] = json.loads(TASTES_PATH.read_text(encoding="utf-8"))
 OUT_DIR = ROOT / "src" / "chefbot" / "cuisines"
 
 ORGANIZATIONAL_IDS = {"the_americas", "asia", "europe", "eight_great_cuisines"}
@@ -614,7 +616,7 @@ def normalize_pitfalls(pitfalls: list[str]) -> list[str]:
 
 def apply_overrides(node: dict, ov: dict) -> None:
     """Apply tools/cuisine_overrides.json entries to a normalized node."""
-    for field in ("label", "heading", "subtitle", "about", "prompt_name", "flavors", "sweet_only",
+    for field in ("label", "heading", "subtitle", "taste", "about", "prompt_name", "flavors", "sweet_only",
                   "signature_ingredients", "tips", "pitfalls", "avoid", "pantry"):
         if field in ov:
             node[field] = list(ov[field]) if isinstance(ov[field], list) else ov[field]
@@ -664,6 +666,7 @@ def build_node(
         "kind": kind,
         "label": label,
         "subtitle": raw["subtitle"].strip(),
+        **({"taste": TASTES[nid]} if selectable else {}),
         "about": raw["about"].strip(),
         "prompt_name": PROMPT_NAMES.get(nid, raw["label"].strip()) if selectable else "",
         "flavors": [normalize_flavor(f, nid) for f in raw.get("flavors", [])],

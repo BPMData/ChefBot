@@ -212,6 +212,16 @@ def test_every_cuisine_has_an_explainer():
         assert node["about"].strip() and node["subtitle"].strip()
 
 
+def test_every_cuisine_has_a_distinct_three_word_taste():
+    tastes = []
+    for node in cuisines.leaves():
+        words = node["taste"].split(", ")
+        assert len(words) == 3 and all(w and " " not in w for w in words), node["id"]
+        assert node["taste"][0].isupper() and node["taste"][1:] == node["taste"][1:].lower(), node["id"]
+        tastes.append(node["taste"])
+    assert len(tastes) == len(set(tastes))
+
+
 def test_louisiana_recipes_never_suggest_file_and_offer_thickeners():
     for nid in ("us_cajun", "us_creole"):
         p = prompts.system_prompt(prompts.DEFAULT_AUDIENCE, nid)

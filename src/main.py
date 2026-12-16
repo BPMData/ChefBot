@@ -848,6 +848,10 @@ class ChefBotApp:
         mini_map = self._cuisine_mini_map(node["id"])
         if mini_map is not None:
             lines.append(ft.Row([mini_map], alignment=ft.MainAxisAlignment.CENTER))
+        if node.get("taste"):
+            # Three words for what the food tastes like, e.g. "Tastes smoky, peppery, deep".
+            lines.append(ft.Text(f"Tastes {node['taste'].lower()}", size=14, weight=ft.FontWeight.W_600,
+                                 color=ft.Colors.PRIMARY))
         if node.get("subtitle"):
             lines.append(ft.Text(node["subtitle"], size=13.5, italic=True, color=ft.Colors.ON_SURFACE_VARIANT))
         if node.get("about"):

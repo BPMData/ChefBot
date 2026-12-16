@@ -252,7 +252,7 @@ test('picks a region by tapping the map itself', async ({ page }, info) => {
   if (info.project.name === 'phone') await canvas.tap({ position: point! });
   else {
     await canvas.hover({ position: point! });
-    await expect(page.locator('.globe-location')).toHaveText('Spanish');
+    await expect(page.locator('.globe-location')).toHaveText('Spanish · smoky, garlicky, fruity');
     await canvas.click({ position: point! });
   }
   await expect(page.getByRole('dialog', { name: 'Spanish' })).toBeVisible();

@@ -544,7 +544,14 @@ export default function Globe({
           {onLayer ? (leaveLabels[parent!] ?? label(parent!) + ' map') : label(layer!)}
         </button>
       )}
-      {hovered && <output className="globe-location">{label(hovered)}</output>}
+      {hovered && (
+        <output className="globe-location">
+          {label(hovered)}
+          {tree.nodes[hovered]?.taste && (
+            <span className="globe-taste"> · {tree.nodes[hovered].taste!.toLowerCase()}</span>
+          )}
+        </output>
+      )}
       {failed && (
         <p className="globe-message" role="status">
           The map couldn’t load. Choose by name below.

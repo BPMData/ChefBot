@@ -25,6 +25,7 @@
     "kind": "cuisine",
     "label": "Palestinian & Levant",
     "subtitle": "Sumac, olive oil, allspice, tahini",
+    "taste": "Tangy, herbal, warm",
     "about": "Centered on Palestine and the southern Levant along the eastern Mediterranean coast and the inland hills around Jerusalem, the West Bank and Gaza, this cuisine belongs to a wider food region shared with Jordan, Lebanon and Syria. Palestinian Arab village and city traditions, Ottoman-era exchange, trade and migration all shaped it; classic dishes include musakhan, maqluba, maftoul and mujaddara. Many foods are shared across the Levant, so these dishes should not automatically be described as uniquely Palestinian.",
     "prompt_name": "Palestinian and Levantine",
     "flavors": [
@@ -87,6 +88,7 @@
     "kind": "cuisine",
     "label": "Persian",
     "subtitle": "Herbs, saffron, dried lime, sour fruit",
+    "taste": "Sour, fragrant, herbal",
     "about": "Persian cooking developed across the Iranian plateau between the Caspian Sea and Persian Gulf, divided by the Alborz and Zagros mountain ranges and containing sharply different climates. Persian-speaking court and urban traditions interacted for centuries with Iran's many regional peoples and with trade routes linking Central Asia, the Caucasus, Mesopotamia and the Indian Ocean. Representative dishes include ghormeh sabzi, fesenjan, chelow kabab and tahchin.",
     "prompt_name": "Persian",
     "flavors": [
@@ -149,6 +151,7 @@
     "kind": "cuisine",
     "label": "Turkish",
     "subtitle": "Pul biber, yogurt, sumac, herbs",
+    "taste": "Smoky, tangy, peppery",
     "about": "Turkish cuisine spans Anatolia between the Black Sea, Aegean and Mediterranean and includes Istanbul at the Bosporus, with major regional differences from the southeast to the Aegean coast. It was shaped by Anatolian foodways, Turkic migrations, Seljuk and Ottoman kitchens, and long interaction with Balkan, Caucasian, Mediterranean and Middle Eastern communities. Representative dishes include mantı, dolma and sarma, kebabs, börek and olive-oil vegetable dishes.",
     "prompt_name": "Turkish",
     "flavors": [
@@ -212,6 +215,7 @@
     "kind": "cuisine",
     "label": "Yemeni",
     "subtitle": "Hawaij, fenugreek foam, zhoug, flatbreads",
+    "taste": "Warm, peppery, herbal",
     "about": "Yemeni home cooking spans the terraced western highlands around Sana'a, the hot Red Sea coastal plain of Tihama, the southern port of Aden, and the eastern desert wadis of Hadhramaut. Summer monsoon rains and ancient mountain terraces sustained sorghum, millet, wheat, and coffee, while Red Sea and Indian Ocean trade connected Yemen with India, East Africa, and Southeast Asia alongside centuries of Jewish and Ottoman exchange. Everyday meals center on warm spice blends, clay-oven or skillet flatbreads, whipped fenugreek, chili-herb pastes, smoked clarified butter, and honey, with representative dishes including saltah, fahsa, mandi, and zhurbian.",
     "prompt_name": "Yemeni",
     "flavors": [
@@ -274,6 +278,7 @@
     "kind": "cuisine",
     "label": "Iraqi",
     "subtitle": "Dried lime, tamarind, baharat, date syrup",
+    "taste": "Sour, sweet, warm",
     "about": "Spanning the Tigris and Euphrates river plains from Baghdad down to the Shatt al-Arab marshes and Basra near the Persian Gulf, and rising north toward Mosul and the Zagros mountains of Iraqi Kurdistan, Iraqi home cooking is shaped by fertile riverbeds, northern highlands, and date-palm groves. Rooted in ancient Mesopotamian foodways and medieval Abbasid Baghdad, it reflects centuries of Arab, Kurdish, Turkmen, Assyrian, Iraqi Jewish, Ottoman, Persian, and Indian Ocean trade influences, balancing warm spice blends against pronounced sour and sweet-sour accents. Representative dishes include wood-roasted Tigris carp (masgouf), sweet-and-sour mixed-vegetable dolma, filled cracked-wheat or rice kubba, slow-roasted lamb and rice quzi, and layered eggplant casserole tepsi baytinijan.",
     "prompt_name": "Iraqi",
     "flavors": [

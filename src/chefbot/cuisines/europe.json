@@ -85,6 +85,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Garlic, basil, red sauce, cheese",
+    "taste": "Garlicky, savory, fresh",
     "about": "The internationally recognized image of Italian food rather than one region: pizzerias, trattorias abroad, tourism and restaurant culture made pasta, tomato sauce, garlic, basil, olive oil and grated cheese global symbols of Italy. It keeps to dishes known all over the country and abroad, without the detail of a regional kitchen; for the red-sauce cooking of New York, New Jersey and Connecticut, choose Italian-American. Representative dishes are lasagna, spaghetti with tomato and basil, margherita pizza and cream-style fettuccine Alfredo, an export form.",
     "prompt_name": "Italian",
     "flavors": [
@@ -139,6 +140,7 @@
     "kind": "cuisine",
     "label": "Northern Italy",
     "subtitle": "Butter, risotto, polenta, sage, cheeses",
+    "taste": "Buttery, creamy, mellow",
     "about": "Northern Italy stretches from the Alps through Piedmont, Lombardy, Veneto, Trentino-Alto Adige, Friuli-Venezia Giulia, Liguria and the Po Valley around cities such as Turin, Milan, Bologna, Venice and Genoa. Alpine agriculture, the rice-growing Po plain, Adriatic trade and long Austrian, French and Central European contacts shaped a cuisine with more butter, cheese, rice and polenta than the southern stereotype of Italian food suggests. Representative dishes include risotto alla milanese, bagna càuda, polenta concia and bollito misto.",
     "prompt_name": "Northern Italian",
     "flavors": [
@@ -197,6 +199,7 @@
     "kind": "cuisine",
     "label": "Roman & Central",
     "subtitle": "Guanciale, pecorino, pepper, truffles, offal",
+    "taste": "Peppery, salty, sharp",
     "about": "Spanning Lazio and Rome westward from the Tyrrhenian coast across the Apennine spine through Umbria, Abruzzo, and Marche to the Adriatic Sea, this cuisine links urban working-class Rome with rugged mountain shepherd pastures and oak truffle forests. Shaped by papal courts, Rome's historic Testaccio slaughterhouse workers and ancient Jewish Ghetto, Umbrian pork butchers (norcini), and Abruzzese sheep transhumance, it favors bold animal fats, sharp aged sheep's-milk pecorino, offal, mountain legumes, and restrained minimalist sauces rather than northern butter or southern citrus. Representative dishes include the four Roman pastas (cacio e pepe, gricia, amatriciana, carbonara), carciofi alla giudia, coda alla vaccinara, Umbrian truffle pasta, Abruzzese arrosticini, and Marche's vincisgrassi.",
     "prompt_name": "Roman and Central Italian",
     "flavors": [
@@ -259,6 +262,7 @@
     "kind": "cuisine",
     "label": "Southern & Sicilian",
     "subtitle": "Olive oil, tomato, oregano, capers",
+    "taste": "Bright, briny, sweet",
     "about": "This node covers the Mediterranean-facing south of the Italian peninsula and Sicily, from Naples and Puglia through Calabria and across the Strait of Messina to Palermo and Catania. Greek settlement, Arab and Norman Sicily, Spanish rule, maritime trade and peasant agriculture left a cuisine rich in olive oil, vegetables, durum-wheat pasta, seafood, preserved fish, chile and sweet-sour combinations. Representative dishes include pizza napoletana, orecchiette con cime di rapa, pasta con le sarde and caponata.",
     "prompt_name": "Southern Italian and Sicilian",
     "flavors": [
@@ -317,6 +321,7 @@
     "kind": "cuisine",
     "label": "French",
     "subtitle": "Stocks, herbs, butter, wine, mustard",
+    "taste": "Buttery, herbal, winey",
     "about": "France stretches from Atlantic and Channel coasts through river valleys and agricultural plains to the Alps, Pyrenees and Mediterranean Provence, with Paris historically central to restaurant and haute-cuisine culture. Court cuisine, regional peasant cooking, wine culture, colonial trade and chefs such as Carême and Escoffier shaped a cuisine that ranges from butter-and-cream Normandy to olive-oil-rich Provence. Representative dishes include boeuf bourguignon, coq au vin, ratatouille and quiche Lorraine.",
     "prompt_name": "French",
     "flavors": [
@@ -375,6 +380,7 @@
     "kind": "cuisine",
     "label": "Spanish",
     "subtitle": "Olive oil, garlic, paprika, saffron",
+    "taste": "Smoky, garlicky, fruity",
     "about": "Spain occupies most of the Iberian Peninsula, with Atlantic and Mediterranean coasts, dry central plateaus and distinct regions including Galicia, the Basque Country, Catalonia, Valencia, Andalusia and the islands. Roman, Islamic, Jewish and Christian foodways, Atlantic and Mediterranean trade and the Columbian exchange shaped a highly regional cuisine centered on olive oil, vegetables, seafood, pork, legumes, rice and preserved foods. Representative dishes include paella valenciana, tortilla española, gazpacho and cocido.",
     "prompt_name": "Spanish",
     "flavors": [
@@ -432,6 +438,7 @@
     "kind": "cuisine",
     "label": "Greek",
     "subtitle": "Olive oil, lemon, oregano, herbs",
+    "taste": "Lemony, herbal, salty",
     "about": "Greece combines a mountainous Balkan mainland with long Aegean and Ionian coastlines and hundreds of inhabited islands, so local food varies markedly between pastoral interiors, ports and islands. Ancient Greek and Byzantine continuities mixed with Venetian, Ottoman and wider eastern Mediterranean exchange, while Orthodox fasting traditions encouraged extensive vegetable, legume and olive-oil cookery. Representative dishes include horiatiki salad, souvlaki, moussaka and gemista.",
     "prompt_name": "Greek",
     "flavors": [
@@ -491,6 +498,7 @@
     "kind": "cuisine",
     "label": "German",
     "subtitle": "Mustard, caraway, vinegar, marjoram",
+    "taste": "Sour, savory, hearty",
     "about": "Stretching from the North and Baltic coasts across the Rhine, Elbe, and Danube basins to the Bavarian Alps, German cooking splits noticeably between northern maritime sweet-sour traditions and southern Alpine pork-and-dumpling kitchens. Shaped by Hanseatic trade, regional principalities, wartime rationing, and postwar migration, home cooks favor slow-braised meats, fermented cabbage, dense rye loaves, and regional sausages over heavy spicing. Representative dishes include Sauerbraten (vinegar-marinated pot roast), Schweinshaxe mit Semmelknödeln (roast pork knuckle with bread dumplings), Labskaus (northern cured-beef and potato hash), and Käsespätzle (Swabian cheese noodles).",
     "prompt_name": "German",
     "flavors": [
@@ -547,6 +555,7 @@
     "kind": "cuisine",
     "label": "Austrian",
     "subtitle": "Chives, horseradish, caraway, marjoram",
+    "taste": "Mild, buttery, sharp",
     "about": "Centered along the Danube valley and the eastern Alps around Vienna, Graz, and Salzburg, Austrian cooking pairs Alpine dairy farming with the multi-ethnic kitchens of the former Habsburg Empire. Centuries of exchange across Bohemia, Hungary, northern Italy, and the Balkans shaped a tradition equally devoted to delicate simmered beef broths, crisp fried cutlets, and sweet pastry-shop main courses (Mehlspeisen). Representative dishes include Tafelspitz (simmered beef with chive and apple-horseradish sauces), Wiener Schnitzel (breaded veal cutlet), Kaiserschmarrn (caramelized shredded pancake), and Wiener Saftgulasch (onion-braised beef).",
     "prompt_name": "Austrian",
     "flavors": [
@@ -601,6 +610,7 @@
     "kind": "cuisine",
     "label": "Hungarian",
     "subtitle": "Sweet paprika, onion, caraway, garlic",
+    "taste": "Rich, peppery, sweet",
     "about": "Anchored by the fertile Carpathian Basin along the Danube and Tisza rivers, Hungarian cooking marries pastoral steppe soup-making with Ottoman, Balkan, and Habsburg traditions around Budapest and the Great Plain (Alföld). Its unmistakable flavor base starts with onions softened slowly in pork lard and bloomed off-heat with sweet noble paprika (édesnemes), often finished with tart tejföl sour cream or pale wax peppers. Representative dishes include Gulyásleves (caraway-scented beef and potato soup), Csirkepaprikás (paprika chicken in sour cream sauce), Halászlé (fiery river-fish soup), and Töltött káposzta (stuffed sour cabbage).",
     "prompt_name": "Hungarian",
     "flavors": [
@@ -656,6 +666,7 @@
     "kind": "cuisine",
     "label": "Polish",
     "subtitle": "Dill, sour rye, marjoram, allspice",
+    "taste": "Sour, smoky, earthy",
     "about": "Across the Baltic lowlands and the Vistula basin down to the Tatra peaks, Polish cooking pairs woodland mushroom foraging and pork curing with deep lactic fermentation. Shaped by the Polish-Lithuanian Commonwealth's centuries of Ashkenazi Jewish, Ruthenian, German, and Habsburg exchange, everyday meals center on sour soups, boiled dumplings, and braised cabbage rather than hot spice. Representative dishes include Żurek (fermented sour rye soup), Pierogi ruskie (potato-and-farmer-cheese dumplings), Bigos (slow-simmered sauerkraut and meat stew), and Gołąbki (stuffed cabbage rolls).",
     "prompt_name": "Polish",
     "flavors": [
@@ -712,6 +723,7 @@
     "kind": "cuisine",
     "label": "Czech",
     "subtitle": "Caraway, marjoram, garlic, tart sauces",
+    "taste": "Savory, tangy, rich",
     "about": "Ringed by forested mountains across Bohemia, Moravia, and Silesia, Czech cooking matured in Prague's bourgeois kitchens and rural pubs alongside close Austrian and Bavarian ties. While sharing Habsburg schnitzels, pastries, and steamed bread dumplings with Vienna, Czech kitchens stand out through velvety sweet-sour root-vegetable sauces (omáčky), heavy caraway and garlic, and beer-braised pork. Representative dishes include Svíčková na smetaně (braised beef in tart root-vegetable cream sauce with bread dumplings), Vepřo knedlo zelo (caraway roast pork, dumplings, and braised cabbage), Bramboračka (garlic-marjoram mushroom soup), and Kulajda (dill-mushroom cream soup).",
     "prompt_name": "Czech",
     "flavors": [
@@ -769,6 +781,7 @@
     "kind": "cuisine",
     "label": "Russian",
     "subtitle": "Dill, sourness, horseradish, pickles, rye",
+    "taste": "Sour, briny, sharp",
     "about": "Russian cuisine developed across an enormous northern Eurasian territory, but this node is best anchored in the historic cooking of European Russia around Moscow, the Volga and northern river systems rather than pretending every cuisine of the Russian Federation is one tradition. Climate, Orthodox fasting, grain agriculture, river fisheries, forest mushrooms and berries, imperial trade and later urban French influence shaped a cuisine rich in soups, porridges, pies, fermentation and oven cooking. Representative dishes include shchi, pelmeni, blini and buckwheat kasha.",
     "prompt_name": "Russian",
     "flavors": [
@@ -827,6 +840,7 @@
     "kind": "cuisine",
     "label": "Portuguese",
     "subtitle": "Cilantro, garlic, bay, olive oil",
+    "taste": "Garlicky, briny, herbal",
     "about": "Facing the Atlantic from green northern Minho valleys to Lisbon's Tagus estuary and the cork plains of Alentejo, Portugal pairs abundant coastal seafood with rustic pork-and-bread cooking. Shaped by Roman olive culture, Moorish citrus and cilantro (coentros), and maritime routes to Brazil, Goa, and Africa, its dishes balance gentle onion-garlic-bay refogado bases with fresh herbs and warm colonial spices. Representative dishes include Bacalhau à Brás (salt cod with crisp matchstick potatoes and eggs), Caldo verde (kale and chouriço potato soup), Carne de porco à Alentejana (wine-marinated pork with clams), and Cozido à Portuguesa (boiled meat and vegetable feast).",
     "prompt_name": "Portuguese",
     "flavors": [
@@ -881,6 +895,7 @@
     "kind": "cuisine",
     "label": "British",
     "subtitle": "Mustard, malt vinegar, sage, parsley",
+    "taste": "Mild, savory, sharp",
     "about": "Across England, Scotland, and Wales, British cooking combines rich lowland cattle pastures, upland sheep grazing, and cold North Atlantic fisheries with centuries of maritime spice trade. While English Sunday roasts, suet puddings, and savory pies form the common core, Scottish cooking stands out for oats, game, and smoked haddock (Cullen skink), and Welsh cooking highlights hill lamb, leeks (cawl), iron-griddle baking, and coastal laverbread. Representative dishes include Roast beef with Yorkshire pudding, Steak and kidney pie, Cullen skink (smoked haddock and potato soup), and Welsh cawl (lamb and leek broth).",
     "prompt_name": "British",
     "flavors": [
@@ -938,6 +953,7 @@
     "kind": "cuisine",
     "label": "Irish",
     "subtitle": "Butter, parsley, thyme, malt vinegar",
+    "taste": "Buttery, mild, earthy",
     "about": "On Europe's temperate Atlantic rim, Ireland's emerald pastures and wild coasts built a cooking tradition anchored by grass-fed dairy, oats, potatoes, cured pork, and sea vegetables. Although food historians debate how separate early modern Irish cooking was from rural British fare, Ireland's reliance on buttermilk-and-soda griddle baking, cultured butter, coastal dulse and carrageen, and unsmoked boiling bacon defines a distinct everyday repertoire. Representative dishes include Irish stew (unbrowned lamb or mutton simmered with potatoes, onions, and parsley), Colcannon (buttered mashed potatoes with kale or cabbage), Dublin coddle (layered sausage-and-bacon stew), and Traditional soda bread.",
     "prompt_name": "Irish",
     "flavors": [
@@ -993,6 +1009,7 @@
     "kind": "cuisine",
     "label": "Nordic",
     "subtitle": "Dill, allspice, caraway, mustard",
+    "taste": "Fresh, sour, briny",
     "about": "Encompassing Denmark, Norway, Sweden, Finland, and Iceland across Atlantic fjords, Baltic archipelagos, and boreal forests, Nordic home cooking reflects centuries of preserving cold-water fish, dairy, and short-season harvests for long winters. Everyday domestic kitchens center on cured and pickled herring, dense rye loaves, warm-spiced meatballs, and creamy fish soups, a world apart from the foraged, restaurant-only avant-garde of the 2004 New Nordic Food Manifesto. Representative home dishes include Danish Smørrebrød (open-faced rye sandwiches), Swedish Köttbullar (allspice-seasoned meatballs with lingonberries), Norwegian Fårikål (peppercorn lamb and cabbage stew), and Finnish Lohikeitto (creamy salmon, potato, and dill soup).",
     "prompt_name": "Nordic",
     "flavors": [
@@ -1050,6 +1067,7 @@
     "kind": "cuisine",
     "label": "Georgian",
     "subtitle": "Walnuts, blue fenugreek, cilantro, sour plum",
+    "taste": "Nutty, herbal, tart",
     "about": "Wedged between the Greater Caucasus peaks and the Black Sea, Georgia sits at a Silk Road crossroads where Mediterranean, Anatolian, Persian, and steppe influences converge inside an ancient Orthodox qvevri winemaking culture. Unlike Russian, Turkish, or Persian tables, Georgian cooking builds its signature gravies and vegetable pastes from unheated walnut-and-garlic emulsions, tart wild plum sauces (tkemali), and mountains of fresh herbs laced with blue fenugreek and marigold. Representative dishes include Khachapuri (cheese-filled bread), Khinkali (spiced broth dumplings), Satsivi (chilled poultry in spiced walnut sauce), and Lobio (herb-and-walnut red bean stew).",
     "prompt_name": "Georgian",
     "flavors": [

@@ -22,6 +22,7 @@
     "kind": "cuisine",
     "label": "Australian",
     "subtitle": "Coastal seafood, bush herbs, multicultural pantry",
+    "taste": "Fresh, briny, citrusy",
     "about": "Spanning an island continent from tropical northern reefs and monsoon coasts to the temperate southern ocean, the Murray-Darling river basin, the Great Dividing Range, and coastal capitals like Sydney, Melbourne, Adelaide, and Perth, Australian home cooking draws heavily on abundant coastal seafood and pastoral produce. Built on more than 60,000 years of First Nations bush food traditions alongside British and Irish colonial baking, it was transformed after World War II by Greek and Italian immigration and from the 1970s onward by Chinese, Vietnamese, Thai, and Malaysian communities into a bright, produce-driven style pairing Mediterranean olive oil and herbs with Southeast Asian aromatics and subtle native botanicals. Representative everyday dishes include pan-seared barramundi or prawns with finger lime and Southeast Asian herbs, baked zucchini slice and roast lamb with rosemary, coconut laksa or quick stir-fries, and classic bakes such as ANZAC biscuits, lamingtons, and summer pavlova.",
     "prompt_name": "Australian",
     "flavors": [
@@ -91,6 +92,7 @@
     "kind": "cuisine",
     "label": "New Zealander",
     "subtitle": "Lamb, mussels, kūmara, hāngī, baking",
+    "taste": "Smoky, savory, fresh",
     "about": "Aotearoa New Zealand spans two mountainous main islands (the North Island, Te Ika-a-Māui, and the South Island, Te Waipounamu) plus Stewart Island (Rakiura), stretching from subtropical northern harbors and volcanic plateaus across braided glacial rivers and the Southern Alps around cities such as Auckland, Wellington, Christchurch, and Dunedin. Shaped first by East Polynesian ancestors of Māori in the 13th century, then by 19th-century British, Scottish, Irish, and Chinese settlers building pastoral sheep and dairy farms, and later by Pacific Island and Asian migrations, its foodways pair coastal seafood, pasture-raised lamb, kūmara, and orchard stone fruit with both indigenous earth-oven traditions and a deep culture of home baking. Representative dishes include Māori hāngī and pork-bone boil-up with pūhā, pan-fried whitebait fritters, steamed green-lipped mussels, Southland cheese rolls, and pavlova or ANZAC biscuits.",
     "prompt_name": "New Zealander",
     "flavors": [

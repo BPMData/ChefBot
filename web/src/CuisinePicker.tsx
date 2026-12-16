@@ -171,6 +171,7 @@ export function CuisineInfo({
           </p>
           <CuisineMap levelId={path[region - 1]?.id ?? 'world'} regionId={path[region].id} label={name} />
         </div>
+        {node.taste && <p className="cuisine-taste">Tastes {node.taste.toLowerCase()}</p>}
         {node.subtitle && <p className="cuisine-subtitle">{node.subtitle}</p>}
         {node.about && <p>{node.about}</p>}
         {(
