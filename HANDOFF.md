@@ -92,6 +92,13 @@ instances. The live review timing and hub link are still pending.
 - **Batch 4 (16 cuisines, 6th continent Oceania, 89 leaves total):** Researched and built `oceania` (`australian`, `new_zealander`), `central_west_india` (moved Rajasthan out of `north_india`), South America (`venezuelan`, `chilean`, `guianas`), Near East (`yemeni`, `iraqi`), Africa (`south_african`, `east_african`, `ghanaian`, `central_african`), and US (`us_native_american`, `us_pacific_northwest`, `us_great_lakes`, `us_appalachian`) with researched `pantry` defaults (`tools/cuisine_pantry.json`), full 3D globe + 2D map support (`src/chefbot/maps/oceania.json`, updated `globe.json`, `world.json`, `americas.json`, `near_east.json`, `africa.json`, `united_states.json`, `india.json`), and non-overlapping call-out chips. Raw research in `docs/research/results/raw/fourth_batch.md` and decisions in `docs/research/FINDINGS.md`.
 - **Favorites, saved search & "Try again":** Added backwards-compatible `favorite`, `access_count`, `last_accessed` fields and `toggle_favorite`/`record_access` methods (`src/chefbot/history.py`, preserving `updated` so Recents stays chronological), hierarchical Favorites folder & sorting (`src/chefbot/favorites.py`, `src/main.py`), Recents/Favorites search, live header/row star toggle, and one-tap `"Try again"` on the latest AI reply (guarded by `self.working`, keeping `kept_photos` safe, with rollback on failure). Note: rebuild Android APK and test on phone before relying on mobile background behavior.
 
+**Taste lines (2026-12-16, PR waiting for Bryan's review).** Every `cuisine` and `any` node has a `taste` of
+three words for what the food tastes like ("Smoky, peppery, deep"), kept in `tools/cuisine_tastes.json` and
+added by `tools/build_cuisine_data.py`. They show as "Tastes ..." on the info cards (Flet and web; the Flet map's
+region sheet uses the same card) and after the name in the web globe's hover readout. They're display only, not
+in the recipe prompt, which already has the flavors. The words are our own.
+`test_every_cuisine_has_a_distinct_three_word_taste` checks the format and that no two cuisines share one.
+
 **Pantry defaults: built (2026-11-15, waiting for Bryan's review).** Researched the 28 remaining cuisines and
 spot-checked all 73 in `tools/cuisine_pantry.json` (`docs/research/results/raw/pantry_defaults.md`, run note in
 `docs/research/FINDINGS.md`). `tools/build_cuisine_data.py` adds `pantry` to every `cuisine` and `any` node and

@@ -31,6 +31,7 @@
     "kind": "cuisine",
     "label": "Moroccan",
     "subtitle": "Tagines, couscous, chermoula, preserved lemon",
+    "taste": "Warm, sweet, fragrant",
     "about": "This node should represent Morocco specifically, on the Atlantic and Mediterranean edges of northwest Africa between the Rif, Atlas Mountains and Sahara, rather than a generic North African blend. Amazigh, Arab, Andalusi, Jewish, sub-Saharan African and Mediterranean histories all shaped a cuisine built around balanced spices, slow-cooked tagines, steamed couscous, preserved foods and herb-rich marinades. Representative dishes include couscous with vegetables, chicken tagine with preserved lemon and olives, harira and pastilla.",
     "prompt_name": "Moroccan",
     "flavors": [
@@ -90,6 +91,7 @@
     "kind": "cuisine",
     "label": "Tunisian",
     "subtitle": "Harissa, caraway, olive oil, couscous",
+    "taste": "Hot, garlicky, earthy",
     "about": "On the Mediterranean coast between Algeria and Libya, Tunisia stretches from Cap Bon and Tunis to the inland steppes and Sahara. Amazigh, Arab, Andalusi, Ottoman and Mediterranean contacts shaped dishes that often feature olive oil, chili, grain dishes and seafood, with substantial regional variation. Representative dishes include fish couscous, lablabi, brik and kamounia.",
     "prompt_name": "Tunisian",
     "flavors": [
@@ -146,6 +148,7 @@
     "kind": "cuisine",
     "label": "Algerian",
     "subtitle": "Dersa, frik, rechta, cinnamon",
+    "taste": "Warm, peppery, tangy",
     "about": "Algeria extends from Mediterranean cities such as Algiers, Oran and Constantine across the Atlas Mountains to the Sahara. Amazigh, Arab, Andalusi, Ottoman and later French influences shaped diverse regional traditions, including aromatic white sauces and chili-garlic red sauces. Representative dishes include rechta, chorba frik, chtitha djaj and couscous.",
     "prompt_name": "Algerian",
     "flavors": [
@@ -203,6 +206,7 @@
     "kind": "cuisine",
     "label": "Ethiopian",
     "subtitle": "Injera, berbere, wot, spiced butter",
+    "taste": "Spicy, buttery, sour",
     "about": "Ethiopia spans highlands around Addis Ababa and the northern plateau, the Rift Valley and hotter eastern and southern regions, so its food is highly regional. Highland Christian fasting practice, Muslim food traditions, indigenous crops and centuries of Red Sea and inland trade all contribute to a cuisine of fermented flatbreads, legumes, long-cooked onion stews, aromatic chile blends and spiced butter. Representative dishes include doro wot, misir wot, siga tibs and injera with vegetable and pulse dishes.",
     "prompt_name": "Ethiopian",
     "flavors": [
@@ -258,6 +262,7 @@
     "kind": "cuisine",
     "label": "Egyptian",
     "subtitle": "Ful, ta'ameya, molokhia, cumin, garlic",
+    "taste": "Earthy, garlicky, tangy",
     "about": "Egyptian cooking follows the Nile Valley and Delta from Upper Egypt to Cairo, Alexandria and the Mediterranean coast, with additional traditions in oases and desert communities. Ancient agricultural continuity, Coptic and Islamic traditions, Ottoman rule and Mediterranean migration all contributed to a cuisine especially rich in breads, legumes, vegetables, garlic, cumin and coriander. Representative dishes include ful medames, fava-bean ta'ameya, molokhia and koshari.",
     "prompt_name": "Egyptian",
     "flavors": [
@@ -317,6 +322,7 @@
     "kind": "cuisine",
     "label": "Nigerian",
     "subtitle": "Peppers, fermented beans, soups, smoke",
+    "taste": "Hot, smoky, pungent",
     "about": "Nigeria stretches from the Atlantic mangrove and Niger Delta coast through humid forest zones to the savanna and Sahel, with Lagos, the Yoruba southwest, Igbo southeast and Hausa-speaking north representing only part of its culinary diversity. Hundreds of ethnic communities, long-distance West African trade, Atlantic exchange and British colonial history created many distinct soup, stew, grain, tuber, bean and grilled-food traditions rather than one uniform national pantry. Representative dishes include jollof rice, egusi soup, pepper soup and suya.",
     "prompt_name": "Nigerian",
     "flavors": [
@@ -373,6 +379,7 @@
     "kind": "cuisine",
     "label": "Senegalese",
     "subtitle": "Rice, fish, onion, peanut, fermentation",
+    "taste": "Tangy, oniony, savory",
     "about": "Senegal faces the Atlantic at Africa's westernmost bulge, with Dakar on the Cap-Vert peninsula, Saint-Louis near the Senegal River and Casamance south of The Gambia. Wolof, Lebou, Serer, Fulani, Mandinka, Jola and other communities, Atlantic trade, Islam and French colonial commerce all shaped a cuisine famous for deeply seasoned rice, fish, onion sauces, peanuts and fermented condiments. Representative dishes include ceebu jën, yassa, mafé and soupou kandia.",
     "prompt_name": "Senegalese",
     "flavors": [
@@ -431,6 +438,7 @@
     "kind": "cuisine",
     "label": "South African",
     "subtitle": "Pap, braai, Cape Malay, Durban curry",
+    "taste": "Smoky, warm, sweet",
     "about": "Stretching from the Atlantic and Indian Ocean coasts around Cape Town and Durban across the Drakensberg escarpment to the Highveld around Johannesburg and the Orange and Limpopo river basins, South Africa encompasses distinct coastal, mountain, and interior foodways. Indigenous Xhosa, Zulu, and Sotho-Tswana grain-and-greens cooking met 17th-century Dutch settlement, enslaved and exiled Southeast Asian and Indian cooks at the Cape, and 19th-century Indian indentured laborers in KwaZulu-Natal, producing a multi-tradition cuisine spanning wood-fired grilled meats, slow-simmered maize and bean dishes, sweet-sour Cape stews, and fiery coastal curries. Representative dishes include umngqusho (samp and sugar beans), Cape Malay bobotie, potjiekos and braai boerewors, and Durban curry served in a hollowed-out bunny chow loaf.",
     "prompt_name": "South African",
     "flavors": [
@@ -496,6 +504,7 @@
     "kind": "cuisine",
     "label": "East African",
     "subtitle": "Ugali, nyama choma, tamarind, coconut pilau",
+    "taste": "Fragrant, warm, creamy",
     "about": "Kenya and Tanzania span the Indian Ocean coast—including Mombasa, Lamu, Dar es Salaam and the Zanzibar archipelago—and rise inland past Mount Kilimanjaro and Mount Kenya to the Great Rift Valley, Nairobi and Lake Victoria. Bantu, Nilotic and Cushitic farming and pastoralist communities, centuries of Indian Ocean dhow trade with Omani Arab, Persian and South Asian merchants, and Columbian Exchange crops shaped distinct coastal and highland cooking traditions. Inland kitchens often pair mild maize staples, braised leafy greens, legumes and charcoal-roasted meat with fresh relishes, while Swahili coastal dishes frequently layer fresh coconut milk, tamarind and warm whole spices; representative dishes include ugali with sukuma wiki, nyama choma, githeri and Swahili coconut-cardamom pilau.",
     "prompt_name": "East African",
     "flavors": [
@@ -558,6 +567,7 @@
     "kind": "cuisine",
     "label": "Ghanaian",
     "subtitle": "Banku, shito, groundnut, smoked fish",
+    "taste": "Hot, smoky, nutty",
     "about": "Ghana stretches from the Gulf of Guinea coast around Accra and the Volta River basin through humid forest zones around Kumasi to the drier northern savanna around Tamale. Akan, Ga-Dangme, Ewe, Mole-Dagbani, and other communities, alongside trans-Saharan commerce and the Atlantic exchange that brought maize, cassava, tomatoes, chiles, and peanuts, shaped a cooking tradition built on fermented or pounded starchy staples paired with richly layered soups, tomato stews, and pungent condiments. Representative dishes include banku with grilled tilapia and pepper sauces, fufu with groundnut or palm nut soup, waakye, and Ghanaian jollof rice.",
     "prompt_name": "Ghanaian",
     "flavors": [
@@ -617,6 +627,7 @@
     "kind": "cuisine",
     "label": "Central African",
     "subtitle": "Palm butter, cassava leaves, njangsang",
+    "taste": "Rich, earthy, peppery",
     "about": "Stretching from Cameroon's volcanic highlands and Atlantic coast across Gabon's equatorial rainforests to the vast Congo River basin and cities such as Douala, Libreville, Brazzaville, and Kinshasa, Central African cooking is anchored in forest, river, and coastal ecologies. Bantu-speaking and forest-dwelling communities built traditions around palm oil, wild forest seeds, river fish, and plantains, later reshaped by Portuguese and transatlantic introductions of cassava, peanuts, and chiles alongside French and Belgian urban influences into slow-simmered stews, pounded greens, and leaf-wrapped steamed dishes. Representative dishes include pondu (or saka-saka), poulet moambe (or nyembwe), Cameroonian ndolé, and fish liboké served with fufu or chikwangue.",
     "prompt_name": "Central African",
     "flavors": [

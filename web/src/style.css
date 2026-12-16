@@ -992,10 +992,17 @@ dialog::backdrop {
   stroke: var(--accent);
   stroke-width: 1.3;
 }
+.cuisine-info .cuisine-taste,
 .cuisine-info .cuisine-subtitle {
   color: var(--accent);
   margin: 0.85rem 0 0.4rem;
   font-weight: 600;
+}
+.cuisine-info .cuisine-taste + .cuisine-subtitle {
+  color: var(--muted);
+  margin-top: -0.2rem;
+  font-style: italic;
+  font-weight: 400;
 }
 .info-scroll section {
   padding-top: 0.75rem;

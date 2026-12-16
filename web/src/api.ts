@@ -15,6 +15,7 @@ export type Cuisine = {
   kind: string;
   children?: string[];
   subtitle?: string;
+  taste?: string;
   about?: string;
   prompt_name?: string;
   flavors?: string[];

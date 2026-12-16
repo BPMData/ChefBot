@@ -83,6 +83,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Burgers, barbecue, fried chicken",
+    "taste": "Salty, smoky, rich",
     "about": "Outside the United States, 'American food' is often pictured through nationally exported restaurant and media forms rather than regional home cooking: burgers, hot dogs, pizza, barbecue, fried chicken, steaks and diner-style comfort food. That image grew alongside mass production, fast-food systems and postwar restaurant culture, but it is a cliché of a much more diverse country. Representative export-image dishes include hamburgers, hot dogs, barbecue ribs and fried chicken.",
     "prompt_name": "American",
     "flavors": [
@@ -134,6 +135,7 @@
     "kind": "cuisine",
     "label": "New Mexican",
     "subtitle": "Red and green chile, blue corn",
+    "taste": "Earthy, smoky, fiery",
     "about": "Centered along the high-desert Rio Grande corridor and Sangre de Cristo foothills, from Hatch and Las Cruces in southern New Mexico through Albuquerque, Santa Fe, and Chimayó in the north, New Mexican cuisine grew out of Pueblo, Navajo, and Apache farming fused with 16th–17th-century Spanish colonial traditions in long isolation from central Mexico, later absorbing ranching and Route 66 diner culture. Its cooking revolves around clean, un-smoked sauces made from flame-roasted green or sun-dried red New Mexico Capsicum annuum chiles, paired with pinto beans, blue corn, and wheat-flour tortillas or sopapillas. Representative dishes include carne adovada, stacked red/green/'Christmas' enchiladas, green chile stew, and posole.",
     "prompt_name": "New Mexican",
     "flavors": [
@@ -191,6 +193,7 @@
     "kind": "cuisine",
     "label": "Hawaiian & Local",
     "subtitle": "Shoyu, poke, kālua, local plates",
+    "taste": "Sweet, salty, briny",
     "about": "Across the Hawaiian islands, culinary life spans two distinct layers: contemporary Hawaii island 'local food' forged in 19th- and 20th-century plantation camps and diners, and Indigenous Native Hawaiian (Kānaka ʻŌiwi) foodways built on taro (kalo), sweet potato, breadfruit, reef fish, and imu earth-oven roasting. ChefBot defaults to everyday Hawaii local food (blending Native Hawaiian staples with Japanese, Chinese, Filipino, Korean, and Portuguese influences alongside island pantry classics) while clearly naming Native Hawaiian dishes when making Indigenous heritage food. Representative dishes include shoyu or ʻinamona poke, kālua pork, laulau, loco moco, saimin, and two-scoop rice-and-mac-salad plate lunches.",
     "prompt_name": "Hawaiian & Local",
     "flavors": [
@@ -278,6 +281,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Three Sisters, wild rice, salmon, bison",
+    "taste": "Earthy, smoky, nutty",
     "about": "Native American cooking is the food of hundreds of sovereign nations across seven broad regions, many of them farming the Three Sisters of corn, beans and squash. In the Northeast and Great Lakes, Haudenosaunee cooks hull white corn with hardwood ash for soup, and the Anishinaabe harvest manoomin (wild rice) and boil maple sap into sugar. In the Southeast, the Cherokee, Muscogee, Choctaw and Chickasaw make hominy, sofke and hickory-nut kanuchi. Plains nations such as the Lakota dry bison and pound it with fat into wasna, while Mandan, Hidatsa and Arikara villages farmed corn. In the Southwest, Pueblo, Diné and O'odham cooks grow blue corn and tepary beans and gather mesquite and cholla buds. Great Basin peoples such as the Paiute, Shoshone, Ute and Washoe gather pine nuts and seeds and hunt rabbits. Pacific nations roast salmon on cedar skewers, pit-bake camas and leach acorns into soup, and Alaska Native peoples dry salmon and dip it in seal oil. Chile, wheat and sheep came in the Spanish era, and frybread from rations issued after the 1864 Navajo Long Walk.",
     "prompt_name": "Native American",
     "flavors": [
@@ -355,6 +359,7 @@
     "kind": "cuisine",
     "label": "Native Northeast",
     "subtitle": "Corn, wild rice, maple, fish, shellfish",
+    "taste": "Earthy, sweet, smoky",
     "about": "Covering the Atlantic coast from Maine to Virginia and inland through the Great Lakes to Minnesota, this is the cooking of the Wabanaki nations, the Haudenosaunee (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora), the Wampanoag, Narragansett, Mashantucket and Eastern Pequot, Mohegan, Lenape and other Algonquian coastal nations, and the Anishinaabe (Ojibwe, Odawa, Potawatomi), Menominee and Ho-Chunk of the Great Lakes. Farmers grew the Three Sisters: Haudenosaunee white flour corn hulled with hardwood ash, and southern New England flint corn parched and pounded into a travel meal the Mohegan call yokeag. Lake peoples harvested manoomin (wild rice) by canoe, maple sap was boiled into sugar each spring, and coastal nations smoked and dried fish, clams and oysters. Representative dishes include Haudenosaunee hulled-corn soup and boiled corn bread with beans, nasaump (corn porridge) and succotash of corn and beans, Anishinaabe wild rice with maple and berries, and smoked lake fish, with Green Corn feasts each late summer.",
     "prompt_name": "Northeastern and Great Lakes Native American",
     "flavors": [
@@ -427,6 +432,7 @@
     "kind": "cuisine",
     "label": "Native Southeast",
     "subtitle": "Hominy, sofke, hickory, bean bread",
+    "taste": "Nutty, earthy, mellow",
     "about": "Spanning the Southern Appalachians, the Piedmont, the Gulf coast and Florida, this is the cooking of the Cherokee, Muscogee, Choctaw, Chickasaw, Seminole, Miccosukee, Catawba, Caddo and many other nations. After the 1830s removals much of it continues in Oklahoma, and it is also kept in the homelands by the Eastern Band of Cherokee Indians, the Mississippi Band of Choctaw Indians and the Seminole and Miccosukee tribes of Florida. Towns farmed corn, beans and squash and boiled corn with wood-ash lye into hominy, the base of grits, pashofa and sofke. Forests gave hickory nuts, chestnuts, walnuts, persimmons, pawpaws, wild grapes and greens such as sochan, and rivers and coasts gave fish, turtle and shellfish. Representative dishes include Mvskoke sofke (osafke), Cherokee kanuchi and bean bread boiled in corn blades, Choctaw banaha, Chickasaw pashofa (Choctaw tanchi labona), grape dumplings, and Seminole sofkee and swamp cabbage (taal-holelke).",
     "prompt_name": "Southeastern Native American",
     "flavors": [
@@ -496,6 +502,7 @@
     "kind": "cuisine",
     "label": "Native Plains",
     "subtitle": "Bison, prairie turnip, chokecherry, corn",
+    "taste": "Gamey, tart, lean",
     "about": "From the Dakotas and Montana south through Nebraska, Kansas, western Oklahoma and the Texas plains, Plains foodways joined bison hunting with river-valley farming. Hunting nations include the Lakota, Dakota, Nakoda (Assiniboine), Cheyenne, Arapaho, Apsáalooke (Crow), Blackfeet, Comanche (Nʉmʉnʉʉ) and Kiowa; several reached the Plains, and took up mounted hunting, only in the 1700s. The Mandan, Hidatsa and Arikara (Sahnish), Pawnee, Omaha and Ponca grew corn, beans, squash and sunflowers in earth-lodge villages, while the Osage and Wichita farmed farther south. Many nations now in Oklahoma, including the Pawnee, Ponca, Osage and Southern Cheyenne and Arapaho, were moved there from elsewhere. Bison was eaten fresh or sliced thin and dried; Lakota cooks pound dried meat with fat into wasna (pemmican to outsiders), and also make wasna from corn and tinpsila (prairie turnip). Chokecherries, buffalo berries and wild plums were dried for winter. Representative dishes include wasna, wóžapi (Lakota chokecherry sauce), dried-corn and bean stews, and bison soups.",
     "prompt_name": "Great Plains Native American",
     "flavors": [
@@ -556,6 +563,7 @@
     "kind": "cuisine",
     "label": "Native Southwest",
     "subtitle": "Blue corn, tepary beans, piñon, chile",
+    "taste": "Earthy, roasted, spicy",
     "about": "Centered on Arizona and New Mexico and reaching into southern Colorado and Utah, this is the cooking of the Pueblo nations (Hopi, Zuni, Acoma, Laguna and the Rio Grande pueblos), the Diné (Navajo), the Apache nations, the Tohono O'odham, Akimel O'odham and Piipaash of the Sonoran Desert, Yuman peoples such as the Havasupai, Hualapai and Yavapai. Southern Paiute and Ute neighbors on its northern edge share many foods with the Great Basin. Farmers bred blue corn, tepary beans and squash for little rain. Cooks stir culinary ash (juniper for Diné cooks, often four-wing saltbush for Hopi cooks) into blue corn, turning it a brighter blue and adding calcium. The O'odham harvest saguaro fruit, cholla buds and mesquite pods, and Apache families pit-roast mescal (agave) hearts. Chile, wheat, hornos and sheep came in the Spanish era and are now deeply rooted. Dishes include Hopi piki, Diné tóshchíín (blue corn mush) and nitsidigo'i' (kneel-down bread), Pueblo posole and chicos, O'odham tepary beans and cholla buds, and Diné mutton stew.",
     "prompt_name": "Southwestern Native American",
     "flavors": [
@@ -620,6 +628,7 @@
     "kind": "cuisine",
     "label": "Native Great Basin",
     "subtitle": "Pine nuts, seeds, rabbit, lake fish",
+    "taste": "Nutty, toasty, gamey",
     "about": "Centered on Nevada and Utah, the Great Basin reaches into western Colorado, southern Idaho, southeastern Oregon, eastern California (Owens Valley, Mono Basin, Lake Tahoe) and western Wyoming. Its nations include the Western Shoshone (Newe), Goshute, Northern Paiute (Numu), Southern Paiute (Nuwuvi), Owens Valley Paiute (Nüümü), Ute (Nuche), Shoshone-Bannock and Washoe (Washiw); all but the Washoe speak Numic languages. Families followed the seasons: piñon nuts in fall, Indian ricegrass and other seeds, roots, cattail and berries in spring and summer, and deer, pronghorn, waterfowl and communal rabbit drives, whose skins became blankets. Lake peoples fished: Pyramid Lake Paiute for cui-ui and Lahontan cutthroat trout, Walker River Paiute (Agai Dicutta, trout eaters) and Washoe at Lake Tahoe. Southern Paiute irrigated corn, squash and sunflowers. Wheat flour, frybread and cattle came with settlers, whose livestock and piñon cutting shrank wild harvests. Dishes include pine nut soup, ricegrass porridge, rabbit stew, dried trout and Washoe acorn soup.",
     "prompt_name": "Great Basin Native American",
     "flavors": [
@@ -696,6 +705,7 @@
     "kind": "cuisine",
     "label": "Native Pacific Coast",
     "subtitle": "Salmon, camas, acorns, huckleberries",
+    "taste": "Smoky, rich, briny",
     "about": "Running from the Washington and Oregon coasts and the Columbia River Plateau down through California, and inland to Idaho, this region joins three food worlds. Coast nations such as the Makah, the Nisqually and other Coast Salish tribes, the Chinook Indian Nation and the Cowlitz built their year around salmon runs, halibut, shellfish, seaweed, herring spawn and eulachon (smelt). Plateau peoples such as the Nimiipuu (Nez Perce), Yakama, and Cayuse, Umatilla and Walla Walla fished the Columbia's salmon and dug camas, bitterroot and cous; the Klamath Tribes gathered wocus seeds. California nations such as the Karuk, Yurok, Hupa, Pomo, Miwok, Ohlone, Chumash and Kumeyaay relied on acorns, leached and cooked into soup, mush and bread, with salmon, game and seeds. Representative dishes include salmon roasted on stakes beside the fire, smoked and dried salmon, pit-baked camas, acorn soup (Karuk: xuun), herring eggs gathered on boughs or kelp, and huckleberries.",
     "prompt_name": "Pacific Coast and Plateau Native American",
     "flavors": [
@@ -761,6 +771,7 @@
     "kind": "cuisine",
     "label": "Alaska Native",
     "subtitle": "Salmon, caribou, seal oil, tundra berries",
+    "taste": "Rich, smoky, tart",
     "about": "Covering Alaska's Arctic coast, tundra, river valleys, islands and southeastern rainforest, this is the cooking of the Iñupiat of the north and northwest; the Yup'ik, Cup'ik and St. Lawrence Island Yupik of the west and southwest; the Unangax̂ (Aleut) and Alutiiq (Sugpiaq) of the Aleutians and Gulf coast; the Athabascan peoples of the interior, among them the Dena'ina, Koyukon, Gwich'in and Ahtna; and the Eyak, Tlingit, Haida and Tsimshian of the southeast. Food follows the seasons: salmon split and dried or smoked at fish camp, whitefish and sheefish, caribou and moose, waterfowl, whale, walrus and seal for coastal hunters, herring eggs and seaweed in the southeast, and tundra berries picked by the bucket. Seal oil is the everyday dip and preservative on the coast. Representative dishes include half-dried salmon dipped in seal oil, akutaq (Yup'ik; akutuq in Iñupiaq), a cold dessert often compared to ice cream, made of fat whipped until fluffy and flavored with berries, sugar or sometimes fish, maktak (whale skin and blubber), Athabascan moose soup, and herring eggs on hemlock boughs.",
     "prompt_name": "Alaska Native",
     "flavors": [
@@ -823,6 +834,7 @@
     "kind": "cuisine",
     "label": "Pacific Northwest",
     "subtitle": "Cedar smoke, hazelnuts, shoyu, mushrooms",
+    "taste": "Smoky, earthy, savory",
     "about": "Stretching from the rocky Pacific coast, Puget Sound, and the Columbia River across the evergreen Cascade Mountains into the dry Columbia Basin, Washington and Oregon home cooking centers on cities such as Seattle and Portland alongside coastal fishing towns and inland orchard valleys. Rooted in Coast Salish, Chinook, and Plateau Indigenous First Foods—wild salmon, shellfish, camas, and native berries—and later shaped by Euro-American farmers, Nordic fishers, and Chinese, Japanese, Korean, Vietnamese, and Filipino immigrant communities along the Pacific Rim, everyday cooking favors lightly seasoned, ingredient-driven dishes. Representative home meals include cedar-plank or alder-smoked wild salmon, Seattle-style chicken teriyaki, pan-fried Pacific razor clams or creamy clam chowder, and Dungeness crab cakes or marionberry crisp.",
     "prompt_name": "Pacific Northwestern",
     "flavors": [
@@ -890,6 +902,7 @@
     "kind": "cuisine",
     "label": "Great Lakes",
     "subtitle": "Walleye, wild rice, rye, dill, dairy",
+    "taste": "Tangy, buttery, herbal",
     "about": "Spanning Minnesota, Wisconsin, and Michigan along Lakes Superior, Michigan, Huron, and Erie—from Minneapolis-St. Paul and Duluth to Green Bay, Milwaukee, Detroit, and the Upper Peninsula—this cuisine draws on glacial lakes, marshland wild rice beds, coastal cherry orchards, and dairy pastures. Shaped by Anishinaabe (Ojibwe) and Dakota fishing, foraging, and maple-sugaring alongside French-Canadian fur traders, Cornish miners, and Scandinavian, German, Polish, Finnish, and Belgian immigrants, everyday cooking usually balances sweet freshwater fish, winter preservation such as smoking, curing, and pickling, rye and caraway, sharp mustard, and farmstead butter and cheese. Representative dishes include pan-fried walleye or Friday fish fry yellow perch, smoked lake whitefish or Door County whitefish boil, wild rice soup or pilaf, and Upper Peninsula beef-and-rutabaga pasties.",
     "prompt_name": "Great Lakes and Upper Midwest",
     "flavors": [
@@ -958,6 +971,7 @@
     "kind": "cuisine",
     "label": "Appalachian",
     "subtitle": "Soup beans, sorghum, ramps, cornmeal",
+    "taste": "Earthy, smoky, tangy",
     "about": "Spanning the Blue Ridge, Great Smoky, and Cumberland mountains across western North Carolina, eastern Tennessee, eastern Kentucky, West Virginia, and western Virginia, Appalachian cuisine grew out of forested coves, cold mountain streams, and small homesteads. It blends Cherokee and neighboring Indigenous agriculture and foraging (corn, heirloom beans, squash, ramps, and woodland greens) with Scots-Irish, English, and German preservation traditions, the skill of enslaved and free Black and Affrilachian cooks, and later coal- and timber-camp influences. Everyday mountain cooking favors slow-simmered dried beans and greens seasoned with cured pork, cast-iron cornmeal baking, orchard fruit, and spring wild foods, exemplified by soup beans with unsweetened cornbread, shucky beans (leather britches), buttermilk biscuits with sawmill gravy, apple stack cake, and pan-fried mountain trout.",
     "prompt_name": "Appalachian",
     "flavors": [
@@ -1025,6 +1039,7 @@
     "kind": "cuisine",
     "label": "Cajun",
     "subtitle": "Roux, trinity, smoke, cayenne",
+    "taste": "Smoky, peppery, deep",
     "about": "Cajun food is rooted in Acadiana, the bayous and prairies of southern Louisiana west and southwest of New Orleans. Acadian descendants mixed French traditions with Indigenous, African, Spanish, German and other local influences, using rice, pork, game and Gulf or swamp foods in practical country cooking. Gumbo, jambalaya, crawfish étouffée and boudin are representative; many, but not all, savory dishes begin with onion, celery and green bell pepper.",
     "prompt_name": "Cajun",
     "flavors": [
@@ -1075,6 +1090,7 @@
     "kind": "cuisine",
     "label": "Creole",
     "subtitle": "Tomato, trinity, herbs, sauces",
+    "taste": "Tomatoey, herbal, buttery",
     "about": "Louisiana Creole cooking is most strongly associated with New Orleans and the lower Mississippi River/Gulf world, though Creole identity also exists in rural Louisiana. It developed through French and Spanish colonial rule and the cooking knowledge of African and Afro-Creole people, with Caribbean, Native American, German, Italian and other influences. Shrimp Creole, gumbo, red beans and rice, grillades and jambalaya are representative, and restaurant, home and working-class Creole traditions are not identical.",
     "prompt_name": "New Orleans Creole",
     "flavors": [
@@ -1130,6 +1146,7 @@
     "kind": "cuisine",
     "label": "Southern & Soul",
     "subtitle": "Greens, corn, smoke, hot sauce",
+    "taste": "Smoky, savory, tangy",
     "about": "Southern food spans the Atlantic seaboard, Appalachia, the Deep South and Gulf states; soul food is a related African American tradition rooted especially in the South and carried nationwide during the Great Migrations. Indigenous crops and techniques, West and Central African knowledge, European settlement, enslavement and later migration all shaped these cuisines. Fried chicken, greens with potlikker, cornbread, Hoppin' John and barbecue are representative, but Southern food and soul food are overlapping rather than interchangeable.",
     "prompt_name": "Southern and Soul Food (American)",
     "flavors": [
@@ -1183,6 +1200,7 @@
     "kind": "cuisine",
     "label": "Tex-Mex",
     "subtitle": "Chile gravy, cumin, cheese, tortillas",
+    "taste": "Cheesy, earthy, spicy",
     "about": "Tex-Mex developed in Texas, especially San Antonio and South Texas, from long-standing Mexican and Tejano foodways interacting with Anglo-American commerce and later restaurant culture. It is a Mexican American regional cuisine, not a mistaken version of Mexican food. Chili con carne, cheese enchiladas with chile gravy, nachos, breakfast tacos and fajitas are representative.",
     "prompt_name": "Tex-Mex",
     "flavors": [
@@ -1231,6 +1249,7 @@
     "kind": "cuisine",
     "label": "New England",
     "subtitle": "Salt pork, molasses, cider, cold sea",
+    "taste": "Briny, creamy, mild",
     "about": "Stretching across the six northeastern states from Connecticut and Rhode Island up through Massachusetts, Vermont, New Hampshire, and Maine, New England cooking spans cold Atlantic fishing ports, rocky inland farms, maple forests, and industrial mill cities. Shaped by Indigenous Wampanoag, Narragansett, and Abenaki foodways, English colonial thrift, Caribbean molasses trade, and later Irish, French-Canadian, Italian, and Azorean-Portuguese migrations, its everyday home cooking favors slow-simmered one-pot meals, plain dairy-and-pork-enriched seafood, and orchard or berry baking. Representative everyday dishes include New England clam or haddock chowder, Boston baked beans with steamed brown bread, New England boiled dinner, and SouthCoast Portuguese kale soup.",
     "prompt_name": "New England",
     "flavors": [
@@ -1292,6 +1311,7 @@
     "kind": "cuisine",
     "label": "Italian-American",
     "subtitle": "Slow red gravy, garlic, mozzarella, pork",
+    "taste": "Garlicky, tomatoey, cheesy",
     "about": "Centered on New York City's five boroughs, Long Island, Westchester and the lower Hudson Valley, northern and central New Jersey, and Fairfield and New Haven counties in Connecticut, this regional American cuisine emerged when 1880-1924 immigrants—over 80 percent from Campania, Sicily, Calabria, Puglia, and Basilicata—adapted Southern Italian cooking to abundant American meat, dairy, and canned tomatoes. Shaped by neighborhood pork stores, salumerie, Italian bakeries, and multi-generational Sunday tables, it is a distinct American culinary tradition rather than a copy of food in modern Italy. Representative dishes include Sunday gravy with meatballs and braciole, chicken or eggplant parmigiana, baked ziti, sausage and peppers, the New York slice, New Haven white clam apizza, and the Christmas Eve Feast of the Seven Fishes.",
     "prompt_name": "Italian-American",
     "flavors": [
@@ -1354,6 +1374,7 @@
     "kind": "cuisine",
     "label": "Québécois",
     "subtitle": "Maple, summer savory, warm spices",
+    "taste": "Sweet, spiced, hearty",
     "about": "Rooted along the St. Lawrence River valley, the Saguenay-Lac-Saint-Jean basin, and the Appalachian foothills around Montreal and Quebec City, Québécois cuisine fuses 17th-century northwestern French settler cooking with Indigenous maple sugar making, British and Irish influences, and 20th-century Montreal traditions. Unlike classical French cooking with wine and cream reductions, traditional Quebec home kitchens rely on dry-toasted flour (farine grillée), summer savory, warm baking spices (clove, cinnamon, nutmeg, allspice), lard, maple, and molasses across hearty everyday dishes like soupe aux pois, pâté chinois, cretons, tourtière, and ragoût de boulettes, alongside seasonal sugar-shack fare (fèves au lard, oreilles de Christ / fried salt pork) and classic diner dishes like poutine.",
     "prompt_name": "Québécois",
     "flavors": [
@@ -1457,6 +1478,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Tacos, salsa, chiles, lime",
+    "taste": "Spicy, tangy, earthy",
     "about": "Outside Mexico, the internationally recognized picture centers on tacos, tortillas, salsa, guacamole, enchiladas and chile-forward sauces. That image mixes genuine Mexican national forms with restaurant exports and, especially in the United States and Europe, Tex-Mex elements such as heavy cumin, yellow cheese and hard-shell combination plates. Representative export-image dishes are tacos, enchiladas, guacamole and salsa, but the real national cuisine is far more regionally specific.",
     "prompt_name": "Mexican",
     "flavors": [
@@ -1508,6 +1530,7 @@
     "kind": "cuisine",
     "label": "Northern & Baja",
     "subtitle": "Wheat, grilled meat, seafood, chiles",
+    "taste": "Charred, salty, bright",
     "about": "Northern Mexico covers arid border states such as Sonora, Chihuahua, Coahuila and Nuevo León, while Baja California is a long Pacific/Gulf peninsula with strong fishing and border-city traditions. Indigenous foodways, Spanish ranching and wheat agriculture, cattle culture, border exchange and in Baja later Asian and Mediterranean influences all matter. Carne asada, flour tortillas, machaca and cabrito are northern signatures; Baja fish tacos and seafood tostadas represent the peninsula.",
     "prompt_name": "Northern Mexican and Baja",
     "flavors": [
@@ -1556,6 +1579,7 @@
     "kind": "cuisine",
     "label": "Central & Oaxacan",
     "subtitle": "Masa, moles, herbs, dried chiles",
+    "taste": "Earthy, smoky, complex",
     "about": "This node combines the central Mexican highlands with Oaxaca to the south, so it contains multiple Indigenous and mestizo cuisines rather than one style. Central markets and maize cookery connect with Oaxaca's exceptionally diverse Zapotec, Mixtec and other Indigenous traditions, alongside Afro-Mexican and Spanish influences. Tacos and tlacoyos, pozole, mole poblano, mole negro, tlayudas and memelas are representative across parts of this broad zone.",
     "prompt_name": "Central Mexican and Oaxacan",
     "flavors": [
@@ -1610,6 +1634,7 @@
     "kind": "cuisine",
     "label": "Yucatán",
     "subtitle": "Achiote, sour orange, habanero",
+    "taste": "Citrusy, fiery, earthy",
     "about": "The Yucatán Peninsula sits between the Gulf of Mexico and Caribbean, centered on the states of Yucatán, Campeche and Quintana Roo. Maya culinary foundations mix with Spanish colonial, Caribbean, Middle Eastern and other immigrant influences; underground pit cooking and recados are especially distinctive. Cochinita pibil, relleno negro, sopa de lima and papadzules are representative.",
     "prompt_name": "Yucatecan (Mexican)",
     "flavors": [
@@ -1704,6 +1729,7 @@
     "kind": "any",
     "label": "Any",
     "subtitle": "Jerk, coconut, rum, tropical spice",
+    "taste": "Hot, sweet, tropical",
     "about": "Outside the region, 'Caribbean food' is often imagined as a bright tropical blend of jerk spice, coconut, rum, rice and peas, plantains, seafood and hot pepper. That shared picture borrows heavily from Jamaican and tourist-facing island cuisines and obscures major differences among Spanish-, English-, French-, Dutch- and Creole-speaking islands. Representative export-image dishes include jerk chicken, rice and peas, fried plantains and coconut-based seafood stews.",
     "prompt_name": "Caribbean",
     "flavors": [
@@ -1756,6 +1782,7 @@
     "kind": "cuisine",
     "label": "Cuban",
     "subtitle": "Garlic, sour orange, cumin, oregano",
+    "taste": "Garlicky, citrusy, savory",
     "about": "Cuban cuisine developed on the large island of Cuba, between Florida, the Gulf of Mexico and the Caribbean. Taíno continuities, Spanish colonial foodways, African and Afro-Cuban traditions, Caribbean exchange and later Chinese and other migrations all contributed. Ropa vieja, lechón asado, moros y cristianos or congrí, picadillo and ajiaco are representative.",
     "prompt_name": "Cuban",
     "flavors": [
@@ -1809,6 +1836,7 @@
     "kind": "cuisine",
     "label": "Puerto Rican",
     "subtitle": "Sofrito, adobo, achiote, culantro",
+    "taste": "Herbal, garlicky, savory",
     "about": "Puerto Rican cuisine comes from the mountainous and coastal island of Puerto Rico in the Greater Antilles. Taíno ingredients and techniques, Spanish colonization, African and Afro-Puerto Rican foodways and later US influence all shaped it. Arroz con gandules, pernil, pasteles, mofongo and asopao are representative.",
     "prompt_name": "Puerto Rican",
     "flavors": [
@@ -1863,6 +1891,7 @@
     "kind": "cuisine",
     "label": "Jamaican",
     "subtitle": "Pimento, Scotch bonnet, thyme, scallion",
+    "taste": "Fiery, smoky, aromatic",
     "about": "Jamaican cuisine comes from the mountainous island of Jamaica in the Greater Antilles. Indigenous Taíno legacies, British colonial rule, African and Maroon foodways, and later Indian, Chinese and other migrations shaped a cuisine with strong live-fire, curry and one-pot traditions. Jerk pork or chicken, ackee and saltfish, curry goat, rice and peas and escovitch fish are representative.",
     "prompt_name": "Jamaican",
     "flavors": [
@@ -1918,6 +1947,7 @@
     "kind": "cuisine",
     "label": "Colombian",
     "subtitle": "Hogao, cilantro, panela, plantains",
+    "taste": "Mild, fresh, savory",
     "about": "Stretching across the Andean cordilleras and valleys (Bogotá, Medellín, Cali, Santander), a tropical Caribbean coast, a Pacific rainforest coast, and the Orinoco plains, Colombia brings together Indigenous, Spanish, Afro-Colombian, and coastal Levantine traditions. Everyday Andean home cooking, built around a simple scallion-and-tomato hogao base (often with cumin and achiote as common additions), cilantro, panela, rice, potatoes, beans, and plantains across dishes like ajiaco santafereño, sancocho, and bandeja paisa, serves as the default baseline, while coastal cooking shifts to Caribbean coconut milk, titoté, and suero costeño or Pacific hierbas de azotea seafood stews (encocado).",
     "prompt_name": "Colombian",
     "flavors": [
@@ -1983,6 +2013,7 @@
     "kind": "cuisine",
     "label": "Brazilian",
     "subtitle": "Garlic, dendê, chiles, herbs",
+    "taste": "Garlicky, rich, smoky",
     "about": "Brazil spans the Amazon basin, Atlantic coast, dry Northeast, central savannas and temperate South, so its cuisine is strongly regional. Indigenous food systems, Portuguese colonization, enslaved Africans and later Italian, Japanese, German, Arab and other migrations shaped different local tables. Feijoada, moqueca, acarajé, pão de queijo and churrasco are representative national or regional icons rather than a single unified style.",
     "prompt_name": "Brazilian",
     "flavors": [
@@ -2037,6 +2068,7 @@
     "kind": "cuisine",
     "label": "Peruvian",
     "subtitle": "Ají, lime, cilantro, huacatay",
+    "taste": "Tangy, spicy, fresh",
     "about": "Peru runs from a cold, seafood-rich Pacific coast across the Andes to the Amazon, and its cuisine reflects all three ecological zones. Indigenous Andean and coastal traditions combined with Spanish and African influences and, from the nineteenth century onward, major Chinese and Japanese migrations that helped shape chifa and Nikkei cuisines. Ceviche, lomo saltado, ají de gallina and causa are representative.",
     "prompt_name": "Peruvian",
     "flavors": [
@@ -2092,6 +2124,7 @@
     "kind": "cuisine",
     "label": "Argentinian",
     "subtitle": "Beef, parsley, oregano, ají",
+    "taste": "Beefy, smoky, herbal",
     "about": "Argentina stretches from subtropical northwestern valleys and pampas grasslands to Patagonia and the South Atlantic coast. Indigenous Andean and Guaraní traditions, Spanish colonial foodways, gaucho cattle culture and especially large Italian and other European migrations shaped modern regional cooking. Asado, empanadas, locro, milanesa and pasta are representative, with strong provincial variation.",
     "prompt_name": "Argentinian",
     "flavors": [
@@ -2145,6 +2178,7 @@
     "kind": "cuisine",
     "label": "Venezuelan",
     "subtitle": "Ají dulce, masarepa, papelón, queso blanco",
+    "taste": "Sweet, savory, cheesy",
     "about": "Stretching from the Caribbean coast and Orinoco river basin across the grassy llanos plains to the Andean peaks around Mérida and cities like Caracas and Maracaibo, Venezuelan home cooking unites Indigenous maize and cassava traditions with Spanish, African, and later European and Caribbean influences. Everyday savory dishes usually favor gentle, aromatic warmth over chile heat, built on slow-sweated sofrito, annatto-tinted oil, unrefined cane sugar, and salty fresh white cheeses rather than heavy spices. Signature dishes range from griddled masarepa arepas and sweet corn cachapas to pabellón criollo and plantain-leaf-wrapped Christmas hallacas.",
     "prompt_name": "Venezuelan",
     "flavors": [
@@ -2217,6 +2251,7 @@
     "kind": "cuisine",
     "label": "Chilean",
     "subtitle": "Merkén, cumin, pebre, Pacific seafood",
+    "taste": "Smoky, briny, mild",
     "about": "Stretching from the arid Atacama Desert and Andean highlands in the north, through the fertile Central Valley around Santiago and coastal ports like Valparaíso, down to the rainy Chiloé Archipelago and Patagonian steppes in the south, Chilean cuisine spans desert, valley, island, and long Pacific coastlines. It grew from Indigenous foodways (Mapuche, Aymara, Quechua, and Chono-Huilliche) fused with Spanish colonial livestock, wheat, and orchard crops, later shaped by 19th-century French fashions as well as German, British, and Italian immigration. Everyday home cooking is usually mildly spiced rather than fiery—anchored by paprika-fat bases, cumin, oregano, fresh cilantro, corn, squash, beans, and cold-water shellfish—in comforting dishes such as cazuela, pastel de choclo, porotos granados, and Chiloé's pit-steamed curanto.",
     "prompt_name": "Chilean",
     "flavors": [
@@ -2287,6 +2322,7 @@
     "kind": "cuisine",
     "label": "The Guianas",
     "subtitle": "Cassareep, masala, kecap manis, culantro",
+    "taste": "Bittersweet, spicy, aromatic",
     "about": "The Guianas lie on the Atlantic shoulder of northeastern South America, where low coastal plains, tidal mudflats, and broad rivers—the Essequibo, Demerara, Suriname, and Maroni—give way inland to dense Amazonian rainforest and interior highlands around Georgetown, Paramaribo, and Cayenne. Indigenous cassava traditions fused with enslaved West African and Maroon foodways, British, Dutch, and French colonial larders, Sephardic Jewish baking in Suriname, and 19th- to 20th-century migrations from India, Java, China, and Laos. Home cooking balances bittersweet cassava reductions, fresh herb-and-chile seasonings, roasted-spice curries, sweet-soy stir-fries, and toasted-cassava sides, seen in Guyanese pepperpot, Surinamese pom and bami, and French Guianese bouillon d'awara.",
     "prompt_name": "Guyanese, Surinamese, and French Guianese",
     "flavors": [
