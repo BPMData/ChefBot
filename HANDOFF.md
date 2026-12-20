@@ -1,4 +1,4 @@
-# ChefBot handoff (as of 2026-12-02)
+# ChefBot handoff (as of 2026-12-20)
 
 Everything a new session needs to keep going without the original conversation. Read this first, then
 `README.md` (features, how models were chosen) and `docs/EMAIL.md` (mail relay setup).
@@ -19,6 +19,12 @@ more than cost.
   opens the PR, Bryan merges it.
 
 ## Pinned (do these next, in this order)
+
+**Website daily limits off (2026-12-20, branch `claude/remove-daily-limits`, PR waiting for Bryan's review).**
+`LIMITS["enforce_daily"] = False` in `server/limits.py` turns off the per-visitor counts, reply cooldown,
+follow-up cap and global daily cap; size limits stay, and the OpenRouter key's credit limit is the only cost
+guard. Flip it to `True` to restore them. PR #55 (an admin key that skips the limits for Bryan only) is parked
+for later; it needs rebasing onto this change before it's merged.
 
 **Native American layer on the US map (2026-12-02, merged in PR #52, then an accuracy pass checked against tribal sources; reviewer notes in `docs/research/results/raw/native_review/`; follow-up PR waiting for Bryan's
 review).** The US map keeps its usual regions; a glowing "Native American" switch in the map's bottom-right corner

@@ -12,6 +12,10 @@ import httpx
 from pydantic import BaseModel, Field, ValidationError
 
 LIMITS = {
+    # Off for now at Bryan's ask (Dec 2026): no daily counts, reply cooldown, follow-up cap or
+    # global daily cap. The OpenRouter key's own credit limit is then the only cost guard.
+    # Set back to True to bring every daily limit back. The size limits below always apply.
+    "enforce_daily": False,
     "new_recipes": 3,
     "replies": 10,
     "follow_ups": 5,
@@ -148,6 +152,10 @@ class UsageLimits:
                     counts.last_reply = max(counts.last_reply or delta.last_reply, delta.last_reply)
 
     async def charge(self, visitor: str, kind: str) -> None:
+        if kind not in {"new_recipe", "follow_up", "ingredient_photo", "picture", "review", "revision"}:
+            raise ValueError(f"Unknown model call type: {kind}")
+        if not LIMITS["enforce_daily"]:
+            return
         async with self.lock:
             await self.restore()
             now = self.clock()

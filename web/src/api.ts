@@ -32,7 +32,7 @@ export type CuisineTree = {
   default_audience: string;
   restrictions: string[];
   no_cuisine: string;
-  limits: { message_characters: number; follow_ups: number; photo_bytes: number };
+  limits: { message_characters: number; follow_ups: number | null; photo_bytes: number };
 };
 export type Fix = { issue: string; location: string; fix: string };
 export type Result = { title: string | null; markdown: string; fixes: Fix[] };
