@@ -578,7 +578,7 @@ function App() {
               if (jobId) setRetry({ id: jobId });
             }}
             report={report}
-            followUpLimit={tree?.limits.follow_ups ?? 5}
+            followUpLimit={tree ? (tree.limits.follow_ups ?? Infinity) : 5}
             messageLimit={tree?.limits.message_characters ?? 4000}
           />
         ) : ready ? (

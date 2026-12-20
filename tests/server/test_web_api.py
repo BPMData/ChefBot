@@ -365,3 +365,20 @@ def test_storage_outage_fails_open_and_recovers(monkeypatch):
         assert store.saved.calls == 4
 
     asyncio.run(run())
+
+
+def test_daily_limits_switched_off(client, openrouter, png, monkeypatch):
+    for name in ("new_recipes", "replies", "ingredient_photos", "pictures", "follow_ups", "global_calls"):
+        monkeypatch.setitem(LIMITS, name, 1)
+    monkeypatch.setitem(LIMITS, "enforce_daily", False)
+    assert client.get("/api/cuisines").json()["limits"]["follow_ups"] is None
+    for _ in range(3):
+        assert sse(client.get(stream_url(create_recipe(client))).text)[-1][0] == "result"
+        follow_up = create_recipe(client, ingredients="spicier", history=HISTORY * 3)
+        assert sse(client.get(stream_url(follow_up)).text)[-1][0] == "result"
+        assert client.post("/api/photo/ingredients", content=png).status_code == 200
+        assert client.post("/api/picture", json={"title": "Carrots"}).status_code == 200
+    assert len(openrouter[1]) == 12
+    # Size limits still apply.
+    too_long = [HISTORY[0], {"role": "assistant", "content": "x" * 30_000}] * 4
+    assert create_recipe(client, history=too_long).status_code == 422

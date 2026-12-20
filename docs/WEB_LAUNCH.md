@@ -175,6 +175,10 @@ Stop after any phase if the session runs out; say in the PR where you stopped.
   real protection. Counters in memory behind one lock, written to `gs://<bucket>/usage.json` after each change
   over the Cloud Storage JSON API (as AllAboard's `GcsBackend` does), read back on start, and **fail open** if
   the bucket is unreachable (AllAboard rule R7). Plain messages when a limit is hit; no cost talk.
+  **Since 2026-12-20 the daily limits are off** (`LIMITS["enforce_daily"] = False`, at Bryan's ask): no
+  per-visitor counts, reply cooldown, per-recipe follow-up cap or global daily cap, so the OpenRouter key's credit
+  limit is the only cost guard. Size limits still apply. Set it back to `True` to restore them; the limit tests
+  run with it on (`tests/server/conftest.py`). An admin-key alternative is parked in PR #55.
 - Model and thinking level are fixed on the server; the browser can't choose them. Max message length enforced.
 - CORS: allow only the Pages origin (`https://bpmdata.github.io`) and `http://localhost:5173`.
 - Tests in `tests/server/` with a mocked `OpenRouter` (never call the real API): job lifecycle, SSE replay,

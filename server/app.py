@@ -185,7 +185,12 @@ def cuisine_tree() -> dict:
         "default_audience": prompts.DEFAULT_AUDIENCE,
         "restrictions": list(prompts.RESTRICTIONS),
         "no_cuisine": prompts.NO_CUISINE,
-        "limits": {key: LIMITS[key] for key in ("message_characters", "follow_ups", "photo_bytes")},
+        "limits": {
+            "message_characters": LIMITS["message_characters"],
+            # None tells the website there is no follow-up cap (only the conversation length limit).
+            "follow_ups": LIMITS["follow_ups"] if LIMITS["enforce_daily"] else None,
+            "photo_bytes": LIMITS["photo_bytes"],
+        },
     }
 
 
@@ -241,7 +246,7 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
     @application.post("/api/jobs", status_code=202)
     async def create_job(request: Request, visitor: str = Depends(visitor_id)):
         body = await json_input(request, JobInput, 8 * (LIMITS["history_characters"] + 2 * LIMITS["message_characters"]))
-        if len(body.history) // 2 > LIMITS["follow_ups"]:
+        if LIMITS["enforce_daily"] and len(body.history) // 2 > LIMITS["follow_ups"]:
             raise HTTPException(429, "This recipe has reached its follow-up limit. Start a new recipe to continue.")
         jobs = request.app.state.jobs
         async with request.app.state.job_starts:
