@@ -56,9 +56,21 @@ export class RequestError extends Error {
   }
 }
 
+const adminKeyName = 'chefbot.admin-key';
+const adminHeader = 'X-ChefBot-Admin';
+
+// Bryan's admin key: when saved in Settings, the server skips the daily limits for this browser.
+export const savedAdminKey = () => localStorage.getItem(adminKeyName) ?? '';
+export const saveAdminKey = (key: string) =>
+  key ? localStorage.setItem(adminKeyName, key) : localStorage.removeItem(adminKeyName);
+
 async function request(path: string, init?: RequestInit) {
   const headers = new Headers(init?.headers);
   if (path !== '/healthz' && path !== '/api/cuisines') headers.set('X-Visitor-ID', await getVisitorId());
+  const admin = savedAdminKey();
+  if (admin && !headers.has(adminHeader) && path !== '/healthz' && path !== '/api/cuisines') {
+    headers.set(adminHeader, admin);
+  }
   let response: Response;
   try {
     response = await fetch(base + path, { ...init, headers });
@@ -78,6 +90,8 @@ function jsonPost(data: unknown) {
 }
 
 export const warmUp = () => request('/healthz');
+export const checkAdminKey = (key: string) =>
+  request('/api/admin', { method: 'POST', headers: { [adminHeader]: key } }).then(() => undefined);
 export const loadCuisines = async (): Promise<CuisineTree> => (await request('/api/cuisines')).json();
 
 export async function startJob(id: string, options: Options, ingredients: string, history: Turn[]) {

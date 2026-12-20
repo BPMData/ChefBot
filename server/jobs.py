@@ -69,6 +69,8 @@ class RecipeJob:
     result: dict | None = None
     expiry: asyncio.TimerHandle | None = None
     task: asyncio.Task | None = None
+    # Started with the admin key, so the recipe check's model calls skip the limits too.
+    admin: bool = False
 
     def emit(self, event: str, data: dict) -> None:
         self.events.append((event, data))
@@ -100,8 +102,9 @@ class RecipeJobs:
         self.jobs: dict[str, RecipeJob] = {}
         self.tasks: set[asyncio.Task] = set()
 
-    def start(self, visitor: str, messages: list[dict], job_id: str | None = None) -> RecipeJob:
-        job = RecipeJob(visitor, job_id) if job_id else RecipeJob(visitor)
+    def start(self, visitor: str, messages: list[dict], job_id: str | None = None,
+              admin: bool = False) -> RecipeJob:
+        job = RecipeJob(visitor, job_id, admin=admin) if job_id else RecipeJob(visitor, admin=admin)
         self.jobs[job.id] = job
         task = asyncio.create_task(self.run(job, messages))
         job.task = task
@@ -161,7 +164,7 @@ class RecipeJobs:
         if self.limits is not None:
             markdown, fixes = await review_recipe(
                 self.model, messages, markdown,
-                charge=lambda kind: self.limits.charge(job.visitor, kind),
+                charge=lambda kind: self.limits.charge(job.visitor, kind, job.admin),
                 stage=lambda stage: job.emit("stage", {"stage": stage}),
                 revise=lambda revised_messages: self.draft(None, revised_messages),
             )

@@ -8,7 +8,7 @@ export default defineConfig({
     {
       command: `${process.env.CHEFBOT_TEST_PYTHON ?? '.venv/bin/python'} -m uvicorn --app-dir tests/server browser_fixture:app --host localhost --port 8911`,
       cwd: resolve('..'),
-      env: { CHEFBOT_USAGE_BUCKET: '', OPENROUTER_API_KEY: '' },
+      env: { CHEFBOT_USAGE_BUCKET: '', OPENROUTER_API_KEY: '', CHEFBOT_ADMIN_KEY: 'playwright-admin-key-0123456789' },
       url: 'http://localhost:8911/healthz',
       reuseExistingServer: false,
     },

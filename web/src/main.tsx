@@ -6,7 +6,17 @@ import logo from '../../src/assets/logo_white.svg';
 import { Chat } from './Chat';
 import { Home, type Draft, type PickerStart } from './Home';
 import { Favorites, favoritePageSize } from './RecipeLibrary';
-import { loadCuisines, RequestError, startJob, stopJob, warmUp, type CuisineTree } from './api';
+import {
+  checkAdminKey,
+  loadCuisines,
+  RequestError,
+  saveAdminKey,
+  savedAdminKey,
+  startJob,
+  stopJob,
+  warmUp,
+  type CuisineTree,
+} from './api';
 import { CuisineBrowser, CuisineInfo } from './CuisinePicker';
 import { rememberCuisine } from './cooking';
 import { initialJobView, JobWatch, type JobView, type Terminal } from './JobWatch';
@@ -51,18 +61,92 @@ function applyTheme(theme: string) {
 const pickerKey = 'chefbot.cuisine-picker';
 const savedPicker = (): PickerStart => (localStorage.getItem(pickerKey) === 'list' ? 'list' : 'globe');
 
+function AdminPass({ admin, setAdmin }: { admin: boolean; setAdmin: (on: boolean) => void }) {
+  const [key, setKey] = useState('');
+  const [checking, setChecking] = useState(false);
+  const [error, setError] = useState('');
+  if (admin) {
+    return (
+      <section className="card settings-card">
+        <h2>Admin pass</h2>
+        <p role="status">Admin mode is on in this browser. ChefBot’s daily limits don’t apply here.</p>
+        <button
+          className="secondary"
+          type="button"
+          onClick={() => {
+            saveAdminKey('');
+            setAdmin(false);
+          }}
+        >
+          Turn off admin mode
+        </button>
+      </section>
+    );
+  }
+  return (
+    <section className="card settings-card form-card">
+      <h2>Admin pass</h2>
+      <form
+        className="form-field"
+        onSubmit={async (event) => {
+          event.preventDefault();
+          const value = key.trim();
+          if (!value) return;
+          setChecking(true);
+          setError('');
+          try {
+            await checkAdminKey(value);
+            saveAdminKey(value);
+            setKey('');
+            setAdmin(true);
+          } catch (problem) {
+            setError(problem instanceof RequestError ? problem.message : 'Couldn’t check this key.');
+          } finally {
+            setChecking(false);
+          }
+        }}
+      >
+        <label htmlFor="admin-key">Admin key</label>
+        <input
+          id="admin-key"
+          type="password"
+          autoComplete="off"
+          spellCheck={false}
+          value={key}
+          onChange={(event) => setKey(event.target.value)}
+        />
+        <small>For ChefBot’s owner. With the right key, this browser skips the daily limits.</small>
+        {error && (
+          <small className="form-error" role="alert">
+            {error}
+          </small>
+        )}
+        <div className="action-row">
+          <button className="secondary" type="submit" disabled={!key.trim() || checking}>
+            {checking ? 'Checking…' : 'Turn on admin mode'}
+          </button>
+        </div>
+      </form>
+    </section>
+  );
+}
+
 function Settings({
   recipes,
   refresh,
   report,
   picker,
   setPicker,
+  admin,
+  setAdmin,
 }: {
   recipes: Conversation[];
   refresh: (recipes: Conversation[]) => void;
   report: (status: string) => void;
   picker: PickerStart;
   setPicker: (picker: PickerStart) => void;
+  admin: boolean;
+  setAdmin: (on: boolean) => void;
 }) {
   const [theme, setTheme] = useState(document.documentElement.dataset.theme ?? 'dark');
   const [recipient, setRecipient] = useState(() => localStorage.getItem('chefbot.email-to') ?? '');
@@ -156,6 +240,7 @@ function Settings({
           </label>
         </div>
       </section>
+      <AdminPass admin={admin} setAdmin={setAdmin} />
       <section className="card settings-card">
         <h2>About ChefBot</h2>
         <p>ChefBot’s source code is available under the GNU Affero General Public License.</p>
@@ -180,6 +265,7 @@ function App() {
   const [recipes, setRecipes] = useState<Conversation[]>([]);
   const [picker, setPickerState] = useState<PickerStart>(savedPicker);
   const [globeBroken, setGlobeBroken] = useState(false);
+  const [admin, setAdmin] = useState(() => !!savedAdminKey());
   const setPicker = useCallback((next: PickerStart) => {
     localStorage.setItem(pickerKey, next);
     setPickerState(next);
@@ -462,14 +548,17 @@ function App() {
             </span>{' '}
             ChefBot
           </button>
-          <button
-            type="button"
-            className="icon-button settings-button"
-            aria-label="Settings"
-            onClick={() => navigate('settings', chatId)}
-          >
-            <SettingsIcon size={21} />
-          </button>
+          <div className="header-actions">
+            {admin && <span className="admin-badge">Admin</span>}
+            <button
+              type="button"
+              className="icon-button settings-button"
+              aria-label="Settings"
+              onClick={() => navigate('settings', chatId)}
+            >
+              <SettingsIcon size={21} />
+            </button>
+          </div>
         </div>
       </header>
       <main>
@@ -528,7 +617,15 @@ function App() {
           </div>
         )}
         {settings ? (
-          <Settings recipes={recipes} refresh={setRecipes} report={report} picker={picker} setPicker={setPicker} />
+          <Settings
+            recipes={recipes}
+            refresh={setRecipes}
+            report={report}
+            picker={picker}
+            setPicker={setPicker}
+            admin={admin}
+            setAdmin={setAdmin}
+          />
         ) : favorites && ready ? (
           <Favorites
             recipes={recipes}
@@ -578,7 +675,7 @@ function App() {
               if (jobId) setRetry({ id: jobId });
             }}
             report={report}
-            followUpLimit={tree?.limits.follow_ups ?? 5}
+            followUpLimit={admin ? Infinity : (tree?.limits.follow_ups ?? 5)}
             messageLimit={tree?.limits.message_characters ?? 4000}
           />
         ) : ready ? (

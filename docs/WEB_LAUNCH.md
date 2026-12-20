@@ -370,6 +370,7 @@ Bryan creates the separate, capped key and adds it to Secret Manager.
 | Variable `CHEFBOT_RUNTIME_SA` | ChefBot runtime service account email |
 | Variable `CHEFBOT_USAGE_BUCKET` | Bare bucket name |
 | Variable `CHEFBOT_OPENROUTER_SECRET` | Secret Manager name for the capped key |
+| Optional variable `CHEFBOT_ADMIN_SECRET` | Secret Manager name for the admin key (see [Admin key](#admin-key)) |
 | Optional variable `CHEFBOT_STREAM_DRAFT` | Set to `1` to show drafts during the review |
 | Variable `CHEFBOT_API_URL` | HTTPS origin of the public Cloud Run service |
 | Optional variable `CHEFBOT_AUTO_DEPLOY` | Set to `true` to release after both offline test jobs pass on pushes to `main` |
@@ -381,6 +382,19 @@ The [first Release ChefBot run](https://github.com/BPMData/ChefBot/actions/runs/
 API as the dedicated deployer, passed the `/api/cuisines` check and published Pages. Its first attempt got a
 403 on `iam.serviceAccounts.getAccessToken` because new IAM bindings had not propagated; rerunning a few
 minutes later succeeded. The service keeps the model key in Secret Manager.
+
+### Admin key
+
+An optional secret, `CHEFBOT_ADMIN_KEY`, lets Bryan skip the website's daily limits. A browser that saves the
+key in Settings > Admin pass sends it as the `X-ChefBot-Admin` header, and its calls skip the per-visitor counts
+(new recipes, replies, ingredient photos, dish pictures), the reply cooldown, the per-recipe follow-up count and
+the global daily cap. They're counted as `admin_calls` in `usage.json`, so they don't use up the public total.
+The size limits (message, recipe, conversation and photo lengths) still apply, because they protect the
+model's context and the server, not the key's credit. A wrong key gets a 403 rather than being ignored, so a
+stale key shows up clearly. With no key, or one shorter than 24 characters, nobody is admin. To set it up,
+make a long random key (`openssl rand -base64 32`), store it in Secret Manager, give the runtime service
+account `roles/secretmanager.secretAccessor` on it, set the repository variable `CHEFBOT_ADMIN_SECRET` to the
+secret's name, and run **Release ChefBot**.
 
 For keyless authentication, use [Google Cloud's federation setup](https://docs.cloud.google.com/iam/docs/workload-identity-federation-with-deployment-pipelines).
 Restrict the provider's GitHub claims to this repository's numeric `repository_id` and `refs/heads/main`.
