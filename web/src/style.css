@@ -113,6 +113,24 @@ p {
     Georgia,
     serif;
 }
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.admin-badge {
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.form-field .form-error {
+  color: light-dark(#a3261a, #ff9b85);
+}
 .brand-icon {
   width: 2.2rem;
   height: 2.2rem;

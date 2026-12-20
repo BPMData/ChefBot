@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import asyncio
+import hashlib
+import hmac
 import logging
 import time
 from datetime import datetime, timezone
@@ -26,6 +28,10 @@ LIMITS = {
     "photo_pixels": 12_000_000,
 }
 
+CALL_KINDS = {"new_recipe", "follow_up", "ingredient_photo", "picture", "review", "revision"}
+# A shorter admin key is ignored, so a weak or placeholder value can't open the limits.
+ADMIN_KEY_MIN_CHARACTERS = 24
+
 log = logging.getLogger(__name__)
 METADATA_TOKEN = (
     "http://metadata.google.internal/computeMetadata/v1/"
@@ -44,6 +50,8 @@ class VisitorUsage(BaseModel):
 class Usage(BaseModel):
     day: str
     calls: int = Field(0, ge=0)
+    # Calls made with the admin key. They skip every limit and don't use up the public daily total.
+    admin_calls: int = Field(0, ge=0)
     visitors: dict[str, VisitorUsage] = Field(default_factory=dict)
 
 
@@ -96,6 +104,27 @@ class LimitReached(Exception):
     pass
 
 
+class AdminKey:
+    """The optional CHEFBOT_ADMIN_KEY. With no key (or a too-short one) nobody is admin."""
+    def __init__(self, key: str):
+        key = key.strip()
+        if key and len(key) < ADMIN_KEY_MIN_CHARACTERS:
+            log.warning("CHEFBOT_ADMIN_KEY is shorter than %d characters, so admin mode is off.",
+                        ADMIN_KEY_MIN_CHARACTERS)
+            key = ""
+        # Compare digests so the check takes the same time whatever the length of the guess.
+        self.digest = hashlib.sha256(key.encode()).digest() if key else None
+
+    @property
+    def configured(self) -> bool:
+        return self.digest is not None
+
+    def matches(self, guess: str) -> bool:
+        if self.digest is None or not guess:
+            return False
+        return hmac.compare_digest(self.digest, hashlib.sha256(guess.encode()).digest())
+
+
 class UsageLimits:
     def __init__(self, store: UsageStore | None = None, clock=time.time):
         self.store = store
@@ -138,6 +167,7 @@ class UsageLimits:
         self.roll_day(now)
         if pending.day == self.usage.day:
             self.usage.calls += pending.calls
+            self.usage.admin_calls += pending.admin_calls
             for visitor, delta in pending.visitors.items():
                 counts = self.usage.visitors.setdefault(visitor, VisitorUsage())
                 counts.new_recipes += delta.new_recipes
@@ -147,11 +177,18 @@ class UsageLimits:
                 if delta.last_reply is not None:
                     counts.last_reply = max(counts.last_reply or delta.last_reply, delta.last_reply)
 
-    async def charge(self, visitor: str, kind: str) -> None:
+    async def charge(self, visitor: str, kind: str, admin: bool = False) -> None:
+        if kind not in CALL_KINDS:
+            raise ValueError(f"Unknown model call type: {kind}")
         async with self.lock:
             await self.restore()
             now = self.clock()
             self.roll_day(now)
+            if admin:
+                # The admin key skips the per-visitor counts, the reply cooldown and the public daily total.
+                self.usage.admin_calls += 1
+                await self.checkpoint()
+                return
             if self.usage.calls >= LIMITS["global_calls"]:
                 raise LimitReached("ChefBot is resting for the day. Try again tomorrow.")
 
@@ -174,14 +211,15 @@ class UsageLimits:
                 if counts.pictures >= LIMITS["pictures"]:
                     raise LimitReached("You’ve reached today’s dish picture limit. Try again tomorrow.")
                 counts.pictures += 1
-            elif kind not in {"review", "revision"}:
-                raise ValueError(f"Unknown model call type: {kind}")
 
             self.usage.calls += 1
             if kind not in {"review", "revision"}:
                 self.usage.visitors[visitor] = counts
-            if self.store and self.restored:
-                try:
-                    await self.store.save(self.usage)
-                except (httpx.HTTPError, ValidationError, ValueError, KeyError, OSError):
-                    log.warning("Could not write the ChefBot usage checkpoint. Using in-memory limits.")
+            await self.checkpoint()
+
+    async def checkpoint(self) -> None:
+        if self.store and self.restored:
+            try:
+                await self.store.save(self.usage)
+            except (httpx.HTTPError, ValidationError, ValueError, KeyError, OSError):
+                log.warning("Could not write the ChefBot usage checkpoint. Using in-memory limits.")

@@ -31,6 +31,8 @@ jobs:
       BUCKET: ${{ vars.CHEFBOT_USAGE_BUCKET }}
       RUNTIME_SA: ${{ vars.CHEFBOT_RUNTIME_SA }}
       OPENROUTER_SECRET: ${{ vars.CHEFBOT_OPENROUTER_SECRET }}
+      # Optional: Secret Manager name of the admin key that skips the website's daily limits.
+      ADMIN_SECRET: ${{ vars.CHEFBOT_ADMIN_SECRET }}
       STREAM_DRAFT: ${{ vars.CHEFBOT_STREAM_DRAFT }}
       CPU_ALWAYS_ALLOCATED: ${{ inputs.cpu_always_allocated }}
       API_URL: ${{ vars.CHEFBOT_API_URL }}
@@ -94,13 +96,17 @@ jobs:
           if [[ "$STREAM_DRAFT" == 1 ]]; then
             stream_draft=1
           fi
+          secrets="OPENROUTER_API_KEY=$OPENROUTER_SECRET:latest"
+          if [[ -n "$ADMIN_SECRET" ]]; then
+            secrets="$secrets,CHEFBOT_ADMIN_KEY=$ADMIN_SECRET:latest"
+          fi
           gcloud run deploy chefbot-api \
             --source="$RUNNER_TEMP/chefbot-source" \
             --project="$PROJECT" --region="$REGION" --service-account="$RUNTIME_SA" \
             --port=8080 --min-instances=0 --max-instances=1 --timeout=900 \
             --allow-unauthenticated "${cpu[@]}" \
             --set-env-vars="CHEFBOT_USAGE_BUCKET=$BUCKET,CHEFBOT_STREAM_DRAFT=$stream_draft" \
-            --set-secrets="OPENROUTER_API_KEY=$OPENROUTER_SECRET:latest" \
+            --set-secrets="$secrets" \
             --quiet
       - name: Check the public API
         run: |

@@ -26,9 +26,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from chefbot import api, cuisines, export, prompts
 
 from .jobs import RecipeJobs
-from .limits import GcsUsageStore, LIMITS, LimitReached, UsageLimits, UsageStore
+from .limits import AdminKey, GcsUsageStore, LIMITS, LimitReached, UsageLimits, UsageStore
 
 ORIGINS = ["https://bpmdata.github.io", "http://localhost:5173"]
+ADMIN_HEADER = "X-ChefBot-Admin"
 VISITOR_ID = re.compile(r"[A-Za-z0-9_-]{22,64}")
 IMAGE_TYPES = {"JPEG": "image/jpeg", "PNG": "image/png", "WEBP": "image/webp"}
 PHOTO_BASE64 = 4 * ((LIMITS["photo_bytes"] + 2) // 3)
@@ -133,6 +134,17 @@ def visitor_id(request: Request) -> str:
     return visitor
 
 
+def is_admin(request: Request) -> bool:
+    """True when the request carries the right admin key. A wrong key is refused, not ignored,
+    so a stale key in the browser shows up as a clear message instead of a surprise limit."""
+    guess = request.headers.get(ADMIN_HEADER, "")
+    if not guess:
+        return False
+    if not request.app.state.admin_key.matches(guess):
+        raise HTTPException(403, "That admin key isn’t right. Check it, or remove it in Settings > Admin pass.")
+    return True
+
+
 def image_type(data: bytes) -> str:
     try:
         with Image.open(io.BytesIO(data), formats=list(IMAGE_TYPES)) as image:
@@ -207,6 +219,7 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
             application.state.jobs = jobs
             application.state.job_starts = asyncio.Lock()
             application.state.limits = limits
+            application.state.admin_key = AdminKey(os.getenv("CHEFBOT_ADMIN_KEY", ""))
             application.state.pdf_slots = asyncio.Semaphore(2)
             application.state.font_dir = Path(os.getenv("CHEFBOT_PDF_FONTS", "/opt/chefbot/pdf-fonts"))
             try:
@@ -219,14 +232,14 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
     application = FastAPI(lifespan=lifespan)
     application.add_middleware(
         CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET", "POST"],
-        allow_headers=["Content-Type", "X-Visitor-ID"], expose_headers=["Content-Disposition"],
+        allow_headers=["Content-Type", "X-Visitor-ID", ADMIN_HEADER], expose_headers=["Content-Disposition"],
     )
 
-    async def charge(request: Request, visitor: str, kind: str) -> None:
+    async def charge(request: Request, visitor: str, kind: str, admin: bool) -> None:
         if not request.app.state.jobs.available:
             raise HTTPException(503, "ChefBot’s recipe service is unavailable right now.")
         try:
-            await request.app.state.limits.charge(visitor, kind)
+            await request.app.state.limits.charge(visitor, kind, admin)
         except LimitReached as error:
             raise HTTPException(429, str(error)) from None
 
@@ -234,14 +247,22 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
     async def health():
         return {"status": "ok"}
 
+    @application.post("/api/admin")
+    async def check_admin(request: Request, admin: bool = Depends(is_admin)):
+        # Settings calls this to check a key before saving it. No key sent: not admin.
+        if not admin:
+            raise HTTPException(403, "Enter the admin key.")
+        return {"admin": True}
+
     @application.get("/api/cuisines")
     async def list_cuisines():
         return cuisine_tree()
 
     @application.post("/api/jobs", status_code=202)
-    async def create_job(request: Request, visitor: str = Depends(visitor_id)):
+    async def create_job(request: Request, visitor: str = Depends(visitor_id), admin: bool = Depends(is_admin)):
         body = await json_input(request, JobInput, 8 * (LIMITS["history_characters"] + 2 * LIMITS["message_characters"]))
-        if len(body.history) // 2 > LIMITS["follow_ups"]:
+        # The admin key lifts the follow-up count; the conversation's total length limit still applies.
+        if not admin and len(body.history) // 2 > LIMITS["follow_ups"]:
             raise HTTPException(429, "This recipe has reached its follow-up limit. Start a new recipe to continue.")
         jobs = request.app.state.jobs
         async with request.app.state.job_starts:
@@ -250,8 +271,8 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
                 if jobs.get(body.job_id, visitor) is None:
                     raise HTTPException(409, "This recipe request already exists.")
                 return {"job_id": body.job_id}
-            await charge(request, visitor, "follow_up" if body.history else "new_recipe")
-            job = jobs.start(visitor, body.messages(), body.job_id)
+            await charge(request, visitor, "follow_up" if body.history else "new_recipe", admin)
+            job = jobs.start(visitor, body.messages(), body.job_id, admin)
         return {"job_id": job.id}
 
     @application.get("/api/jobs/{job_id}/events")
@@ -273,10 +294,10 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
         return Response(status_code=204)
 
     @application.post("/api/photo/ingredients")
-    async def read_photo(request: Request, visitor: str = Depends(visitor_id)):
+    async def read_photo(request: Request, visitor: str = Depends(visitor_id), admin: bool = Depends(is_admin)):
         photo = await read_body(request, LIMITS["photo_bytes"], "That photo is too large. Resize it and try again.")
         mime = await asyncio.to_thread(image_type, photo)
-        await charge(request, visitor, "ingredient_photo")
+        await charge(request, visitor, "ingredient_photo", admin)
         try:
             ingredients = await request.app.state.jobs.model.read_ingredients(photo, mime)
         except Exception as error:
@@ -285,21 +306,23 @@ def create_app(model: api.ChefBotAPI | None = None, usage_store: UsageStore | No
         return {"ingredients": ingredients}
 
     @application.post("/api/jobs/{job_id}/picture")
-    async def dish_picture(job_id: str, request: Request, visitor: str = Depends(visitor_id)):
+    async def dish_picture(job_id: str, request: Request, visitor: str = Depends(visitor_id),
+                           admin: bool = Depends(is_admin)):
         job = request.app.state.jobs.get(job_id, visitor)
         if job is None:
             raise HTTPException(404, "This recipe job is no longer available.")
         if not job.result or not job.result["title"]:
             raise HTTPException(409, "Wait until the recipe is ready before asking for a picture.")
-        return await make_picture(request, visitor, job.result["title"][:250])
+        return await make_picture(request, visitor, job.result["title"][:250], admin)
 
     @application.post("/api/picture")
-    async def saved_dish_picture(request: Request, visitor: str = Depends(visitor_id)):
+    async def saved_dish_picture(request: Request, visitor: str = Depends(visitor_id),
+                                 admin: bool = Depends(is_admin)):
         body = await json_input(request, PictureInput, 4096)
-        return await make_picture(request, visitor, body.title)
+        return await make_picture(request, visitor, body.title, admin)
 
-    async def make_picture(request: Request, visitor: str, title: str):
-        await charge(request, visitor, "picture")
+    async def make_picture(request: Request, visitor: str, title: str, admin: bool):
+        await charge(request, visitor, "picture", admin)
         try:
             photo = await request.app.state.jobs.model.dish_photo(title)
             if len(photo) > LIMITS["photo_bytes"]:

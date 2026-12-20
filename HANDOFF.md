@@ -1,4 +1,4 @@
-# ChefBot handoff (as of 2026-12-02)
+# ChefBot handoff (as of 2026-12-20)
 
 Everything a new session needs to keep going without the original conversation. Read this first, then
 `README.md` (features, how models were chosen) and `docs/EMAIL.md` (mail relay setup).
@@ -19,6 +19,14 @@ more than cost.
   opens the PR, Bryan merges it.
 
 ## Pinned (do these next, in this order)
+
+**Admin pass (2026-12-20, branch `claude/project-thread-60j93c`, PR waiting for Bryan's review).** An optional
+`CHEFBOT_ADMIN_KEY` (Secret Manager, wired by the repository variable `CHEFBOT_ADMIN_SECRET` in
+`deploy-api.yml`) lets a browser that saves it in Settings > Admin pass skip every daily limit, the reply
+cooldown and the follow-up count; size limits stay. Admin calls are counted as `admin_calls`, not against the
+public daily total. Details and setup under "Admin key" in `docs/WEB_LAUNCH.md`. Tests in
+`tests/server/test_admin_key.py` and `web/tests/admin.spec.ts`. Until Bryan creates the secret, every key is
+refused.
 
 **Native American layer on the US map (2026-12-02, merged in PR #52, then an accuracy pass checked against tribal sources; reviewer notes in `docs/research/results/raw/native_review/`; follow-up PR waiting for Bryan's
 review).** The US map keeps its usual regions; a glowing "Native American" switch in the map's bottom-right corner
